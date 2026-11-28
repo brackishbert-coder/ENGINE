@@ -263,6 +263,8 @@ class World:
     def step_body(self, w, body, dt, speed):
         if body.state != "walk":
             return False
+        if w.i == TRASH:
+            self.collect_refuse(w, body)
         d = speed * dt
         while d > 0 and body.route:
             tx, ty = body.route[0]; L = math.hypot(tx - body.x, ty - body.y)
@@ -282,10 +284,25 @@ class World:
                         self.art_triggered.add((seen, w.tag)); self.read_art(w, seen, "path", actual)
             else:
                 body.x += (tx - body.x) / L * d; body.y += (ty - body.y) / L * d; d = 0
+            if w.i == TRASH:
+                self.collect_refuse(w, body)
         if not body.route:
             body.state = "idle"; body.node = self.places[body.goal]["door"]; body.until = self.t + 0.8
             return True
         return False
+
+    def collect_refuse(self, w, body):
+        """#TRASH picks up every discarded item within reach, including between destinations."""
+        nearby = [rf for rf in self.refuse if math.hypot(rf["x"] - body.x, rf["y"] - body.y) < 60]
+        for rf in nearby:
+            self.refuse.remove(rf)
+            body.queue.append(rf["item"])
+            place = min(range(len(self.places)), key=lambda i: math.hypot(self.places[i]["dx"] - body.x,
+                                                                          self.places[i]["dy"] - body.y))
+            self.log("refuse picked up", worker=w.tag, item=rf["item"], body=w.bodies.index(body), place=self.names[place])
+            self.touch(w, rf["item"], place)
+        if nearby:
+            self.check_split(w)
 
     def connections(self, piece, w):
         """C29: what an opened interpretation shows: nesting either way, shared sub-closures, paired art joined by a relationship line"""
@@ -413,10 +430,7 @@ class World:
                     self.GX.add(r)
             self.log("rules turned in", worker=w.tag, n=len(w.pending)); w.pending = set()
         if w.i == TRASH:
-            here = [rf for rf in self.refuse if math.hypot(rf["x"] - body.x, rf["y"] - body.y) < 60]
-            for rf in here:                                               # R26: #TRASH picks refuse up into its queue
-                self.refuse.remove(rf); body.queue.append(rf["item"]); self.log("refuse picked up", worker=w.tag, item=rf["item"], body=w.bodies.index(body)); self.touch(w, rf["item"], pi)
-            self.check_split(w)
+            self.collect_refuse(w, body)
         if self.master_at is not None and pi == self.master_at:            # D30, D42: the master key is found where it lies and goes into the finder's queue
             body.queue.append("master-key"); self.master_at = None; self.log("master key found", worker=w.tag, place=P["name"])
         if w.carrying is not None:                                        # D4, R22: does the carried token belong here?

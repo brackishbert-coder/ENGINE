@@ -111,6 +111,17 @@ class TestTrashBodies(unittest.TestCase):
         self.assertFalse(W.refuse)
         self.assertIn("lost", body.queue)
 
+    def test_trash_collects_refuse_while_walking_past_it(self):
+        W = world(); trash = W.W[TRASH]; body = trash.bodies[0]
+        W.refuse[:] = [{"item": "lost", "x": 50.0, "y": 10.0}]
+        W.items["lost"] = {"id": "lost", "text": "lost", "art": None, "kind": "object", "about": None}
+        body.state = "walk"; body.route = [(100.0, 0.0)]; body.goal = 1
+        body.x, body.y = 0.0, 0.0
+        W.step_body(trash, body, 1.0, 100.0)
+        self.assertFalse(W.refuse)
+        self.assertIn("lost", body.queue)
+        self.assertTrue(any(e["event"] == "refuse picked up" and e["item"] == "lost" for e in W.events))
+
     def test_split_up_to_four_then_force_on_top(self):                                   # R27, R28, R30, C2
         W = world(); t = W.W[TRASH]; W.trash_base = 2
         for k in range(40):

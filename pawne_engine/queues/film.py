@@ -205,8 +205,8 @@ class QueueHook:
             return []
         e = ex[-1]; out = [(f"{e['asker']} asks {e['presenter']}: {e['question']}", WHITE)]
         if e.get("about") and e["about"] in self.items:
-            out.append(("about: " + _short(self.items[e["about"]]["text"] or e["about"], 50), GREY))
-        out.append(("presented: " + _short(" | ".join(self.items[i]["text"] or i for i in e["presented"][:3]) if e["presented"] else "nothing", 54), GOLD))
+            out.append(("about: " + (self.items[e["about"]]["text"] or e["about"]), GREY))
+        out.append(("presented: " + (" | ".join(self.items[i]["text"] or i for i in e["presented"]) if e["presented"] else "nothing"), GOLD))
         col = GREEN if e["outcome"] == "accepted" else (GOLD if e["outcome"] == "rejected" else RED)
         tail = f" -> {', '.join(e.get('answer', []))}" if e["outcome"] == "accepted" else ""
         out.append((e["outcome"] + tail, col)); return out
@@ -317,7 +317,7 @@ def _band_items(tk, rows, seed, width=720, height=480):
     for i, (tag, colour, line) in enumerate(rows):
         y = top + 20 + 22 * i
         items.append(tk.Label(f"bt{i}", (14, y), tag, colour, "hand", 3, "la"))
-        items.append(tk.Label(f"bl{i}", (96, y), _short(line, 68), (235, 240, 235), "hand", 3, "la"))
+        items.append(tk.Label(f"bl{i}", (96, y), line, (235, 240, 235), "hand", 3, "la"))
     return items
 
 
@@ -325,9 +325,9 @@ def _said(rec, e, items):
     """The two sides of one exchange, as the record has it: what was asked, what was offered, how it ended.
     The story's pictures become their words (spoken.py): neither the handwriting nor a voice has a giraffe."""
     from .spoken import as_words
-    text = lambda k: _short(as_words((items.get(k) or {}).get("text")) or k.split(":")[-1], 24)
+    text = lambda k: as_words((items.get(k) or {}).get("text")) or k.split(":")[-1]
     ask = "%s %s" % (e["question"], text(e["about"]))
-    offer = ", ".join(t for t in (text(k) for k in (e.get("presented") or [])[:2]) if t)
+    offer = ", ".join(t for t in (text(k) for k in (e.get("presented") or [])) if t)
     end = {"nothing fits": "nothing fits.", "rejected": "that one is wrong."}.get(e.get("outcome"), e.get("outcome") or "")
     if offer and end:
         offer = "%s - %s" % (offer, end)

@@ -38,6 +38,7 @@ class Body:
 class Worker:
     def __init__(self, i, body, art_at):
         self.i = i; self.tag = WORKERS[i]; self.bodies = [body]; self.carrying = None; self.personal = Grammar(); self.pending = set()
+        self.carrying_from = None
         self.art_at = art_at; self.turn = 0
 
     @property
@@ -409,19 +410,24 @@ class World:
                 else:
                     if pi not in self.unlocked:                           # C31: a door opened with a key stays unlocked until a ring locks it again
                         self.unlocked.add(pi); self.log("door unlocked", worker=w.tag, place=P["name"])
-                    it = w.carrying; w.carrying = None; actual, _ = self.engine.use(w.tag, "inside", {"place": pi, "object": it})
+                    it = w.carrying; w.carrying = None; w.carrying_from = None; actual, _ = self.engine.use(w.tag, "inside", {"place": pi, "object": it})
                     self.log("token placed", worker=w.tag, item=it, place=P["name"], believed="inside", actual=actual)
                     if actual == "inside":
                         self.tokens[it] = pi
                     else:                                                 # C23: the inside was swapped away; the token is left lying at the place
                         self.at_place[pi].append(it)
+            elif not places and w.carrying_from is not None and pi != w.carrying_from:
+                # An item with no semantic destination must not become permanent invisible cargo.
+                # The walker deliberately leaves it outside at the next different building visited.
+                it = w.carrying; w.carrying = None; w.carrying_from = None; self.tokens[it] = pi
+                self.log("token placed", worker=w.tag, item=it, place=P["name"], believed="dropoff", actual="outside")
         for it in [x for x, p in self.tokens.items() if p == pi]:          # R23: a placed token stays until another worker decides it does not belong here
             places, _ = self.best_place(self.items[it]["text"], w)
             if w.carrying is None and len(places) == 1 and places[0] != pi:
-                del self.tokens[it]; w.carrying = it; self.log("token picked up", worker=w.tag, item=it, place=P["name"], to=self.names[places[0]]); self.touch(w, it, pi)
+                del self.tokens[it]; w.carrying = it; w.carrying_from = pi; self.log("token picked up", worker=w.tag, item=it, place=P["name"], to=self.names[places[0]]); self.touch(w, it, pi)
                 self.go(body, places[0], "carry"); return
         if w.carrying is None and self.at_place[pi]:                       # D2: starting items are fetched
-            it = self.at_place[pi].pop(0); w.carrying = it; self.log("item fetched", worker=w.tag, item=it, place=P["name"]); self.touch(w, it, pi)
+            it = self.at_place[pi].pop(0); w.carrying = it; w.carrying_from = pi; self.log("item fetched", worker=w.tag, item=it, place=P["name"]); self.touch(w, it, pi)
 
     # ---------------------------------------------------------------- the exchange (R13 to R21)
     def question(self, w):
@@ -512,7 +518,7 @@ class World:
         """C17: the asker goes to the first of the places the answer points to (the places tied at the top, in map order)"""
         b = w.bodies[0]
         if q["kind"] == "item" and w.carrying is None and q["about"] in w.queue:
-            w.queue.remove(q["about"]); w.carrying = q["about"]
+            w.queue.remove(q["about"]); w.carrying = q["about"]; w.carrying_from = None
         self.go(b, places[0], q["kind"])
 
     # ---------------------------------------------------------------- #TRASH (R26 to R31)

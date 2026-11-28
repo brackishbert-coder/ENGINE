@@ -112,6 +112,17 @@ class TestTokens(unittest.TestCase):
         W.items["k"] = {"id": "k", "text": "Reza", "art": "art_1:char0", "kind": "art", "about": None}; w.carrying = "k"
         W.at_place[2] = []; w.queue.append("master-key"); w.bodies[0].goal = 2; W.arrive(w, w.bodies[0]); self.assertEqual(W.tokens.get("k"), 2); self.assertIsNone(w.carrying)
 
+    def test_ambiguous_carried_item_is_left_at_a_later_visited_building(self):
+        W = world(); w = W.W[0]
+        W.GX.add({"id": "r", "kind": "touch", "produces": [], "art": ["art_1:char0"]})
+        W.items["k"] = {"id": "k", "text": "", "art": "art_1:char0", "kind": "art", "about": None}
+        w.carrying = "k"; w.carrying_from = 0; w.bodies[0].goal = 1
+        W.arrive(w, w.bodies[0])
+        self.assertNotEqual(w.carrying, "k")
+        self.assertEqual(W.tokens.get("k"), 1)
+        event = [e for e in W.events if e["event"] == "token placed"][-1]
+        self.assertEqual((event["believed"], event["actual"]), ("dropoff", "outside"))
+
 
 class TestRun(unittest.TestCase):
     def test_short_run_records(self):                                                     # R37, R39 to R46

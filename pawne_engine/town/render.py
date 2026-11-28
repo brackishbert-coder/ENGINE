@@ -12,6 +12,15 @@ class FrameRenderer:
         self.font = ImageFont.truetype(str(FONT_DIR / "DejaVuSansMono.ttf"), 12)
         self.colours = {}
 
+    def placed_items(self, f):
+        """(place index, item index, map x, map y) for objects resting at buildings."""
+        out = []
+        for pi, item in enumerate(self.sim.placed[:, f]):
+            if item >= 0:
+                p = self.town.places[pi]
+                out.append((pi, int(item), float(p["x"]), float(p["y"])))
+        return out
+
     def frame(self, f, colours=None):
         sim = self.sim; w, h = self.size
         cw, ch = int(w * self.zoom), int(h * self.zoom)
@@ -19,6 +28,10 @@ class FrameRenderer:
         x0 = int(min(max(cx - cw / 2, 0), max(0, self.town.width - cw))); y0 = int(min(max(cy - ch / 2, 0), max(0, self.town.height - ch)))
         view = self.base.crop((x0, y0, x0 + cw, y0 + ch)).copy(); d = ImageDraw.Draw(view)
         t = f / sim.fps
+        for pi, item, px, py in self.placed_items(f):
+            x, y = px - x0, py - y0
+            d.ellipse([x - 4, y + 9, x + 4, y + 17], fill=(230, 210, 60), outline=(20, 20, 10))
+            d.text((x, y + 20), sim.items[item], fill=(230, 210, 60), font=self.font, anchor="ma")
         for k, name in enumerate(sim.agents):
             x, y = sim.pos[k, f]; x -= x0; y -= y0
             col = (colours or {}).get(k, (57, 255, 20))

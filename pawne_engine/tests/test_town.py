@@ -47,6 +47,28 @@ class TownTests(unittest.TestCase):
                 g, k = c["transfer"]; f = int(c["start"] * self.sim.fps)
                 self.assertGreaterEqual(self.sim.carry[g, f], 0); self.assertEqual(self.sim.carry[k, f], -1)
 
+    def test_items_remain_at_dropoff_places_until_picked_up(self):
+        self.assertTrue(any(e["event"] == "item dropped" for e in self.sim.item_events))
+        self.assertTrue(any(e["event"] == "item picked up" for e in self.sim.item_events))
+        for e in self.sim.item_events:
+            f, p, item = e["frame"], e["place"], e["item"]
+            if e["event"] == "item dropped":
+                self.assertEqual(int(self.sim.placed[p, f]), item)
+            else:
+                self.assertEqual(int(self.sim.placed[p, f]), -1)
+
+    def test_dropoff_items_are_present_in_rendered_frames(self):
+        event = next(e for e in self.sim.item_events if e["event"] == "item dropped")
+        renderer = FrameRenderer(self.town, self.sim, size=(240, 160))
+        shown = {(place, item) for place, item, _, _ in renderer.placed_items(event["frame"])}
+        self.assertIn((event["place"], event["item"]), shown)
+
+    def test_pickup_and_dropoff_never_create_or_lose_an_item(self):
+        totals = [int((self.sim.carry[:, f] >= 0).sum() + (self.sim.placed[:, f] >= 0).sum())
+                  for f in range(self.sim.carry.shape[1])]
+        self.assertTrue(totals)
+        self.assertEqual(min(totals), max(totals))
+
     def test_no_repeated_line_in_one_conversation(self):
         import random
         for s in range(40):

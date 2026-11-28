@@ -60,12 +60,24 @@ def build_town_director(town, sim, fps=None, credits=None, seed=1, credits_ms=60
                 layer="sticky")
         d.state["reveal"][f"item:{it}"] = d.total(f"item:{it}")
         d.state["offset"][f"item:{it}"] = OFFSCREEN
+    placed_groups = []
+    for pi, p in enumerate(town.places):
+        for item in sorted(set(int(x) for x in sim.placed[pi] if x >= 0)):
+            key = f"placed:{pi}:{item}"; placed_groups.append((key, pi, item))
+            d.group(key, [_circle(f"placed-dot:{pi}:{item}", 0, 12, 4, dd.YELLOW, seed),
+                          dd.Label(f"placed-label:{pi}:{item}", (0, 22), sim.items[item], color=dd.YELLOW,
+                                   kind="small", cost=4, anchor="ma")], layer="sticky")
+            d.state["reveal"][key] = d.total(key); d.state["offset"][key] = OFFSCREEN
     nf = sim.pos.shape[1]
     for f in range(nf):
         for k, n in enumerate(names):
             d.state["offset"][f"walker:{n}"] = (float(sim.pos[k, f, 0]), float(sim.pos[k, f, 1]))
         for it in sim.items:
             d.state["offset"][f"item:{it}"] = OFFSCREEN
+        for key, pi, item in placed_groups:
+            d.state["offset"][key] = OFFSCREEN
+            if int(sim.placed[pi, f]) == item:
+                p = town.places[pi]; d.state["offset"][key] = (float(p["x"]), float(p["y"]))
         for k, n in enumerate(names):
             c = int(sim.carry[k, f])
             if c >= 0:

@@ -47,15 +47,17 @@ class Simulation:
     face: np.ndarray
     state: np.ndarray
     carry: np.ndarray                     # item index, or -1
+    placed: np.ndarray                    # (places, frames), item index at a building, or -1
     cam: np.ndarray
     cam_focus: np.ndarray
     conversations: list = field(default_factory=list)
     items: list = field(default_factory=list)
     colours: list = field(default_factory=list)
+    item_events: list = field(default_factory=list)
 
     def fingerprint(self):
         h = hashlib.sha256()
-        for a in (self.pos, self.face, self.state, self.carry, self.cam): h.update(np.ascontiguousarray(a).tobytes())
+        for a in (self.pos, self.face, self.state, self.carry, self.placed, self.cam): h.update(np.ascontiguousarray(a).tobytes())
         for c in self.conversations: h.update(json.dumps([c["start"], c["end"], c["place"], [(l["spk"], l["text"]) for l in c["lines"]]]).encode())
         return h.hexdigest()
 
@@ -80,7 +82,7 @@ class _Walker:
         self.goal = pi; self.state = "walk"
 
     def step(self, town, dt, t, rng):
-        if self.state != "walk": return
+        if self.state != "walk": return False
         d = self.speed * dt
         while d > 0 and self.route:
             tx, ty = self.route[0]; L = math.hypot(tx - self.x, ty - self.y)
@@ -91,6 +93,8 @@ class _Walker:
         if not self.route:
             P = town.places[self.goal]
             self.state = "idle"; self.until = t + rng.uniform(1, 3); self.node = P["door"]; self.x, self.y = P["dx"], P["dy"]
+            return True
+        return False
 
 
 def simulate(town, agents=DEFAULT_AGENTS, seed=1, seconds=120.0, fps=12, seek=0.15, rendezvous=22.0,
@@ -109,9 +113,11 @@ def simulate(town, agents=DEFAULT_AGENTS, seed=1, seconds=120.0, fps=12, seek=0.
     walkers = [_Walker(i, a, town, rng, real) for i, a in enumerate(agents)]
     place_item = {p["name"]: rng.choice(ITEMS) for p in town.places if p["kind"] != "empty"}
     items = sorted(set(place_item.values()))
+    at_place = {i: place_item[p["name"]] for i, p in enumerate(town.places) if p["kind"] != "empty"}
 
     pos = np.zeros((na, nf, 2), np.float32); face = np.zeros((na, nf), np.int8)
     st = np.zeros((na, nf), np.int8); carry = -np.ones((na, nf), np.int8)
+    placed = -np.ones((len(town.places), nf), np.int16); item_events = []
 
     def pick_goal(w):
         if rng.random() < seek:
@@ -132,17 +138,27 @@ def simulate(town, agents=DEFAULT_AGENTS, seed=1, seconds=120.0, fps=12, seek=0.
             i, j = lock["pair"]
             if lock["transfer"]:
                 g, k = lock["transfer"]; walkers[k].item, walkers[g].item = walkers[g].item, None
-            else:
-                for q in (i, j):
-                    if walkers[q].item is None and rng.random() < .5: walkers[q].item = place_item.get(lock["place"])
             cool[(i, j)] = t + 50
             for q in (i, j):
                 w = walkers[q]; w.state = "idle"; w.until = 0; w.node = town.nearest_node(w.x, w.y); w.go(town, pick_goal(w))
             lock = None; last_end = t
+        changed_places = set()
         for w in walkers:
             if w.state == "talk": continue
             if w.state == "idle" and t >= w.until: w.go(town, pick_goal(w))
-            w.step(town, 1 / fps, t, rng)
+            arrived = w.step(town, 1 / fps, t, rng)
+            if arrived and w.goal not in changed_places:
+                pi = w.goal; item = at_place.get(pi)
+                if w.item is not None and item is None:
+                    at_place[pi] = w.item; ii = items.index(w.item)
+                    item_events.append({"event": "item dropped", "time": t, "frame": f, "place": pi,
+                                        "item": ii, "item_name": w.item, "worker": w.i})
+                    w.item = None; changed_places.add(pi)
+                elif w.item is None and item is not None:
+                    w.item = item; del at_place[pi]; ii = items.index(item)
+                    item_events.append({"event": "item picked up", "time": t, "frame": f, "place": pi,
+                                        "item": ii, "item_name": item, "worker": w.i})
+                    changed_places.add(pi)
         if lock is None:
             pairs = sorted((math.hypot(walkers[i].x - walkers[j].x, walkers[i].y - walkers[j].y), i, j) for i in range(na) for j in range(i + 1, na))
             for d, i, j in pairs:
@@ -182,9 +198,15 @@ def simulate(town, agents=DEFAULT_AGENTS, seed=1, seconds=120.0, fps=12, seek=0.
         for k, w in enumerate(walkers):
             pos[k, f] = (w.x, w.y); face[k, f] = w.face; st[k, f] = STATE[w.state]
             carry[k, f] = items.index(w.item) if w.item in items else -1
+        for pi, item in at_place.items():
+            placed[pi, f] = items.index(item)
 
     cam, focus = _camera(town, pos, st, convos, fps, nf)
-    return Simulation(town.name, seed, fps, seconds, [a.name for a in agents], pos, face, st, carry, cam, focus, convos, items, [tuple(a.colour) for a in agents])
+    return Simulation(town_name=town.name, seed=seed, fps=fps, seconds=seconds,
+                      agents=[a.name for a in agents], pos=pos, face=face, state=st,
+                      carry=carry, placed=placed, cam=cam, cam_focus=focus,
+                      conversations=convos, items=items, colours=[tuple(a.colour) for a in agents],
+                      item_events=item_events)
 
 
 def _camera(town, pos, st, convos, fps, nf):

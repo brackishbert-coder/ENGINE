@@ -227,6 +227,23 @@ class World:
         P = self.places[pi]; body.route = [(x, y) for x, y in self.T.path(body.node, P["door"])] if body.node != P["door"] else [(P["dx"], P["dy"])]
         body.goal = pi; body.state = "walk"; body.why = why
 
+    def go_to_refuse(self, w, body):
+        """Route #TRASH to the refuse itself, using the nearest road node for the final leg."""
+        if not self.refuse:
+            return False
+        rf = min(self.refuse, key=lambda r: math.hypot(r["x"] - body.x, r["y"] - body.y))
+        nodes = self.T.NODES
+        node = min(range(len(nodes)), key=lambda n: (nodes[n][0] - rf["x"]) ** 2 + (nodes[n][1] - rf["y"]) ** 2)
+        choices = [i for i, p in enumerate(self.places) if p["door"] == node]
+        if not choices:
+            # Every traversable road node should have a corresponding place door.
+            return False
+        pi = choices[0]
+        route = [(x, y) for x, y in self.T.path(body.node, node)] if body.node != node else []
+        route.append((float(rf["x"]), float(rf["y"])))
+        body.route = route; body.goal = pi; body.state = "walk"; body.why = "refuse"
+        return True
+
     def wander(self, w, body):
         """C13: a worker that has been told nowhere to go walks to a seed-chosen place, as the original simulator's walkers carried things about"""
         self.go(body, self.r.choice(self.real), "wander")
@@ -609,8 +626,8 @@ class World:
                         b.state = "idle"
                     if b.state == "idle" and self.t >= b.until:
                         if w.i == TRASH:
-                            g = self.trash_target(b)
-                            self.go(b, g, "refuse") if g is not None else self.wander(w, b)
+                            if not self.go_to_refuse(w, b):
+                                self.wander(w, b)
                         else:
                             self.wander(w, b)
                     if self.step_body(w, b, dt, SPEED[w.i] * 0.55):

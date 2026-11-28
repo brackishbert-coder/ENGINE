@@ -93,6 +93,24 @@ class TestUncertaintyAndCityHall(unittest.TestCase):
 
 
 class TestTrashBodies(unittest.TestCase):
+    def test_trash_routes_to_the_refuse_coordinate_not_just_a_building(self):
+        W = world(); trash = W.W[TRASH]; body = trash.bodies[0]
+        body.node = 0; body.x, body.y = W.T.NODES[0]
+        W.refuse[:] = [{"item": "lost", "x": 145.0, "y": 12.0}]
+        W.items["lost"] = {"id": "lost", "text": "lost", "art": None, "kind": "object", "about": None}
+        W.go_to_refuse(trash, body)
+        self.assertEqual(body.route[-1], (145.0, 12.0))
+        self.assertEqual(body.why, "refuse")
+
+    def test_trash_collects_refuse_at_the_target_even_when_far_from_building_center(self):
+        W = world(); trash = W.W[TRASH]; body = trash.bodies[0]
+        W.refuse[:] = [{"item": "lost", "x": 145.0, "y": 12.0}]
+        W.items["lost"] = {"id": "lost", "text": "lost", "art": None, "kind": "object", "about": None}
+        body.x, body.y = 145.0, 12.0; body.goal = 1
+        W.arrive(trash, body)
+        self.assertFalse(W.refuse)
+        self.assertIn("lost", body.queue)
+
     def test_split_up_to_four_then_force_on_top(self):                                   # R27, R28, R30, C2
         W = world(); t = W.W[TRASH]; W.trash_base = 2
         for k in range(40):

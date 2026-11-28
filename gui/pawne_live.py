@@ -146,6 +146,8 @@ class Window(Gtk.ApplicationWindow):
         self.fps = spin(1, 60, 1, 12)
         self.supersample = spin(1, 3, 1, 1)
         self.at = spin(0, 100000, 10, 0)
+        self.duration = spin(0, 100000, 10, 0)
+        self.duration.set_tooltip_text("0 means play from Start at through the end of the record")
         self.viewer = Gtk.DropDown.new_from_strings(list(WORKERS))
         self.viewer.set_selected(1)
         self.viewer.connect("notify::selected", lambda *_: self.viewer_chosen())
@@ -165,6 +167,7 @@ class Window(Gtk.ApplicationWindow):
         bar.append(labelled("Frames a second", self.fps, 110))
         bar.append(labelled("Supersample", self.supersample, 90))
         bar.append(labelled("Start at (s)", self.at, 80))
+        bar.append(labelled("Play for (s, 0 = rest)", self.duration, 125))
         bar.append(labelled("Viewer", self.viewer, 50))
         bar.append(labelled("World axes", self.dimensions, 80))
         bar.append(self.seek)
@@ -213,6 +216,7 @@ class Window(Gtk.ApplicationWindow):
                 if d.get(key):
                     row.set(d[key])
             for key, w in (("live_fps", self.fps), ("live_supersample", self.supersample), ("live_at", self.at),
+                           ("live_duration", self.duration),
                            ("live_dimensions", self.dimensions)):
                 if key in d:
                     w.set_value(d[key])
@@ -227,7 +231,7 @@ class Window(Gtk.ApplicationWindow):
     def save_settings(self):
         d = {k: r.get() for k, r in self.rows().items()}
         d.update({"live_fps": self.fps.get_value(), "live_supersample": self.supersample.get_value(),
-                  "live_at": self.at.get_value(), "live_panel": self.panel.get_selected(),
+                  "live_at": self.at.get_value(), "live_duration": self.duration.get_value(), "live_panel": self.panel.get_selected(),
                   "viewer": self.viewer.get_selected(), "live_dimensions": self.dimensions.get_value(),
                   "live_seek": self.seek.get_active()})
         try:
@@ -311,6 +315,8 @@ class Window(Gtk.ApplicationWindow):
                 "--fps", str(int(self.fps.get_value())), "--viewer", str(self.viewer.get_selected()),
                 "--start", str(self.at.get_value() if self.resume_at is None else round(self.resume_at, 3)),
                 "--dimensions", str(int(self.dimensions.get_value()))]
+        if self.duration.get_value() > 0:
+            argv += ["--seconds", str(self.duration.get_value())]
         if not self.seek.get_active():
             argv.append("--no-seek")
         if arts:

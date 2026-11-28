@@ -76,10 +76,11 @@ def convert_argv(src, dst):
 class Step:
     """One command. `kind` is how its progress reads: 'film' lines give a fraction, anything else pulses."""
 
-    def __init__(self, name, argv, kind="pulse", cwd=None, env=None, out=None, tag=None):
+    def __init__(self, name, argv, kind="pulse", cwd=None, env=None, out=None, tag=None, skip_existing=True):
         self.name, self.argv, self.kind = name, [str(a) for a in argv], kind
         self.cwd, self.env = str(cwd or ROOT), env
         self.out = Path(out) if out else None          # what it writes: used to skip a done stage and to make the folder
+        self.skip_existing = skip_existing
         self.tag = tag or ""                           # a short label in front of its lines when several run at once
 
     def line(self):
@@ -667,7 +668,9 @@ class Window(Gtk.ApplicationWindow):
                 argv += ["--newcomer", self.newcomer.get_text().strip()]
             if self.script.get():
                 argv += ["--script", self.script.get()]
-            steps.append(Step("run the world", argv, out=record))
+            # A world run is an explicit request to apply the current duration/seed/settings.
+            # Do not let the generic "skip existing output" option silently bypass it.
+            steps.append(Step("run the world", argv, out=record, skip_existing=False))
         elif record and not Path(record).is_file():
             problems.append("the world run is switched off but there is no record at " + record)
 
@@ -801,7 +804,7 @@ class Window(Gtk.ApplicationWindow):
             label, steps, limit = self.phases[self.phase_i]
             todo = []
             for st in steps:
-                if self.skip_done.get_active() and st.out is not None and st.out.exists():
+                if self.skip_done.get_active() and getattr(st, "skip_existing", True) and st.out is not None and st.out.exists():
                     self.say("--- %s: skipped, %s is already there ---" % (st.name, rel(st.out)))
                 else:
                     st.frac = 0.0

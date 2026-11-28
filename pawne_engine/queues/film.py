@@ -476,6 +476,7 @@ def town_frames(tk, rec, T, seed, t0, seconds, fps):
     from .machines import Town, MOVES
     d = tk.Director("The town in its higher dimensions", "rebuilt from the record: the machines' moves, the path axes, what is inside", seed=seed)
     town = Town(T.PLACES); names = town.names; ev = sorted([e for e in rec["events"] if e["event"] in ("machine", "item fetched", "token placed", "interpretation opened", "swapped")], key=lambda e: e["t"])
+    token_events = sorted([e for e in rec["events"] if e["event"] in ("token placed", "token picked up")], key=lambda e: e["t"])
     opened = []
     rng = np.random.default_rng(seed + 7); dirs = {}
     lying = {nm: list(v) for nm, v in (rec.get("start_art_at") or {}).items()}; lv = rec.get("object_levels", {})
@@ -504,6 +505,7 @@ def town_frames(tk, rec, T, seed, t0, seconds, fps):
             elif md == "inside" and pl in names and e.get("object"):
                 town.inside[names.index(pl)].append(e["object"])
         items = []; pts = []
+        deposited = _token_stack_rows(token_events, t)
         for i in range(town.n):
             P = town.position(i); xy = (P[:2] - cxy) * 230.0
             for k in range(2, len(P)):
@@ -514,6 +516,9 @@ def town_frames(tk, rec, T, seed, t0, seconds, fps):
                 items.append(tk.Stroke(f"pl{i}_{r_}", QueueHook._ring(x, y, 5 + 7 * r_), col if r_ == 0 else (120, 200, 255), 1.6, seed, step=4.0))
             if -20 < x < 740 and -20 < y < 500:
                 items.append(tk.Label(f"nm{i}", (x, y + 8), _short(town.name(i), 18), (190, 200, 200), "hand", 3, "ma"))
+                for row, ob in enumerate(deposited.get(names[i], ())):
+                    label = "..." if ob is None else _short(rec["items"][ob]["text"] or ob, 16)
+                    items.append(tk.Label(f"dt{i}_{row}", (x, y - 15 + 10 * row), label, GREEN, "hand", 3, "ma"))
             stack = (lying.get(names[i], []))[:6] + town.inside.get(i, [])[:6]
             for j, ob in enumerate(stack):                                 # objects stacked over the place, one step per level of nesting
                 h = 12 + 9 * (lv.get(ob, 0) + 1) + 3 * j + 14 * town.out_of_place(i)     # out of place after a swap: it floats higher

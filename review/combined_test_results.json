@@ -1,0 +1,17 @@
+{
+  "release": "Build 3/3 Unified Production Machine",
+  "integration_tests": 9,
+  "runtime_tests": 13,
+  "episode_tests": 10,
+  "total_tests": 32,
+  "preview_duration": 36.0,
+  "preview_has_audio_video": true,
+  "witness_source": "26bb2ef97ec8ecdb43099c25d3195a3b0bfb218716b5344c789b5ccd50f62a65",
+  "source_movie": "a8dd19642547d8778c7d9024b410e8348dbfb51d4cb03c1aa847a002a32d6dc7",
+  "private_artwork_files_included": false,
+  "limits": [
+    "Authored response film scripts are not learned dialogue",
+    "Original full Ron/keys simulation raw render not rebuilt",
+    "Object/Path algorithms not coupled to live execution"
+  ]
+}

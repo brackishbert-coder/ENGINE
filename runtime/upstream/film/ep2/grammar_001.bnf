@@ -1,0 +1,23 @@
+; Doodle grammar, specimen 001. A descriptive FIRST PASS.
+; Every quoted terminal is literal, including internal spaces.
+; Line separation is captured with <gap>; original is in source_001.txt.
+; Symbols + and / are currently separators, NOT given arithmetic meaning.
+
+<document> ::= <first-passage> <gap> <second-passage>
+<gap> ::= <newline> <newline> <newline>
+<newline> ::= "\n"
+
+<first-passage> ::= <opening> " + " <join-clause> " lit err all " <dream-forward> " / " <tag-clause> " if event u ally " <dream-backward> " / " <ending-1>
+
+<second-passage> ::= <tag-clause> " if event u ally " <dream-backward> " / " <ending-2> " + " <tag-clause> " if event u ally " <dream-backward> " / " <ending-3> " + ((" <opening-inside> " + " <join-clause> " lit err all " <dream-forward> " / " <tag-clause> " if event u ally " <dream-backward> " / " <ending-4> ")"
+
+<opening> ::= "( O - 🫦❤️🧡 🦒 )"
+<opening-inside> ::= " O - 🫦❤️🧡 🦒 )"
+<join-clause> ::= "[ { sew }[ hey ( 👋 oh ) ] ][ .{{{ \" ' \" }}}. ][ so ]"
+<tag-clause> ::= "[ TAG.a.JOIN ][ hey (b a bit 1 for a bit 0 if you regenerate interested in o) ]"
+<dream-forward> ::= "( 💭 😴 🛌 )"
+<dream-backward> ::= "( 🛌 😴 💭 )"
+<ending-1> ::= "( a z eRe z a)"
+<ending-2> ::= "( a z e r e z a - 0 )"
+<ending-3> ::= "( z e r o - 0 )"
+<ending-4> ::= "( a z e R e z a - 0 )"

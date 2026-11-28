@@ -1,0 +1,41 @@
+test_ascii_guard (test_aac_encoder.Tests.test_ascii_guard) ... ok
+test_audio_specific_config (test_aac_encoder.Tests.test_audio_specific_config) ... ok
+test_decode_tone_and_stereo (test_aac_encoder.Tests.test_decode_tone_and_stereo) ... ok
+test_empty_single_channel (test_aac_encoder.Tests.test_empty_single_channel) ... ok
+test_encoder_pcm_validation (test_aac_encoder.Tests.test_encoder_pcm_validation) ... ok
+test_spectral_quantized_frame (test_aac_encoder.Tests.test_spectral_quantized_frame) ... ok
+test_audio_short (test_av_engine.TestAVEngine.test_audio_short) ... ok
+test_bad_channels (test_av_engine.TestAVEngine.test_bad_channels) ... ok
+test_bad_image (test_av_engine.TestAVEngine.test_bad_image) ... ok
+test_bad_path (test_av_engine.TestAVEngine.test_bad_path) ... ok
+test_both_tracks_and_order (test_av_engine.TestAVEngine.test_both_tracks_and_order) ... ok
+test_frame_count_and_shape (test_director_bridge.TestDirectorBridge.test_frame_count_and_shape) ... ok
+test_native_output_defaults (test_director_bridge.TestDirectorBridge.test_native_output_defaults) ... ok
+test_non_ascii_path_rejected (test_director_bridge.TestDirectorBridge.test_non_ascii_path_rejected) ... ok
+test_real_mp4 (test_director_bridge.TestDirectorBridge.test_real_mp4) ... ok
+test_timeline_changes_frames (test_director_bridge.TestDirectorBridge.test_timeline_changes_frames) ... ok
+test_ascii_accepts_regular_filename_and_period (test_final_package.TestFinalPackage.test_ascii_accepts_regular_filename_and_period) ... ok
+test_check_runs_without_assets (test_final_package.TestFinalPackage.test_check_runs_without_assets) ... ok
+test_missing_content_fails_clearly (test_final_package.TestFinalPackage.test_missing_content_fails_clearly) ... ok
+test_nonascii_cli_fails_before_file_access (test_final_package.TestFinalPackage.test_nonascii_cli_fails_before_file_access) ... ok
+test_unicode_extension_rejected (test_final_package.TestFinalPackage.test_unicode_extension_rejected) ... ok
+test_unicode_filename_rejected (test_final_package.TestFinalPackage.test_unicode_filename_rejected) ... ok
+test_unicode_period_rejected (test_final_package.TestFinalPackage.test_unicode_period_rejected) ... ok
+test_bit_writer (test_h264_encoder.H264Tests.test_bit_writer) ... ok
+test_encoder_independent_decode (test_h264_encoder.H264Tests.test_encoder_independent_decode) ... ok
+test_input_validation (test_h264_encoder.H264Tests.test_input_validation) ... ok
+test_lengths_and_path (test_h264_encoder.H264Tests.test_lengths_and_path) ... ok
+test_path_gate (test_mp4_writer.MP4Tests.test_path_gate) ... ok
+test_reject_invalid_sample (test_mp4_writer.MP4Tests.test_reject_invalid_sample) ... ok
+test_structural_container_and_audio_video_timing (test_mp4_writer.MP4Tests.test_structural_container_and_audio_video_timing) ... ok
+test_keyframe_interval_bounds (test_predictive_encoder.PredictiveTests.test_keyframe_interval_bounds) ... ok
+test_lossless_relative_to_step4_yuv (test_predictive_encoder.PredictiveTests.test_lossless_relative_to_step4_yuv)
+Independent decoding of dynamic P-skip stream equals all-IDR baseline. ... ok
+test_periodic_keyframes (test_predictive_encoder.PredictiveTests.test_periodic_keyframes) ... ok
+test_skip_size_and_markers (test_predictive_encoder.PredictiveTests.test_skip_size_and_markers) ... ok
+test_native_director_mp4_decodes_and_seeks (test_quality_audit.QualityTests.test_native_director_mp4_decodes_and_seeks) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 13.560s
+
+OK

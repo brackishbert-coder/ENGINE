@@ -1,0 +1,11 @@
+HIGH-LEVEL, OUT-OF-SYSTEM WORK
+character: #TRASH
+films: 1
+jobs: inspect, consume
+liking: inspect -1, consume 0
+met: #io+, #io-, #ONE, #ZRO
+places: the loop, the tangle, the party
+carried: 
+history:
+- film 0: started with inspect, consume
+- film 1: kept inspect, consume

@@ -1,0 +1,56 @@
+{
+  "reference_configuration_only": true,
+  "note": "Art is preserved; audio and structures are replaceable. No image semantics inferred.",
+  "assets": [
+    {
+      "path": "assets/new_audio/REZ_Time_Hi_Ducky_v42.m4a",
+      "sha256": "d9d7b70e8458578ca4d8d32ff6d7883de0fc6cc623b508ed4ca0a5caf636fe9a",
+      "bytes": 13911179
+    },
+    {
+      "path": "assets/new_structures/4F3081EC-A25E-4B8D-8535-A29D06291032(2).jpeg",
+      "sha256": "66dc3b8a179bbce492c3d0bcc119c1860083dd12fd1df8f3e1d5d6cc83d81e01",
+      "bytes": 546974
+    },
+    {
+      "path": "assets/new_structures/5BC4E93C-EA0B-442D-A3A2-AFD9C2DCEFEA(3).jpeg",
+      "sha256": "0ca48da115855a227b5ff3369572b7710db62a208f68062ce000f022a39c2b3f",
+      "bytes": 343354
+    },
+    {
+      "path": "assets/new_structures/7023FCA9-33AD-43FC-9CCF-B27E8D1A2455(3).jpeg",
+      "sha256": "53f8211751fe70ca9a5adec291cd14942ce31618d5bfb0aa2825011793587051",
+      "bytes": 316074
+    },
+    {
+      "path": "assets/new_structures/9FC23CA1-5BD1-4512-B3AD-91FE98213D95.jpeg",
+      "sha256": "b9a8e2fa9ece2117c959bd45180832375720e6589477abb1cba8fb55a7580d46",
+      "bytes": 602073
+    },
+    {
+      "path": "assets/new_structures/CC4DFFB1-9385-4548-A4C3-8C7E685C905A(3).jpeg",
+      "sha256": "528b4e895fd5a440e272e618578dc8a098774301ef93720c98a15cff7bf82134",
+      "bytes": 349503
+    },
+    {
+      "path": "assets/new_structures/IMG_1639(4).jpeg",
+      "sha256": "6e1ef1361317b31dcde485f5d89ca6cb5826843ee8dc968e73965e23335dd601",
+      "bytes": 498869
+    },
+    {
+      "path": "assets/original_art/94C773C0-E585-49AE-9881-5F6E237B335E(3).jpeg",
+      "sha256": "d1ab8b8805c7d92ca2e4b51a864135051843dac31378bad7f68e2630220b8df5",
+      "bytes": 391144
+    },
+    {
+      "path": "assets/original_art/ADFD0AEF-6036-4661-A2E0-D090A6039375(3).jpeg",
+      "sha256": "3bd9d584d8122074febb9fa5ff2738d6a7b63293d5d5f22fe6f4b81e8103e763",
+      "bytes": 377852
+    },
+    {
+      "path": "assets/original_art/B98176B2-BA9B-42EE-909F-80F024A63D37(2).jpeg",
+      "sha256": "738db0c849c46857bec820b247a77e2d428364a3784fc280d0a940ba6ef81a9c",
+      "bytes": 378246
+    }
+  ]
+}

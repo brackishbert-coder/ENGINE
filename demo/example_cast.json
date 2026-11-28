@@ -1,0 +1,1 @@
+{"agents":[{"name":"Moss","speed":110,"colour":[90,220,120],"voice":"alto"},{"name":"Pip","speed":90,"colour":[250,180,60],"voice":{"base":"child","rate":1.2,"seed":9}},{"name":"Rook","speed":95,"voice":"bass"}]}

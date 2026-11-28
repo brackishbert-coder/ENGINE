@@ -1,0 +1,15 @@
+{
+ "act": 1,
+ "from": 124.0,
+ "to": 165.33,
+ "art_page": "art_1+art_2+art_3",
+ "frames": 413,
+ "likeness": 0.0,
+ "shape": "invented",
+ "colour_likeness": 0.0,
+ "art_detail": 1200,
+ "part": 0,
+ "parts": 3,
+ "look": "machines",
+ "canvas": "one"
+}

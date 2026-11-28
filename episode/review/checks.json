@@ -1,0 +1,47 @@
+{
+  "exit": {
+    "filename": "review/full_exit/Pawne_Build2_exit_671s.mp4",
+    "duration": "671.000000",
+    "size": "35332530",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio"
+      }
+    ]
+  },
+  "ron": {
+    "filename": "review/full_ron/Pawne_Build2_ron_671s.mp4",
+    "duration": "671.000000",
+    "size": "31073798",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio"
+      }
+    ]
+  },
+  "worker": {
+    "filename": "review/full_worker/Pawne_Build2_worker_671s.mp4",
+    "duration": "671.000000",
+    "size": "30970941",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio"
+      }
+    ]
+  }
+}

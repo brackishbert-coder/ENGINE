@@ -1,0 +1,5 @@
+# HIGH-LEVEL, OUT-OF-SYSTEM WORK
+# The packages the 96969 engine needs. Install: python3 -m pip install -r requirements.txt
+# Also needed, outside pip: ffmpeg on the PATH (only for the video file).
+numpy>=2.0
+Pillow>=10.0

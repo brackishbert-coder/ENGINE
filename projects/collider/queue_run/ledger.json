@@ -1,0 +1,517 @@
+[
+ {
+  "id": "D1",
+  "by": "OWNER",
+  "text": "#TRASH organizes only what is in its own queue (for now). The owner suspects it may later organize the whole art space."
+ },
+ {
+  "id": "D2",
+  "by": "OWNER",
+  "text": "Superseded by D22: starting items are laid out at places on the map and fetched."
+ },
+ {
+  "id": "D22",
+  "by": "OWNER",
+  "text": "Story items are filled into the workers' queues at the start; art items are distributed to locations on the map and fetched. The government starts with story and no art."
+ },
+ {
+  "id": "C19",
+  "by": "CHOICE",
+  "text": "The story items are shuffled by the seed and dealt to the five queues in turn."
+ },
+ {
+  "id": "C20",
+  "by": "CHOICE",
+  "text": "Every art unit (every character and part of the three art pictures) is shuffled by the seed and dealt across the non-empty places in turn. An art item is read for places through the story texts the seed paired with it; an art unit paired with no story text has no text."
+ },
+ {
+  "id": "D3",
+  "by": "OWNER",
+  "text": "A worker carrying nothing asks: where do I go for my next item? Carrying a token it asks: where does this belong? If the top of its queue is a question it asks that; if the top is an object it asks: where does this item go?"
+ },
+ {
+  "id": "D4",
+  "by": "OWNER",
+  "text": "A place fits a token when the place's name, interpreted through the worker's grammar, relates to the token."
+ },
+ {
+  "id": "D5",
+  "by": "OWNER",
+  "text": "Who asks first: the worker with the higher uncertainty; a tie goes to the script's order; an unscripted meeting keeps the simulator's coin flip."
+ },
+ {
+  "id": "D6",
+  "by": "OWNER",
+  "text": "The run lasts exactly as long as the command line says."
+ },
+ {
+  "id": "D8",
+  "by": "OWNER",
+  "text": "Underscores join like periods (END_OF_TRANSMISSION is one unit). /* ... */ is a closure. A plain sentence is one closure. Anything standing on its own (a word, or an operator such as = == > < -> + \u2234) is an endpoint: a single unit, not a closure, part of the grammar in the queues or something to be examined by it."
+ },
+ {
+  "id": "D9",
+  "by": "OWNER",
+  "text": "A hyphen with no spaces around it joins like a period (Reza-0 is one unit). With spaces around it, it is a minus endpoint. Spacing matters."
+ },
+ {
+  "id": "D10",
+  "by": "OWNER",
+  "text": "Spaces decide where a new endpoint starts: Reza\u221e is one endpoint, Reza \u221e is two. This replaces the separate period / underscore / hyphen joining for endpoints (universe++ and memory-- are each one)."
+ },
+ {
+  "id": "D11",
+  "by": "OWNER",
+  "text": "A word touching a bracket with no space between is also one unit (bit(1)), alongside the closure (1) and the endpoint 1 inside it."
+ },
+ {
+  "id": "D12",
+  "by": "OWNER",
+  "text": "General rule: anything with no space between is also one unit, alongside every closure inside it. Covers word-touching-bracket (bit(1)) and emoji touching emoji (\ud83d\ude34\ud83d\udcad\ud83e\udd92, \ud83d\udce1\ud83d\udc41\ufe0f)."
+ },
+ {
+  "id": "D13",
+  "by": "OWNER",
+  "text": "Art is mapped to story objects by the seed alone (for now), and the pairs are placed at seed-based locations, not random ones. The owner hopes the art's and the story's nesting and relations come to line up; that is to be watched, not built in."
+ },
+ {
+  "id": "C7",
+  "by": "CHOICE",
+  "text": "The art units are every character and every part of the three art pictures. They are shuffled by the seed and dealt to the story objects in order, starting over if there are more objects than units."
+ },
+ {
+  "id": "D14",
+  "by": "OWNER",
+  "text": "One test for everything, applied to an object's text, closures and paired art together: does it fit the grammar? Checked against three grammars: the original (grammar_001), the extended grammar (grammar_001 plus turned-in rules), and the worker's personal grammar. Fits none: it becomes trash (refuse)."
+ },
+ {
+  "id": "D15",
+  "by": "OWNER",
+  "text": "A new rule is personal until the worker goes to City Hall and turns it in; then it joins the shared extended grammar."
+ },
+ {
+  "id": "D16",
+  "by": "OWNER",
+  "text": "Uncertainty has a fourth part: every new grammar rule a worker holds that it has not turned in at City Hall adds to its uncertainty. Not time-based. Turning the rules in at City Hall clears this part. A worker never has to go."
+ },
+ {
+  "id": "D17",
+  "by": "OWNER",
+  "text": "Fit is exact: an object's text fits when the grammar can produce that exact closure (spacing included); partial fit counts how many of its sub-closures the grammar can produce. Nothing fuzzy, no score."
+ },
+ {
+  "id": "D18",
+  "by": "OWNER",
+  "text": "A pairing fits only when its text AND its paired art both fit. At the start nothing fits (no rule mentions art yet)."
+ },
+ {
+  "id": "D19",
+  "by": "OWNER",
+  "text": "Workers get rules by travelling: a worker is an art character in the five-dimensional world; when it travels a relationship line between two art units, that relation becomes a candidate rule in its personal grammar. The rule produces the two art units and the story objects the seed paired with them (for now)."
+ },
+ {
+  "id": "C8",
+  "by": "CHOICE",
+  "text": "Relationship lines are every line the engine already reads: touch, inside and above from the art picture, link from the structure picture, at character level and at part level. The rule's kind is the relation's kind."
+ },
+ {
+  "id": "D20",
+  "by": "OWNER",
+  "text": "The space is n-dimensional and grows during the run. Nothing caps it at five; nothing is projected down. The government's 17-number packets and agency coordinates and its 20-number codebook sit on their own axes; the world grows to hold them."
+ },
+ {
+  "id": "C9",
+  "by": "CHOICE",
+  "text": "Drawing only: the screen has two axes, so pictures use perspective over every further axis (old weights for axes 2-4, decaying weights past them); the data keep all their axes. The cross-section slices on every axis past the screen's two."
+ },
+ {
+  "id": "D21",
+  "by": "OWNER",
+  "text": "A presented item answers a where-question by being run through the grammar against the names of the town's places; the place(s) it matches most closely are the answer; it can match more than one."
+ },
+ {
+  "id": "C10",
+  "by": "CHOICE",
+  "text": "Each worker starts at a seed-chosen place on the map and on a seed-chosen art character."
+ },
+ {
+  "id": "C11",
+  "by": "CHOICE",
+  "text": "At a meeting each of the two asks once, the first asker first; each question takes four seconds of standing still. Meeting distance and cool-down are the original simulator's (75, 50 s)."
+ },
+ {
+  "id": "C12",
+  "by": "CHOICE",
+  "text": "Most closely matches: the count of sub-closures the item and the place name share that the receiver's grammar (all three levels) can produce."
+ },
+ {
+  "id": "C13",
+  "by": "CHOICE",
+  "text": "A worker told nowhere to go walks to a seed-chosen place (as the original simulator's walkers carried things about)."
+ },
+ {
+  "id": "C14",
+  "by": "CHOICE",
+  "text": "One relationship line is travelled per road point passed; the line is chosen by the seed among the lines at the worker's current art unit, and the worker moves to its other end."
+ },
+ {
+  "id": "C15",
+  "by": "CHOICE",
+  "text": "Order of D3: a question at the top of the queue first; then carrying (where does this belong); then an object at the top of the queue (where does this item go); then where do I go for my next item. An asked question goes to the bottom of the asker's queue."
+ },
+ {
+  "id": "C16",
+  "by": "CHOICE",
+  "text": "Rejected: the best items fit the grammar but point to no place; they go back to the bottom of the presenter's queue. Items that fit nothing are refuse."
+ },
+ {
+  "id": "C17",
+  "by": "CHOICE",
+  "text": "The asker goes to the first of the answer's places (map order). If it asked where an item goes, it takes that item from its queue to carry it."
+ },
+ {
+  "id": "C18",
+  "by": "CHOICE",
+  "text": "Trash grammar: items sit at their art unit's place in the art space; related items (a relationship line, or a shared closure) are pulled together, others pushed apart a little, once a second; groups closer than 0.15 of the spread are rules <trash-k> ::= member | member | ..."
+ },
+ {
+  "id": "C21",
+  "by": "CHOICE",
+  "text": "#TRASH's original queue length is the length of its starting queue (it starts with story items like everyone, D22)."
+ },
+ {
+  "id": "D23",
+  "by": "OWNER",
+  "text": "#TRASH gets slower when it is split: each body moves only on its turn, at the normal speed. It does not get faster and does not keep the same total speed."
+ },
+ {
+  "id": "D24",
+  "by": "OWNER",
+  "text": "The owner accepted every 'what the engine could decide it from' derivation in the decision review; they are to become engine mechanisms."
+ },
+ {
+  "id": "D25",
+  "by": "OWNER",
+  "text": "The three machines act on the town map the workers walk (the displayed map with roads and places), not on Commander Carrot."
+ },
+ {
+  "id": "D26",
+  "by": "OWNER",
+  "text": "Object machine: whenever a worker interacts with an object. Every closure and endpoint is an object and is depicted on the map in higher dimensions through this machine."
+ },
+ {
+  "id": "D27",
+  "by": "OWNER",
+  "text": "Path machine: whenever a worker walks a path, on the map or in the higher dimensions."
+ },
+ {
+  "id": "D28",
+  "by": "OWNER",
+  "text": "Inside: whenever a worker opens a door and goes inside to place an object."
+ },
+ {
+  "id": "D29",
+  "by": "OWNER",
+  "text": "Opening a door to go inside needs a key, under the package's rules: buildings carry cards, buildings sharing a card share the key, a door opens only for a worker holding that card's key. Ron Swansong is one way to get a key; the owner has said there are other ways, not yet named."
+ },
+ {
+  "id": "D30",
+  "by": "OWNER",
+  "text": "There is a single master key that locks and unlocks things. It is placed by the seed; nobody holds it at the start; it has to be found."
+ },
+ {
+  "id": "D31",
+  "by": "OWNER",
+  "text": "Ron Swansong is part of the run (he moves in halfway and is one source of keys)."
+ },
+ {
+  "id": "D32",
+  "by": "OWNER",
+  "text": "The unnamed government employee who keeps everybody on task is part of the run."
+ },
+ {
+  "id": "D33",
+  "by": "OWNER",
+  "text": "The three machines must be able to carry out the story of the three machines."
+ },
+ {
+  "id": "D34",
+  "by": "OWNER",
+  "text": "The three machines hide by swapping: anytime a worker uses the path it may get the path, the object or the inside; using the object may give the path or the inside; using the inside may give the path or the object. The machines make the choice. The town is literal and believes the label, so nobody gets what they think they are getting (the story of the three jugs: water, acid, beer)."
+ },
+ {
+  "id": "D35",
+  "by": "OWNER",
+  "text": "Together the object, the path and the inside form an engine, and it is this engine. So the engine decides when the machines swap."
+ },
+ {
+  "id": "C22",
+  "by": "CHOICE",
+  "text": "How the engine (the three machines) decides, from the story's own motive (never let their true nature be found out): every worker has a tally, per label, of what really happened; the engine gives the outcome that leaves that tally least predictable (highest entropy), and a tie goes to what was reached for. The worker always believes the label. The gap between belief and what happened is a readout."
+ },
+ {
+  "id": "D37",
+  "by": "OWNER",
+  "text": "The three machines' concrete design was approved: objects stacked over the town by nesting; object machine moves isolate / consume / ring / turn chosen by the object's kind (ring for closures and art characters, isolate for emoji, consume for endpoints and art parts, turn for joined units); the town as the slice of a tesseract of the four moves; path machine opens an axis per newly walked road segment; inside places the object one level deeper behind a keyed door."
+ },
+ {
+  "id": "C23",
+  "by": "CHOICE",
+  "text": "When a worker reaches for the inside but the engine gives it the path or the object, the token is left lying at the place (the worker believes it is inside)."
+ },
+ {
+  "id": "C24",
+  "by": "CHOICE",
+  "text": "Interacting with an object means: fetching it, accepting it in an exchange, #TRASH picking it up as refuse, or picking up a placed token. Walking a path means passing from one road point to the next. The master key, until the owner says more, unlocks every door; whoever first comes to where it lies holds it."
+ },
+ {
+  "id": "D36",
+  "by": "OWNER",
+  "text": "Art objects are objects too: the art units (characters and parts) count as objects for the object machine and are depicted in the town's higher dimensions like the story's closures and endpoints."
+ },
+ {
+  "id": "C25",
+  "by": "CHOICE",
+  "text": "When the engine hands a walk to the object machine, it acts on the item the worker carries, or else the first thing lying at the place it walks to; with nothing there it does nothing and says so. When it hands a walk to the inside, the worker is taken inside the place it walks to and nothing is placed. The path machine's axes are the road segments between road points and place doors (the map has more of them than the 70 roads counted at first)."
+ },
+ {
+  "id": "C6",
+  "by": "CHOICE",
+  "text": "A plain sentence is read as two or more words on one line ending with a period. Endpoints are extracted wherever they stand, inside closures too. Any other single symbol (\u221e, \u00d7, comma, period) is its own endpoint."
+ },
+ {
+  "id": "C1",
+  "by": "CHOICE",
+  "text": "The four parts of a worker's uncertainty are weighted equally and added; the fourth part counts one per rule not yet turned in."
+ },
+ {
+  "id": "C2",
+  "by": "CHOICE",
+  "text": "A #TRASH body's queue is split in order: the first half stays, the second half goes to the new body."
+ },
+ {
+  "id": "C3",
+  "by": "CHOICE",
+  "text": "#TRASH's bodies take turns acting (divided attention)."
+ },
+ {
+  "id": "C4",
+  "by": "CHOICE",
+  "text": "#TRASH forces an item when one of its bodies meets a worker."
+ },
+ {
+  "id": "C5",
+  "by": "CHOICE",
+  "text": "The object-and-art pairs are shuffled by the seed and dealt across the non-empty places in turn; a place may hold several."
+ },
+ {
+  "id": "D7",
+  "by": "OWNER",
+  "text": "The story is read as closures, by the engine: every emoji; anything inside ( ), [ ] or { } (across lines); anything inside double or single quotes; things joined by a period are one unit. Every closure and every sub-closure is its own object (( \ud83d\ude34 \ud83d\udecc \ud83d\udcad ) gives four). < and > are left alone for now."
+ },
+ {
+  "id": "P1",
+  "by": "PARKED",
+  "text": "Evening out the queues so nobody ends the run holding more than the others."
+ },
+ {
+  "id": "D38",
+  "by": "OWNER",
+  "text": "Superseded by D41. (Was: an art object triggers the object machine once, when first picked up.)"
+ },
+ {
+  "id": "D39",
+  "by": "OWNER",
+  "text": "The town in its higher dimensions is shown as a fourth panel, beside the street, the art world and the cross-section."
+ },
+ {
+  "id": "C26",
+  "by": "CHOICE",
+  "text": "Drawing the town's dimensions on a flat panel: each axis past the street's two gets a fixed direction on the screen chosen by the seed; a place is drawn where the sum of its coordinates along those directions lands, its rings as circles, its name as it now reads; objects are stacked above where they are, one step per level of nesting. Drawing only; the record keeps every coordinate."
+ },
+ {
+  "id": "D40",
+  "by": "OWNER",
+  "text": "The master key both unlocks any door and lets whoever holds it lock doors against the others."
+ },
+ {
+  "id": "D41",
+  "by": "OWNER",
+  "text": "An art object triggers the object machine every time a new worker touches it (once per worker), not once overall and not continuously."
+ },
+ {
+  "id": "D42",
+  "by": "OWNER",
+  "text": "The master key is kept in the holder's queue. It can be offered, must be offered when it comes to the top of the queue, and can be transferred."
+ },
+ {
+  "id": "D43",
+  "by": "OWNER",
+  "text": "Once any other key is available, the master key stops working."
+ },
+ {
+  "id": "D44",
+  "by": "OWNER",
+  "text": "When the master key is offered, the asker simply takes it (it is not judged by the grammar)."
+ },
+ {
+  "id": "P2",
+  "by": "PARKED",
+  "text": "When the master key's holder locks a door: not decided yet, because that makes the game adversarial and we are not playing that yet. The key can lock, but nothing makes it lock."
+ },
+ {
+  "id": "D45",
+  "by": "OWNER",
+  "text": "What Ron Swansong unlocks is the doodle interpreter's higher-dimensional interpretation of a grammar piece (a piece in a worker's queue), not a picture."
+ },
+ {
+  "id": "D46",
+  "by": "OWNER",
+  "text": "An opened interpretation lets the worker see all the connections the piece has; seeing them, it can combine anything in its queue that is connected to that piece."
+ },
+ {
+  "id": "D47",
+  "by": "OWNER",
+  "text": "Combining connected pieces can make all five: (1) one new object holding them, a closure one level higher; (2) a new grammar rule in the worker's personal grammar, the pieces as its parts; (3) a joined unit, the pieces side by side with no space; (4) a new relationship line between the pieces' paired art; (5) a key (one of the unnamed other ways to get a key; it stops the master key working)."
+ },
+ {
+  "id": "D48",
+  "by": "OWNER",
+  "text": "Each of the five workers is assigned one of the five combine outcomes by the seed at the start, as a rule: that is what combining makes for that worker."
+ },
+ {
+  "id": "D49",
+  "by": "OWNER",
+  "text": "Ron still grants a key each time he opens an interpretation, as in the package: the key for the next building the worker is about to visit whose card it does not hold."
+ },
+ {
+  "id": "D50",
+  "by": "OWNER",
+  "text": "Cards are art objects: each building carries an art object as its card (by the seed). The grammar pieces attached to that art object (the story pieces the seed paired with it) unlock that building's door. There are only keys if Ron unlocks them: a piece is a key only once Ron has opened its interpretation."
+ },
+ {
+  "id": "C27",
+  "by": "CHOICE",
+  "text": "Each building's card is chosen by the seed among the art units that have story pieces paired with them (so every door can have a key). Buildings: every non-empty place."
+ },
+ {
+  "id": "C28",
+  "by": "CHOICE",
+  "text": "Ron Swansong, as in the package: arrives halfway through the run at the Port, goes to City Hall, buys a seed-chosen empty lot, his house goes up in five stages over 60 s, then he moves in. After that he holds sessions: he walks to the worker with the highest uncertainty, stands beside it, and tries odd numbers from 3 up against the lock of the piece at the top of its queue (each lock is a toy product of two primes chosen by the seed); the right factor opens it. A session lasts 20 s; the real count of guesses is recorded. Ron is not a worker: the machines act on workers only."
+ },
+ {
+  "id": "C29",
+  "by": "CHOICE",
+  "text": "Connections of a piece (what an opened interpretation shows): the closures it sits in and the closures inside it, pieces it shares a sub-closure with, and pieces whose paired art shares a relationship line with its paired art. Right after Ron opens a piece, the worker combines it with every connected piece in its queue, by its own outcome (D48). Outcome 1 and 3 take the pieces out of the queue into the new object; outcome 2 and 4 leave them; outcome 5 gives a key to the building the worker is heading to."
+ },
+ {
+  "id": "D51",
+  "by": "OWNER",
+  "text": "Ring is protective: it puts a lock on the place, even if it was already unlocked."
+ },
+ {
+  "id": "D52",
+  "by": "OWNER",
+  "text": "Consume is black and white (black holes and white holes, chess): locations swap places, but the labels say they are the same. That puts the art and the things placed there, which should be there, in conflict, and the conflict manifests in the higher dimensions. (The owner's interpretation, held loosely.)"
+ },
+ {
+  "id": "D53",
+  "by": "OWNER",
+  "text": "The buildings are machines too, and adhere to the same rules as the three machines. What kind of machine each building is comes from its card's art and the grammar that goes with it."
+ },
+ {
+  "id": "D54",
+  "by": "OWNER",
+  "text": "If a place is ringed and then consumed, it does not swap: ringing blocks swapping."
+ },
+ {
+  "id": "D55",
+  "by": "OWNER",
+  "text": "Building types are computed live by the engine from whatever story, data structures, art and people are present (never baked in). Newcomers matter: some people build houses, some rent houses, and some do not live in houses at all."
+ },
+ {
+  "id": "D56",
+  "by": "OWNER",
+  "text": "Anyone can end up inside a house: workers go into houses; newcomers can be invited in; some people break in; some build their own house around themselves and find themselves inside."
+ },
+ {
+  "id": "P3",
+  "by": "PARKED",
+  "text": "Breaking in is left to discovery: right now everybody is naive and does not realize what they can do."
+ },
+ {
+  "id": "D57",
+  "by": "OWNER",
+  "text": "A consumed building swaps with the building whose live mixture is most opposite (black and white); ringed buildings never swap. When several are equally most opposite there is a conflict: an invitation is sent to the other machines, and they must work out a protocol under which to resolve it."
+ },
+ {
+  "id": "D58",
+  "by": "OWNER",
+  "text": "Conflict invitations reuse the package's participation space (offers; accept, redirect, defer, decline; offers that stay open; the chained ledger), through a thin layer that opens one invitation per tied building. GPT's code is not changed."
+ },
+ {
+  "id": "D59",
+  "by": "OWNER",
+  "text": "Accepted the two tightenings: the engine's swap rule must also avoid patterns a worker could learn from its last outcomes (not only keep totals even); the path machine's axes count only true road segments, not the pieces doors split them into."
+ },
+ {
+  "id": "D60",
+  "by": "OWNER",
+  "text": "The art is interpreted by the machines inside the run: when a worker touches an art piece, the machine that answers is how it read the piece, and workers judge art as interpreted, not as originally drawn."
+ },
+ {
+  "id": "D61",
+  "by": "OWNER",
+  "text": "Walking a relationship line in the art is the machine seeing the piece at its end: the path machine's answer on that step is the reading, once per worker per piece."
+ },
+ {
+  "id": "D62",
+  "by": "OWNER",
+  "text": "Pieces are not shown separately: all the art is one canvas, and each piece is an art machine that combines with the others."
+ },
+ {
+  "id": "C32",
+  "by": "CHOICE",
+  "text": "What a reading reaches: object -> the piece itself; path -> the pieces its relationship lines reach; inside -> the parts it holds and the character holding it."
+ },
+ {
+  "id": "C33",
+  "by": "CHOICE",
+  "text": "Combining carries through: pieces a reading reaches join its art machine, and a piece is understood as its whole combined machine. On screen: combined pieces drawn 0.45 of the way toward their machine's middle, with a loop around each machine; unread pieces drawn dim; object/inside at their page place, path in the turned world; inside drawn as the interpreter's own shape."
+ },
+ {
+  "id": "D63",
+  "by": "OWNER",
+  "text": "The owner accepted choices C32 (what each machine reading reaches) and C33 (combining carries through, and how combined art machines are drawn)."
+ },
+ {
+  "id": "D64",
+  "by": "OWNER",
+  "text": "The structure pages are data structure pages: none is assigned to a picture or to a stretch of the film; every one is interpreted and used. Each is laid over the art by the engine's own rule, and every connection any of them draws is used."
+ },
+ {
+  "id": "D65",
+  "by": "OWNER",
+  "text": "The film is not composed by Claude out of pieces: one continuous pass, one art world, one seed, made only with the engine's own drawing, sound and encoding. Converting an input (such as an m4a song) to a format the engine reads, before it goes in, is acceptable."
+ },
+ {
+  "id": "D66",
+  "by": "OWNER",
+  "text": "The engine's own H.264 encoder must genuinely compress; making the film smaller some other way is patchwork."
+ },
+ {
+  "id": "C34",
+  "by": "CHOICE",
+  "text": "The compressing encoder: I_PCM keyframes every 1200 frames (two minutes at 10 per second), P pictures with zero motion and transform-coded differences, quantizer 34; chosen so the 24:48 film fits under 500 MB with pen lines and text intact."
+ },
+ {
+  "id": "C35",
+  "by": "CHOICE",
+  "text": "The first-person panel follows the viewer worker across the art for the whole film; its gauges scale to the range seen so far. The soundtrack's remixes after the song (techno, house, ambient, trance, seeds 1-4) are still Claude's picks."
+ },
+ {
+  "id": "C36",
+  "by": "CHOICE",
+  "text": "The compressing encoder gained: decimation of scattered lone ones (x264's rule), motion per panel (whole samples by default; quarter samples available, off because it saved under 1% here and cost a third more time), and rate control (the quantizer steps once per 10 pictures toward an even share of a target size). This film: target 470 MB, starting quantizer 34, keyframe every 1200 pictures. Measured on the first 30 seconds: the first-person panel takes about 65% of the bits."
+ }
+]

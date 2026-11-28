@@ -1,0 +1,3 @@
+speed 0.55 seek 0.15 rv 22 learn 0.55 | convos 5 talk 0.84 walk 0.29 | tells 22 learned 14 | deliveries [2, 0, 3, 3, 2] | complete at {} | final [3, 9, 6, 5, 5]
+
+STDERR:

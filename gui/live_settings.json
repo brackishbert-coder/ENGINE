@@ -1,0 +1,21 @@
+{
+ "record": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/queue_run/record.json",
+ "town": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/government/sim_source",
+ "main_street": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/government/build10/upstream/pawnee/main_street.json",
+ "art0": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/pictures/art_1.jpg",
+ "art1": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/pictures/art_2.jpg",
+ "art2": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/pictures/art_3.jpg",
+ "page0": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/structures/page_1.json",
+ "page1": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/structures/page_2.json",
+ "page2": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/structures/page_3.json",
+ "page3": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/structures/page_4.json",
+ "page4": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/structures/page_5.json",
+ "page5": "/media/wes/3011d460-f714-417c-92f1-56106ac7f74c/ENGINE/pawne_clean/projects/collider/structures/page_6.json",
+ "live_fps": 5.0,
+ "live_supersample": 1.0,
+ "live_at": 0.0,
+ "live_panel": 2,
+ "viewer": 3,
+ "live_dimensions": 45.0,
+ "live_seek": true
+}

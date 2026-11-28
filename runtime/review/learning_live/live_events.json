@@ -1,0 +1,715 @@
+{
+  "format": "pawne.live-integration.v1",
+  "axioms": [
+    {
+      "number": 1,
+      "key": "axiom-1",
+      "text": "Every sheet is a mark on every other sheet, and every mark is a sheet.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 2,
+      "key": "axiom-2",
+      "text": "There is exactly one sheet, and it can mark itself. It is distinct from all other sheets that are not representations and are on that sheet. Representations are actually full sheets themselves.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 3,
+      "key": "axiom-3",
+      "text": "Every sheet is an observer of itself.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 4,
+      "key": "axiom-4",
+      "text": "For every statistic that there could be, there is a sheet that tracks that statistic.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 5,
+      "key": "axiom-5",
+      "text": "A player may write their own axioms.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 6,
+      "key": "axiom-6",
+      "text": "Any distinction used by the construction must be specified by its marked configuration or by an explicitly declared structural relation.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 7,
+      "key": "axiom-7",
+      "text": "An order specification is itself represented by marks.",
+      "text_status": "partial",
+      "origin": "AI collaborator, Nov 4, 2026; opening sentence only; original continuation explains admissibility R and nonunique successors",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 8,
+      "key": "axiom-8",
+      "text": "The order specification and its amendments belong to the configurations governed by R.",
+      "text_status": "partial",
+      "origin": "AI collaborator, Nov 4, 2026; recovered sentence only; full wording unavailable",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 9,
+      "key": "axiom-9",
+      "text": "A handshake is a marked relationship of reciprocal acknowledgment between distinct player identifiers.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 10,
+      "key": "axiom-10",
+      "text": "A compact distinguishes marks attributed to a player from marks generated under that player's recorded delegation.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 11,
+      "key": "axiom-11",
+      "text": "When a compact supplies no admissible resolution, the construction must not report the dispute as resolved.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 12,
+      "key": "axiom-12",
+      "text": "Every symmetry claim names its transformations and includes the relevant machinery in their action. For a deterministic assignment respecting those transformations, a configuration cannot lose a symmetry in one step; if the assignment is injective, its symmetry group is unchanged. Any claimed exception must identify the changed assumption.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 13,
+      "key": "axiom-13",
+      "text": "EVERY PLAYER IS ME. Every player identifier marks the player who wrote this axiom. Any player may write this axiom.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 14,
+      "key": "axiom-14",
+      "text": "This axiom was written by no player.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 15,
+      "key": "axiom-15",
+      "text": "Axioms can be reordered in any way anybody sees fit. Once the axioms settle into a logical structure, that is the new ordering for the axioms.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 16,
+      "key": "axiom-16",
+      "text": "Every participant may define their own interpretation of an input. No interpretation is privileged by the architecture, and no participant is required to adopt another's interpretation.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted in conversation",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 17,
+      "key": "axiom-17",
+      "text": "Additional axioms may be introduced ad nauseam. No existing axiom may declare the system permanently closed to new axioms.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; conversation wording, restored from incorrectly renamed heuristic catalog",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 18,
+      "key": "axiom-18",
+      "text": "Every preserved remainder may be copied, transformed, and resubmitted as a proposed extension. No transformation alters the original. Acceptance, rejection, and unresolvedness remain distinguishable, and no extension is guaranteed permanence.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted by user Art Bureau of Accuracy",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    }
+  ],
+  "meetings": [
+    {
+      "conversation_index": 0,
+      "time": 8.083333333333334,
+      "characters": [
+        1,
+        2
+      ],
+      "character_tags": [
+        "#io-",
+        "#ONE"
+      ],
+      "place": "General Store",
+      "midpoint": [
+        1575.4166666666704,
+        1971.6875
+      ],
+      "offer_id": "becb931c461bbd8ebda6",
+      "decision": "unresolved",
+      "sheet": "no interpretation selected"
+    },
+    {
+      "conversation_index": 1,
+      "time": 41.25,
+      "characters": [
+        1,
+        3
+      ],
+      "character_tags": [
+        "#io-",
+        "#ZRO"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        900.0,
+        2190.38298834364
+      ],
+      "offer_id": "de1ce036d5e604877fba",
+      "decision": "unresolved",
+      "sheet": "no interpretation selected"
+    },
+    {
+      "conversation_index": 2,
+      "time": 66.25,
+      "characters": [
+        1,
+        4
+      ],
+      "character_tags": [
+        "#io-",
+        "#TRASH"
+      ],
+      "place": "Noodle Hammock",
+      "midpoint": [
+        936.8333333333352,
+        2153.9994455350916
+      ],
+      "offer_id": "bfc5771a4b1eefb5809d",
+      "decision": "unresolved",
+      "sheet": "no interpretation selected"
+    },
+    {
+      "conversation_index": 3,
+      "time": 106.25,
+      "characters": [
+        2,
+        4
+      ],
+      "character_tags": [
+        "#ONE",
+        "#TRASH"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        897.9999999999997,
+        2184.9152298679733
+      ],
+      "offer_id": "5475397cbefff896ac07",
+      "decision": "unresolved",
+      "sheet": "no interpretation selected"
+    }
+  ],
+  "participation": {
+    "format": "pawne-participation-v1",
+    "initial_slots": {
+      "0": "object",
+      "1": "path",
+      "2": "inside"
+    },
+    "events": [],
+    "final_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "unresolved": [
+      {
+        "id": "becb931c461bbd8ebda6",
+        "time": 8.083333333333334,
+        "actor": "#io- + #ONE",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:0:General Store",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "de1ce036d5e604877fba",
+        "time": 41.25,
+        "actor": "#io- + #ZRO",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:1:Toast Across America",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "bfc5771a4b1eefb5809d",
+        "time": 66.25,
+        "actor": "#io- + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:2:Noodle Hammock",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "5475397cbefff896ac07",
+        "time": 106.25,
+        "actor": "#ONE + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:3:Toast Across America",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      }
+    ]
+  },
+  "world_additions": [],
+  "remainder": {
+    "format": "pawne.remainder.v1",
+    "entries": [],
+    "head": ""
+  },
+  "extension_workspace": {
+    "format": "pawne.extension.workspace.v1",
+    "copies": [],
+    "snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "sheet_engine": {
+    "format": "pawne.sheet-live.v1",
+    "plans": [],
+    "status": "attached",
+    "source_images_in_renderer": false,
+    "default_choice": null
+  },
+  "grammar_learning": {
+    "format": "pawne.grammar-learning-witness.v1",
+    "source": "sim2.py make_convo actual rule tell/learn loop",
+    "events": [
+      {
+        "conversation_index": 0,
+        "time": 11.656326530612246,
+        "teller": 2,
+        "listener": 1,
+        "rule": "ending-2",
+        "before": [
+          "ending-3",
+          "first-passage",
+          "opening-inside"
+        ],
+        "after": [
+          "ending-2",
+          "ending-3",
+          "first-passage",
+          "opening-inside"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "ending-2"
+        ],
+        "told_text_sha256": "4464b2e67abf728fa6b465b49c3d676f5dd93d3cc5a8f2dfd4aaa02622e04240"
+      },
+      {
+        "conversation_index": 0,
+        "time": 16.178208616780047,
+        "teller": 1,
+        "listener": 2,
+        "rule": "opening-inside",
+        "before": [
+          "ending-1",
+          "ending-2",
+          "join-clause"
+        ],
+        "after": [
+          "ending-1",
+          "ending-2",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "opening-inside"
+        ],
+        "told_text_sha256": "40bb323995bdf88252459ac286f0f7d81760968cdc53779662256ec731606628"
+      },
+      {
+        "conversation_index": 0,
+        "time": 21.24628117913832,
+        "teller": 2,
+        "listener": 1,
+        "rule": "join-clause",
+        "before": [
+          "ending-2",
+          "ending-3",
+          "first-passage",
+          "opening-inside"
+        ],
+        "after": [
+          "ending-2",
+          "ending-3",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "join-clause"
+        ],
+        "told_text_sha256": "665d0807f8e822e437126c057d406eff1fa207fa54df927061e0e434f3ea14c4"
+      },
+      {
+        "conversation_index": 0,
+        "time": 23.849546485260774,
+        "teller": 1,
+        "listener": 2,
+        "rule": "ending-3",
+        "before": [
+          "ending-1",
+          "ending-2",
+          "opening-inside",
+          "join-clause"
+        ],
+        "after": [
+          "ending-1",
+          "ending-2",
+          "ending-3",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "ending-3"
+        ],
+        "told_text_sha256": "a416be5e3d1a55497831bbb8b054d148666c192dd59373bb8d3e3fbaa501bcd7"
+      },
+      {
+        "conversation_index": 1,
+        "time": 48.64140589569161,
+        "teller": 3,
+        "listener": 1,
+        "rule": "ending-4",
+        "before": [
+          "ending-2",
+          "ending-3",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "after": [
+          "ending-2",
+          "ending-3",
+          "ending-4",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "ending-4"
+        ],
+        "told_text_sha256": "a9d9d29acf71e69a38e4680a2b826319e68a081cc73b3a15c043bf0b5fa004e8"
+      },
+      {
+        "conversation_index": 1,
+        "time": 52.10421768707483,
+        "teller": 1,
+        "listener": 3,
+        "rule": "ending-3",
+        "before": [
+          "dream-forward",
+          "ending-4",
+          "opening"
+        ],
+        "after": [
+          "dream-forward",
+          "ending-3",
+          "ending-4",
+          "opening"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "ending-3"
+        ],
+        "told_text_sha256": "a416be5e3d1a55497831bbb8b054d148666c192dd59373bb8d3e3fbaa501bcd7"
+      },
+      {
+        "conversation_index": 1,
+        "time": 56.633038548752836,
+        "teller": 3,
+        "listener": 1,
+        "rule": "dream-forward",
+        "before": [
+          "ending-2",
+          "ending-3",
+          "ending-4",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "after": [
+          "dream-forward",
+          "ending-2",
+          "ending-3",
+          "ending-4",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "dream-forward"
+        ],
+        "told_text_sha256": "5c8a9107310b644c48d6177c0916dd8751c27287a13d16b6fe5dcfd60be2f915"
+      },
+      {
+        "conversation_index": 1,
+        "time": 60.647981859410436,
+        "teller": 1,
+        "listener": 3,
+        "rule": "dream-forward",
+        "before": [
+          "dream-forward",
+          "ending-3",
+          "ending-4",
+          "opening"
+        ],
+        "after": [
+          "dream-forward",
+          "ending-3",
+          "ending-4",
+          "opening"
+        ],
+        "reported_learned": false,
+        "learned_delta": [],
+        "told_text_sha256": "5c8a9107310b644c48d6177c0916dd8751c27287a13d16b6fe5dcfd60be2f915"
+      },
+      {
+        "conversation_index": 2,
+        "time": 71.52224489795918,
+        "teller": 4,
+        "listener": 1,
+        "rule": "dream-backward",
+        "before": [
+          "dream-forward",
+          "ending-2",
+          "ending-3",
+          "ending-4",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "after": [
+          "dream-forward",
+          "ending-2",
+          "ending-3",
+          "ending-4",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": false,
+        "learned_delta": [],
+        "told_text_sha256": "f38de629a1644787444576865975eccd1082790744095508635e3eb609b69702"
+      },
+      {
+        "conversation_index": 2,
+        "time": 76.51632653061225,
+        "teller": 1,
+        "listener": 4,
+        "rule": "opening-inside",
+        "before": [
+          "dream-backward",
+          "gap",
+          "second-passage"
+        ],
+        "after": [
+          "dream-backward",
+          "gap",
+          "second-passage"
+        ],
+        "reported_learned": false,
+        "learned_delta": [],
+        "told_text_sha256": "40bb323995bdf88252459ac286f0f7d81760968cdc53779662256ec731606628"
+      },
+      {
+        "conversation_index": 2,
+        "time": 97.91986394557823,
+        "teller": 4,
+        "listener": 1,
+        "rule": "second-passage",
+        "before": [
+          "dream-forward",
+          "ending-2",
+          "ending-3",
+          "ending-4",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "after": [
+          "dream-forward",
+          "ending-2",
+          "ending-3",
+          "ending-4",
+          "first-passage",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": false,
+        "learned_delta": [],
+        "told_text_sha256": "902d72baa91c47d16833c92fda1f802b34997e4374053879190fb33f8511b627"
+      },
+      {
+        "conversation_index": 3,
+        "time": 113.44823129251701,
+        "teller": 4,
+        "listener": 2,
+        "rule": "gap",
+        "before": [
+          "ending-1",
+          "ending-2",
+          "ending-3",
+          "opening-inside",
+          "join-clause"
+        ],
+        "after": [
+          "ending-1",
+          "ending-2",
+          "ending-3",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": false,
+        "learned_delta": [],
+        "told_text_sha256": "acf45b34ce2ab2dbf96e959ca974869c5631b796f6b63dbfcdae1acbc30e6654"
+      },
+      {
+        "conversation_index": 3,
+        "time": 118.94809523809523,
+        "teller": 2,
+        "listener": 4,
+        "rule": "join-clause",
+        "before": [
+          "dream-backward",
+          "gap",
+          "second-passage"
+        ],
+        "after": [
+          "dream-backward",
+          "gap",
+          "second-passage",
+          "join-clause"
+        ],
+        "reported_learned": true,
+        "learned_delta": [
+          "join-clause"
+        ],
+        "told_text_sha256": "665d0807f8e822e437126c057d406eff1fa207fa54df927061e0e434f3ea14c4"
+      },
+      {
+        "conversation_index": 3,
+        "time": 123.92222222222222,
+        "teller": 4,
+        "listener": 2,
+        "rule": "dream-backward",
+        "before": [
+          "ending-1",
+          "ending-2",
+          "ending-3",
+          "opening-inside",
+          "join-clause"
+        ],
+        "after": [
+          "ending-1",
+          "ending-2",
+          "ending-3",
+          "opening-inside",
+          "join-clause"
+        ],
+        "reported_learned": false,
+        "learned_delta": [],
+        "told_text_sha256": "f38de629a1644787444576865975eccd1082790744095508635e3eb609b69702"
+      }
+    ],
+    "meeting_counts": {
+      "0": 4,
+      "1": 4,
+      "2": 3,
+      "3": 3
+    },
+    "modifies_knowledge": false,
+    "adds_synthetic_dialogue": false
+  }
+}

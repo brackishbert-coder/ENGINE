@@ -1,0 +1,11 @@
+HIGH-LEVEL, OUT-OF-SYSTEM WORK
+character: #ZRO
+films: 1
+jobs: follow
+liking: follow 0
+met: #io+, #io-, #ONE, #TRASH
+places: the loop, the party
+carried: 
+history:
+- film 0: started with follow
+- film 1: kept follow

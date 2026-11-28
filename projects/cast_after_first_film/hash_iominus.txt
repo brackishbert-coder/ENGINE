@@ -1,0 +1,11 @@
+HIGH-LEVEL, OUT-OF-SYSTEM WORK
+character: #io-
+films: 1
+jobs: ask
+liking: ask 3
+met: #io+, #ONE, #ZRO, #TRASH
+places: the loop, the crossroads, the fork, the many doors, the party
+carried: found another way out of the many doors
+history:
+- film 0: started with ask
+- film 1: kept ask

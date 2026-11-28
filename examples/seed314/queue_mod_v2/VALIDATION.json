@@ -1,0 +1,21 @@
+{
+  "seed": 314,
+  "questions": 54,
+  "per_paper": {
+    "ASYM": 18,
+    "RIEM": 18,
+    "CHESS": 18
+  },
+  "actors": {
+    "#io+": 10,
+    "#io-": 11,
+    "#ONE": 12,
+    "#ZRO": 11,
+    "#TRASH": 10
+  },
+  "all_questions_unmodified": true,
+  "all_open": true,
+  "unresolved_dependencies": 0,
+  "original_BNF_modified": false,
+  "engine_executed": false
+}

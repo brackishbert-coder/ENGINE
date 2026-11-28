@@ -1,0 +1,61 @@
+Listening sheet. For each voice mark: clear / muddy / wrong word, and note anything odd.
+
+alto:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+baritone:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+bass:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+child:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+elder:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+narrator:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+robot:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+soprano:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+tenor:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______
+
+whisper:
+   Good morning. Is the light on at the yellow house?
+   Seven small boats came back before the rain, and nobody said a word.
+   Wait. Did you say the bakery opens at five?
+   clear / muddy / wrong word: ______   notes: ______

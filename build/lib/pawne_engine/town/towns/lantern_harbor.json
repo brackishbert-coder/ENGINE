@@ -1,0 +1,37 @@
+{
+  "name": "Lantern Harbor",
+  "width": 2000,
+  "height": 1500,
+  "grid": {"xs": [360, 760, 1160, 1560], "ys": [620, 940, 1240]},
+  "chains": [
+    {"from": [0, 0], "points": [[360, 420], [560, 300]]},
+    {"from": [3, 0], "points": [[1560, 420], [1700, 300]]},
+    {"from": [0, 2], "points": [[260, 1340]]}
+  ],
+  "land": [
+    [[200, 520], [700, 480], [1300, 500], [1800, 540], [1880, 900], [1800, 1320], [1200, 1440], [500, 1420], [220, 1300], [160, 900]],
+    [[300, 520], [420, 240], [700, 200], [780, 400], [700, 500]],
+    [[1450, 520], [1560, 260], [1860, 240], [1900, 440], [1800, 540]]
+  ],
+  "water": [[[1000, 520], [1010, 700], [1030, 880], [1100, 1000], [1200, 1100]]],
+  "places": [
+    {"name": "Town Hall", "kind": "civic", "x": 1160, "y": 520},
+    {"name": "Library", "kind": "civic", "x": 760, "y": 520},
+    {"name": "Post Office", "kind": "civic", "x": 1560, "y": 520},
+    {"name": "Clock Tower", "kind": "square", "x": 960, "y": 800},
+    {"name": "Bakery", "kind": "shop", "x": 560, "y": 820},
+    {"name": "Tea House", "kind": "shop", "x": 760, "y": 1060},
+    {"name": "Hardware Store", "kind": "shop", "x": 1360, "y": 800},
+    {"name": "Lamp Shop", "kind": "shop", "x": 1560, "y": 1060},
+    {"name": "Old Mill", "kind": "civic", "x": 1160, "y": 1060},
+    {"name": "Harbor", "kind": "park", "x": 360, "y": 1060},
+    {"name": "Orchard", "kind": "park", "x": 560, "y": 330},
+    {"name": "Meadow", "kind": "park", "x": 1700, "y": 330},
+    {"name": "Blue House", "kind": "home", "x": 460, "y": 1330},
+    {"name": "Green House", "kind": "home", "x": 760, "y": 1340},
+    {"name": "Yellow House", "kind": "home", "x": 1060, "y": 1340},
+    {"name": "Red House", "kind": "home", "x": 1360, "y": 1340},
+    {"name": "Empty lot one", "kind": "empty", "x": 1700, "y": 1320},
+    {"name": "Empty lot two", "kind": "empty", "x": 1760, "y": 800}
+  ]
+}

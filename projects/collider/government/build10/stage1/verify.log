@@ -1,0 +1,49 @@
+test_18_axioms_18_heuristics (test_assembly.TestAssembly.test_18_axioms_18_heuristics) ... ok
+test_heuristics_do_not_edit_axioms (test_assembly.TestAssembly.test_heuristics_do_not_edit_axioms) ... ok
+test_integrity (test_assembly.TestAssembly.test_integrity) ... ok
+test_no_autoswap (test_assembly.TestAssembly.test_no_autoswap) ... ok
+test_non_enforcing_detach (test_assembly.TestAssembly.test_non_enforcing_detach) ... ok
+test_open_external_interpreter (test_assembly.TestAssembly.test_open_external_interpreter) ... ok
+test_original_machine_source_present (test_assembly.TestAssembly.test_original_machine_source_present) ... ok
+test_three_original_art (test_assembly.TestAssembly.test_three_original_art) ... ok
+test_detach (test_runtime.TestLive.test_detach) ... ok
+test_duplicate_conversation (test_runtime.TestLive.test_duplicate_conversation) ... ok
+test_explicit_swap_and_time (test_runtime.TestLive.test_explicit_swap_and_time) ... ok
+test_extension_runtime (test_runtime.TestLive.test_extension_runtime) ... ok
+test_missing_choice_keeps_offer (test_runtime.TestLive.test_missing_choice_keeps_offer) ... ok
+test_no_addition_on_decline (test_runtime.TestLive.test_no_addition_on_decline) ... ok
+test_original_line_replay (test_runtime.TestLive.test_original_line_replay) ... ok
+test_patch_original_unchanged (test_runtime.TestLive.test_patch_original_unchanged) ... ok
+test_real_character_names (test_runtime.TestLive.test_real_character_names) ... ok
+test_replay_does_not_fake_geometry (test_runtime.TestLive.test_replay_does_not_fake_geometry) ... ok
+test_sources_independent (test_runtime.TestLive.test_sources_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.062s
+
+OK
+{
+  "source_integrity_ok": true,
+  "checked_files": 37,
+  "mismatched": [],
+  "axioms": 18,
+  "heuristics": 18,
+  "partial_axiom_wording": [
+    7,
+    8
+  ],
+  "three_machine_identities": [
+    "object",
+    "path",
+    "inside"
+  ],
+  "open_interpreter_api": true,
+  "optional_choice_api": true,
+  "extension_cycle": true,
+  "actual_simulator_meeting_hook": "integration/patch.py",
+  "full_ron_keys_film_render": "NOT VERIFIED: requires original saved sim/audio/sprite state and dependencies",
+  "object_path_execution_callbacks": "NOT CONNECTED: original algorithms preserved as source",
+  "v42_audio_and_structures": "PRESERVED; NO DEFAULT INTERPRETER",
+  "original_art": "PRESERVED; not yet enacted as live sprites",
+  "heuristic_wrapper": "PASSIVE; copied from registry; never runtime enforcement"
+}

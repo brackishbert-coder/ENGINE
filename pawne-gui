@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# HIGH-LEVEL, OUT-OF-SYSTEM WORK
+# Opens the engine's window. Run it from anywhere; it finds its own folder.
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+exec python3 gui/pawne_gui.py "$@"

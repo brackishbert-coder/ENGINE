@@ -1,0 +1,1 @@
+speed 0.55 seek 0.15 rv 22 learn 0.55 | convos 39 talk 0.65 walk 0.34 | tells 160 learned 60 | deliveries [22, 19, 26, 18, 14] | complete at {0: 1174, 1: 1021, 2: 1158, 3: 1090, 4: 914} | final [15, 15, 15, 15, 15]

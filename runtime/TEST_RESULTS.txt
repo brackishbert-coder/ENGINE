@@ -1,0 +1,1 @@
+Tests: 0\nSmoke: SIMULATOR VERIFIED: 4 real meetings, 14 actual grammar exchange witnesses, 8 rules learned; 0 automatic world additions

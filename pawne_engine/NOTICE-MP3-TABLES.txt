@@ -1,0 +1,3 @@
+readers/mp3_tables.py holds constant tables (Huffman codes, band sizes, windows) taken from minimp3,
+https://github.com/lieff/minimp3, which its authors dedicated to the public domain (CC0 1.0).
+The decoding steps in readers/mp3.py follow that code.

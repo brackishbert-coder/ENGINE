@@ -1,0 +1,1392 @@
+{
+  "format": "pawne.live-integration.v1",
+  "axioms": [
+    {
+      "number": 1,
+      "key": "axiom-1",
+      "text": "Every sheet is a mark on every other sheet, and every mark is a sheet.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 2,
+      "key": "axiom-2",
+      "text": "There is exactly one sheet, and it can mark itself. It is distinct from all other sheets that are not representations and are on that sheet. Representations are actually full sheets themselves.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 3,
+      "key": "axiom-3",
+      "text": "Every sheet is an observer of itself.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 4,
+      "key": "axiom-4",
+      "text": "For every statistic that there could be, there is a sheet that tracks that statistic.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 5,
+      "key": "axiom-5",
+      "text": "A player may write their own axioms.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 6,
+      "key": "axiom-6",
+      "text": "Any distinction used by the construction must be specified by its marked configuration or by an explicitly declared structural relation.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 7,
+      "key": "axiom-7",
+      "text": "An order specification is itself represented by marks.",
+      "text_status": "partial",
+      "origin": "AI collaborator, Nov 4, 2026; opening sentence only; original continuation explains admissibility R and nonunique successors",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 8,
+      "key": "axiom-8",
+      "text": "The order specification and its amendments belong to the configurations governed by R.",
+      "text_status": "partial",
+      "origin": "AI collaborator, Nov 4, 2026; recovered sentence only; full wording unavailable",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 9,
+      "key": "axiom-9",
+      "text": "A handshake is a marked relationship of reciprocal acknowledgment between distinct player identifiers.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 10,
+      "key": "axiom-10",
+      "text": "A compact distinguishes marks attributed to a player from marks generated under that player's recorded delegation.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 11,
+      "key": "axiom-11",
+      "text": "When a compact supplies no admissible resolution, the construction must not report the dispute as resolved.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 12,
+      "key": "axiom-12",
+      "text": "Every symmetry claim names its transformations and includes the relevant machinery in their action. For a deterministic assignment respecting those transformations, a configuration cannot lose a symmetry in one step; if the assignment is injective, its symmetry group is unchanged. Any claimed exception must identify the changed assumption.",
+      "text_status": "quoted",
+      "origin": "AI collaborator, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 13,
+      "key": "axiom-13",
+      "text": "EVERY PLAYER IS ME. Every player identifier marks the player who wrote this axiom. Any player may write this axiom.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 14,
+      "key": "axiom-14",
+      "text": "This axiom was written by no player.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 15,
+      "key": "axiom-15",
+      "text": "Axioms can be reordered in any way anybody sees fit. Once the axioms settle into a logical structure, that is the new ordering for the axioms.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 16,
+      "key": "axiom-16",
+      "text": "Every participant may define their own interpretation of an input. No interpretation is privileged by the architecture, and no participant is required to adopt another's interpretation.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted in conversation",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 17,
+      "key": "axiom-17",
+      "text": "Additional axioms may be introduced ad nauseam. No existing axiom may declare the system permanently closed to new axioms.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; conversation wording, restored from incorrectly renamed heuristic catalog",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 18,
+      "key": "axiom-18",
+      "text": "Every preserved remainder may be copied, transformed, and resubmitted as a proposed extension. No transformation alters the original. Acceptance, rejection, and unresolvedness remain distinguishable, and no extension is guaranteed permanence.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted by user Art Bureau of Accuracy",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    }
+  ],
+  "meetings": [
+    {
+      "conversation_index": 0,
+      "time": 8.083333333333334,
+      "characters": [
+        1,
+        2
+      ],
+      "character_tags": [
+        "#io-",
+        "#ONE"
+      ],
+      "place": "General Store",
+      "midpoint": [
+        1575.4166666666704,
+        1971.6875
+      ],
+      "offer_id": "becb931c461bbd8ebda6",
+      "decision": "unresolved",
+      "sheet": "plan proposed; not executed"
+    },
+    {
+      "conversation_index": 1,
+      "time": 41.25,
+      "characters": [
+        1,
+        3
+      ],
+      "character_tags": [
+        "#io-",
+        "#ZRO"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        900.0,
+        2190.38298834364
+      ],
+      "offer_id": "de1ce036d5e604877fba",
+      "decision": "unresolved",
+      "sheet": "no interpretation selected"
+    },
+    {
+      "conversation_index": 2,
+      "time": 66.25,
+      "characters": [
+        1,
+        4
+      ],
+      "character_tags": [
+        "#io-",
+        "#TRASH"
+      ],
+      "place": "Noodle Hammock",
+      "midpoint": [
+        936.8333333333352,
+        2153.9994455350916
+      ],
+      "offer_id": "bfc5771a4b1eefb5809d",
+      "decision": "unresolved",
+      "sheet": "no interpretation selected"
+    },
+    {
+      "conversation_index": 3,
+      "time": 106.25,
+      "characters": [
+        2,
+        4
+      ],
+      "character_tags": [
+        "#ONE",
+        "#TRASH"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        897.9999999999997,
+        2184.9152298679733
+      ],
+      "offer_id": "5475397cbefff896ac07",
+      "decision": "unresolved",
+      "sheet": "no interpretation selected"
+    }
+  ],
+  "participation": {
+    "format": "pawne-participation-v1",
+    "initial_slots": {
+      "0": "object",
+      "1": "path",
+      "2": "inside"
+    },
+    "events": [],
+    "final_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "unresolved": [
+      {
+        "id": "becb931c461bbd8ebda6",
+        "time": 8.083333333333334,
+        "actor": "#io- + #ONE",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:0:General Store",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "de1ce036d5e604877fba",
+        "time": 41.25,
+        "actor": "#io- + #ZRO",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:1:Toast Across America",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "bfc5771a4b1eefb5809d",
+        "time": 66.25,
+        "actor": "#io- + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:2:Noodle Hammock",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "5475397cbefff896ac07",
+        "time": 106.25,
+        "actor": "#ONE + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:3:Toast Across America",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      }
+    ]
+  },
+  "world_additions": [],
+  "remainder": {
+    "format": "pawne.remainder.v1",
+    "entries": [],
+    "head": ""
+  },
+  "extension_workspace": {
+    "format": "pawne.extension.workspace.v1",
+    "copies": [],
+    "snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "sheet_engine": {
+    "format": "pawne.sheet-live.v1",
+    "plans": [
+      {
+        "conversation_index": 0,
+        "offer_id": "becb931c461bbd8ebda6",
+        "reader_id": "topology.synthetic",
+        "state_id": "sample",
+        "interpretation_id": "sample-test-author",
+        "observation_digest": "e61b9f584dbe27741cef6e9ee440831d7d94470c0871b0871541f0308916efea",
+        "plan": {
+          "schema": "pawne.sheet-director-plan.v1",
+          "reader_id": "topology.synthetic",
+          "state_id": "sample",
+          "observation_digest": "e61b9f584dbe27741cef6e9ee440831d7d94470c0871b0871541f0308916efea",
+          "interpretation_id": "sample-test-author",
+          "instructions": [
+            {
+              "operation": "stroke",
+              "group": "ink_0",
+              "coordinates": [
+                [
+                  150.12,
+                  155.0
+                ],
+                [
+                  149.23,
+                  159.3
+                ],
+                [
+                  147.36,
+                  163.68
+                ],
+                [
+                  144.55,
+                  167.97
+                ],
+                [
+                  140.86,
+                  172.05
+                ],
+                [
+                  136.4,
+                  175.75
+                ],
+                [
+                  131.28,
+                  178.94
+                ],
+                [
+                  125.68,
+                  181.52
+                ],
+                [
+                  119.77,
+                  183.4
+                ],
+                [
+                  113.73,
+                  184.52
+                ],
+                [
+                  107.74,
+                  184.88
+                ],
+                [
+                  101.99,
+                  184.49
+                ],
+                [
+                  96.64,
+                  183.38
+                ],
+                [
+                  91.82,
+                  181.65
+                ],
+                [
+                  87.64,
+                  179.38
+                ],
+                [
+                  84.17,
+                  176.68
+                ],
+                [
+                  81.47,
+                  173.68
+                ],
+                [
+                  79.54,
+                  170.49
+                ],
+                [
+                  78.37,
+                  167.21
+                ],
+                [
+                  77.92,
+                  163.96
+                ],
+                [
+                  78.14,
+                  160.8
+                ],
+                [
+                  78.96,
+                  157.8
+                ],
+                [
+                  80.3,
+                  155.0
+                ],
+                [
+                  82.11,
+                  152.41
+                ],
+                [
+                  84.31,
+                  150.04
+                ],
+                [
+                  86.84,
+                  147.86
+                ],
+                [
+                  89.67,
+                  145.87
+                ],
+                [
+                  92.77,
+                  144.04
+                ],
+                [
+                  96.1,
+                  142.35
+                ],
+                [
+                  99.67,
+                  140.79
+                ],
+                [
+                  103.45,
+                  139.36
+                ],
+                [
+                  107.43,
+                  138.07
+                ],
+                [
+                  111.61,
+                  136.96
+                ],
+                [
+                  115.94,
+                  136.08
+                ],
+                [
+                  120.38,
+                  135.47
+                ],
+                [
+                  124.87,
+                  135.2
+                ],
+                [
+                  129.32,
+                  135.34
+                ],
+                [
+                  133.65,
+                  135.96
+                ],
+                [
+                  137.72,
+                  137.09
+                ],
+                [
+                  141.43,
+                  138.78
+                ],
+                [
+                  144.64,
+                  141.04
+                ],
+                [
+                  147.22,
+                  143.85
+                ],
+                [
+                  149.05,
+                  147.16
+                ],
+                [
+                  150.05,
+                  150.91
+                ],
+                [
+                  150.12,
+                  155.0
+                ]
+              ],
+              "color": "green",
+              "layer": "ink",
+              "frames": 0,
+              "milliseconds": 0,
+              "caption": ""
+            },
+            {
+              "operation": "draw",
+              "group": "ink_0",
+              "coordinates": [],
+              "color": "green",
+              "layer": "ink",
+              "frames": 7,
+              "milliseconds": 110,
+              "caption": "Reader: topology.synthetic"
+            },
+            {
+              "operation": "stroke",
+              "group": "ink_1",
+              "coordinates": [
+                [
+                  355.2,
+                  155.0
+                ],
+                [
+                  350.87,
+                  157.68
+                ],
+                [
+                  346.6,
+                  160.31
+                ],
+                [
+                  342.24,
+                  163.08
+                ],
+                [
+                  337.62,
+                  166.14
+                ],
+                [
+                  332.62,
+                  169.55
+                ],
+                [
+                  327.21,
+                  173.26
+                ],
+                [
+                  321.46,
+                  177.1
+                ],
+                [
+                  315.56,
+                  180.82
+                ],
+                [
+                  309.8,
+                  184.09
+                ],
+                [
+                  304.53,
+                  186.6
+                ],
+                [
+                  300.12,
+                  188.07
+                ],
+                [
+                  296.87,
+                  188.32
+                ],
+                [
+                  295.03,
+                  187.29
+                ],
+                [
+                  294.71,
+                  185.06
+                ],
+                [
+                  295.87,
+                  181.83
+                ],
+                [
+                  298.36,
+                  177.88
+                ],
+                [
+                  301.89,
+                  173.55
+                ],
+                [
+                  306.16,
+                  169.18
+                ],
+                [
+                  310.83,
+                  165.02
+                ],
+                [
+                  315.61,
+                  161.25
+                ],
+                [
+                  320.3,
+                  157.93
+                ],
+                [
+                  324.8,
+                  155.0
+                ],
+                [
+                  329.13,
+                  152.32
+                ],
+                [
+                  333.4,
+                  149.69
+                ],
+                [
+                  337.76,
+                  146.92
+                ],
+                [
+                  342.38,
+                  143.86
+                ],
+                [
+                  347.38,
+                  140.45
+                ],
+                [
+                  352.79,
+                  136.74
+                ],
+                [
+                  358.54,
+                  132.9
+                ],
+                [
+                  364.44,
+                  129.18
+                ],
+                [
+                  370.2,
+                  125.91
+                ],
+                [
+                  375.47,
+                  123.4
+                ],
+                [
+                  379.88,
+                  121.93
+                ],
+                [
+                  383.13,
+                  121.68
+                ],
+                [
+                  384.97,
+                  122.71
+                ],
+                [
+                  385.29,
+                  124.94
+                ],
+                [
+                  384.13,
+                  128.17
+                ],
+                [
+                  381.64,
+                  132.12
+                ],
+                [
+                  378.11,
+                  136.45
+                ],
+                [
+                  373.84,
+                  140.82
+                ],
+                [
+                  369.17,
+                  144.98
+                ],
+                [
+                  364.39,
+                  148.75
+                ],
+                [
+                  359.7,
+                  152.07
+                ],
+                [
+                  355.2,
+                  155.0
+                ]
+              ],
+              "color": "cyan",
+              "layer": "ink",
+              "frames": 0,
+              "milliseconds": 0,
+              "caption": ""
+            },
+            {
+              "operation": "draw",
+              "group": "ink_1",
+              "coordinates": [],
+              "color": "green",
+              "layer": "ink",
+              "frames": 7,
+              "milliseconds": 110,
+              "caption": "Reader: topology.synthetic"
+            },
+            {
+              "operation": "stroke",
+              "group": "ink_2",
+              "coordinates": [
+                [
+                  579.94,
+                  155.0
+                ],
+                [
+                  577.01,
+                  156.6
+                ],
+                [
+                  574.4,
+                  158.37
+                ],
+                [
+                  571.6,
+                  160.77
+                ],
+                [
+                  568.16,
+                  164.02
+                ],
+                [
+                  563.88,
+                  168.0
+                ],
+                [
+                  558.91,
+                  172.26
+                ],
+                [
+                  553.72,
+                  176.1
+                ],
+                [
+                  548.99,
+                  178.82
+                ],
+                [
+                  545.39,
+                  179.9
+                ],
+                [
+                  543.37,
+                  179.16
+                ],
+                [
+                  543.06,
+                  176.85
+                ],
+                [
+                  544.16,
+                  173.55
+                ],
+                [
+                  546.09,
+                  170.0
+                ],
+                [
+                  548.14,
+                  166.9
+                ],
+                [
+                  549.65,
+                  164.73
+                ],
+                [
+                  550.28,
+                  163.58
+                ],
+                [
+                  550.04,
+                  163.17
+                ],
+                [
+                  549.33,
+                  162.97
+                ],
+                [
+                  548.76,
+                  162.36
+                ],
+                [
+                  548.99,
+                  160.89
+                ],
+                [
+                  550.53,
+                  158.37
+                ],
+                [
+                  553.53,
+                  155.0
+                ],
+                [
+                  557.77,
+                  151.26
+                ],
+                [
+                  562.72,
+                  147.8
+                ],
+                [
+                  567.71,
+                  145.17
+                ],
+                [
+                  572.14,
+                  143.73
+                ],
+                [
+                  575.66,
+                  143.43
+                ],
+                [
+                  578.24,
+                  143.9
+                ],
+                [
+                  580.21,
+                  144.53
+                ],
+                [
+                  582.1,
+                  144.68
+                ],
+                [
+                  584.45,
+                  143.89
+                ],
+                [
+                  587.58,
+                  142.01
+                ],
+                [
+                  591.52,
+                  139.32
+                ],
+                [
+                  595.89,
+                  136.4
+                ],
+                [
+                  600.03,
+                  133.99
+                ],
+                [
+                  603.19,
+                  132.77
+                ],
+                [
+                  604.7,
+                  133.16
+                ],
+                [
+                  604.2,
+                  135.22
+                ],
+                [
+                  601.74,
+                  138.59
+                ],
+                [
+                  597.74,
+                  142.68
+                ],
+                [
+                  592.91,
+                  146.77
+                ],
+                [
+                  587.99,
+                  150.31
+                ],
+                [
+                  583.57,
+                  153.03
+                ],
+                [
+                  579.94,
+                  155.0
+                ]
+              ],
+              "color": "yellow",
+              "layer": "ink",
+              "frames": 0,
+              "milliseconds": 0,
+              "caption": ""
+            },
+            {
+              "operation": "draw",
+              "group": "ink_2",
+              "coordinates": [],
+              "color": "green",
+              "layer": "ink",
+              "frames": 7,
+              "milliseconds": 110,
+              "caption": "Reader: topology.synthetic"
+            },
+            {
+              "operation": "stroke",
+              "group": "ink_3",
+              "coordinates": [
+                [
+                  147.78,
+                  309.0
+                ],
+                [
+                  142.96,
+                  313.57
+                ],
+                [
+                  137.58,
+                  317.78
+                ],
+                [
+                  131.83,
+                  321.52
+                ],
+                [
+                  125.87,
+                  324.72
+                ],
+                [
+                  119.85,
+                  327.34
+                ],
+                [
+                  113.94,
+                  329.37
+                ],
+                [
+                  108.24,
+                  330.8
+                ],
+                [
+                  102.87,
+                  331.67
+                ],
+                [
+                  97.89,
+                  332.04
+                ],
+                [
+                  93.37,
+                  331.94
+                ],
+                [
+                  89.34,
+                  331.45
+                ],
+                [
+                  85.82,
+                  330.62
+                ],
+                [
+                  82.81,
+                  329.5
+                ],
+                [
+                  80.31,
+                  328.12
+                ],
+                [
+                  78.34,
+                  326.53
+                ],
+                [
+                  76.88,
+                  324.72
+                ],
+                [
+                  75.94,
+                  322.7
+                ],
+                [
+                  75.55,
+                  320.45
+                ],
+                [
+                  75.71,
+                  317.97
+                ],
+                [
+                  76.47,
+                  315.24
+                ],
+                [
+                  77.85,
+                  312.25
+                ],
+                [
+                  79.88,
+                  309.0
+                ],
+                [
+                  82.59,
+                  305.52
+                ],
+                [
+                  85.97,
+                  301.84
+                ],
+                [
+                  90.03,
+                  298.02
+                ],
+                [
+                  94.73,
+                  294.14
+                ],
+                [
+                  100.02,
+                  290.3
+                ],
+                [
+                  105.8,
+                  286.61
+                ],
+                [
+                  111.97,
+                  283.21
+                ],
+                [
+                  118.38,
+                  280.22
+                ],
+                [
+                  124.88,
+                  277.76
+                ],
+                [
+                  131.29,
+                  275.95
+                ],
+                [
+                  137.41,
+                  274.88
+                ],
+                [
+                  143.06,
+                  274.62
+                ],
+                [
+                  148.06,
+                  275.22
+                ],
+                [
+                  152.24,
+                  276.67
+                ],
+                [
+                  155.48,
+                  278.94
+                ],
+                [
+                  157.67,
+                  281.96
+                ],
+                [
+                  158.73,
+                  285.65
+                ],
+                [
+                  158.65,
+                  289.87
+                ],
+                [
+                  157.45,
+                  294.47
+                ],
+                [
+                  155.16,
+                  299.3
+                ],
+                [
+                  151.9,
+                  304.19
+                ],
+                [
+                  147.78,
+                  309.0
+                ]
+              ],
+              "color": "orange",
+              "layer": "ink",
+              "frames": 0,
+              "milliseconds": 0,
+              "caption": ""
+            },
+            {
+              "operation": "draw",
+              "group": "ink_3",
+              "coordinates": [],
+              "color": "green",
+              "layer": "ink",
+              "frames": 7,
+              "milliseconds": 110,
+              "caption": "Reader: topology.synthetic"
+            },
+            {
+              "operation": "stroke",
+              "group": "ink_4",
+              "coordinates": [
+                [
+                  370.66,
+                  309.0
+                ],
+                [
+                  366.37,
+                  312.55
+                ],
+                [
+                  361.61,
+                  315.49
+                ],
+                [
+                  356.73,
+                  317.7
+                ],
+                [
+                  352.0,
+                  319.18
+                ],
+                [
+                  347.63,
+                  320.05
+                ],
+                [
+                  343.67,
+                  320.51
+                ],
+                [
+                  340.11,
+                  320.82
+                ],
+                [
+                  336.8,
+                  321.2
+                ],
+                [
+                  333.57,
+                  321.83
+                ],
+                [
+                  330.24,
+                  322.79
+                ],
+                [
+                  326.66,
+                  324.06
+                ],
+                [
+                  322.78,
+                  325.47
+                ],
+                [
+                  318.65,
+                  326.81
+                ],
+                [
+                  314.45,
+                  327.8
+                ],
+                [
+                  310.43,
+                  328.17
+                ],
+                [
+                  306.91,
+                  327.7
+                ],
+                [
+                  304.22,
+                  326.27
+                ],
+                [
+                  302.65,
+                  323.9
+                ],
+                [
+                  302.37,
+                  320.72
+                ],
+                [
+                  303.46,
+                  316.96
+                ],
+                [
+                  305.85,
+                  312.94
+                ],
+                [
+                  309.34,
+                  309.0
+                ],
+                [
+                  313.63,
+                  305.45
+                ],
+                [
+                  318.39,
+                  302.51
+                ],
+                [
+                  323.27,
+                  300.3
+                ],
+                [
+                  328.0,
+                  298.82
+                ],
+                [
+                  332.37,
+                  297.95
+                ],
+                [
+                  336.33,
+                  297.49
+                ],
+                [
+                  339.89,
+                  297.18
+                ],
+                [
+                  343.2,
+                  296.8
+                ],
+                [
+                  346.43,
+                  296.17
+                ],
+                [
+                  349.76,
+                  295.21
+                ],
+                [
+                  353.34,
+                  293.94
+                ],
+                [
+                  357.22,
+                  292.53
+                ],
+                [
+                  361.35,
+                  291.19
+                ],
+                [
+                  365.55,
+                  290.2
+                ],
+                [
+                  369.57,
+                  289.83
+                ],
+                [
+                  373.09,
+                  290.3
+                ],
+                [
+                  375.78,
+                  291.73
+                ],
+                [
+                  377.35,
+                  294.1
+                ],
+                [
+                  377.63,
+                  297.28
+                ],
+                [
+                  376.54,
+                  301.04
+                ],
+                [
+                  374.15,
+                  305.06
+                ],
+                [
+                  370.66,
+                  309.0
+                ]
+              ],
+              "color": "green",
+              "layer": "ink",
+              "frames": 0,
+              "milliseconds": 0,
+              "caption": ""
+            },
+            {
+              "operation": "draw",
+              "group": "ink_4",
+              "coordinates": [],
+              "color": "green",
+              "layer": "ink",
+              "frames": 7,
+              "milliseconds": 110,
+              "caption": "Reader: topology.synthetic"
+            },
+            {
+              "operation": "hold",
+              "group": "",
+              "coordinates": [],
+              "color": "green",
+              "layer": "ink",
+              "frames": 0,
+              "milliseconds": 850,
+              "caption": "A new sheet, not a copied image."
+            }
+          ],
+          "glyph_mark_id": null
+        },
+        "status": "proposed_not_executed"
+      }
+    ],
+    "status": "attached",
+    "source_images_in_renderer": false,
+    "default_choice": null
+  }
+}

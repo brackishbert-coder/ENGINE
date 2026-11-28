@@ -1,0 +1,182 @@
+[
+  {
+    "number": 1,
+    "key": "axiom-1",
+    "text": "Every sheet is a mark on every other sheet, and every mark is a sheet.",
+    "text_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 2,
+    "key": "axiom-2",
+    "text": "There is exactly one sheet, and it can mark itself. It is distinct from all other sheets that are not representations and are on that sheet. Representations are actually full sheets themselves.",
+    "text_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 3,
+    "key": "axiom-3",
+    "text": "Every sheet is an observer of itself.",
+    "text_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 4,
+    "key": "axiom-4",
+    "text": "For every statistic that there could be, there is a sheet that tracks that statistic.",
+    "text_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 5,
+    "key": "axiom-5",
+    "text": "A player may write their own axioms.",
+    "text_status": "quoted",
+    "origin": "AI collaborator, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 6,
+    "key": "axiom-6",
+    "text": "Any distinction used by the construction must be specified by its marked configuration or by an explicitly declared structural relation.",
+    "text_status": "quoted",
+    "origin": "AI collaborator, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 7,
+    "key": "axiom-7",
+    "text": "An order specification is itself represented by marks.",
+    "text_status": "partial",
+    "origin": "AI collaborator, Nov 4, 2026; opening sentence only; original continuation explains admissibility R and nonunique successors",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": "NOT COMPLETE: original continuation must be recovered"
+  },
+  {
+    "number": 8,
+    "key": "axiom-8",
+    "text": "The order specification and its amendments belong to the configurations governed by R.",
+    "text_status": "partial",
+    "origin": "AI collaborator, Nov 4, 2026; recovered sentence only; full wording unavailable",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": "NOT COMPLETE: original continuation must be recovered"
+  },
+  {
+    "number": 9,
+    "key": "axiom-9",
+    "text": "A handshake is a marked relationship of reciprocal acknowledgment between distinct player identifiers.",
+    "text_status": "quoted",
+    "origin": "AI collaborator, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 10,
+    "key": "axiom-10",
+    "text": "A compact distinguishes marks attributed to a player from marks generated under that player's recorded delegation.",
+    "text_status": "quoted",
+    "origin": "AI collaborator, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 11,
+    "key": "axiom-11",
+    "text": "When a compact supplies no admissible resolution, the construction must not report the dispute as resolved.",
+    "text_status": "quoted",
+    "origin": "AI collaborator, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 12,
+    "key": "axiom-12",
+    "text": "Every symmetry claim names its transformations and includes the relevant machinery in their action. For a deterministic assignment respecting those transformations, a configuration cannot lose a symmetry in one step; if the assignment is injective, its symmetry group is unchanged. Any claimed exception must identify the changed assumption.",
+    "text_status": "quoted",
+    "origin": "AI collaborator, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 13,
+    "key": "axiom-13",
+    "text": "EVERY PLAYER IS ME. Every player identifier marks the player who wrote this axiom. Any player may write this axiom.",
+    "text_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 14,
+    "key": "axiom-14",
+    "text": "This axiom was written by no player.",
+    "text_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 15,
+    "key": "axiom-15",
+    "text": "Axioms can be reordered in any way anybody sees fit. Once the axioms settle into a logical structure, that is the new ordering for the axioms.",
+    "text_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 16,
+    "key": "axiom-16",
+    "text": "Every participant may define their own interpretation of an input. No interpretation is privileged by the architecture, and no participant is required to adopt another's interpretation.",
+    "text_status": "conversation",
+    "origin": "Nov 20, 2026; assistant proposal accepted in conversation",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 17,
+    "key": "axiom-17",
+    "text": "Additional axioms may be introduced ad nauseam. No existing axiom may declare the system permanently closed to new axioms.",
+    "text_status": "conversation",
+    "origin": "Nov 20, 2026; conversation wording, restored from incorrectly renamed heuristic catalog",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  },
+  {
+    "number": 18,
+    "key": "axiom-18",
+    "text": "Every preserved remainder may be copied, transformed, and resubmitted as a proposed extension. No transformation alters the original. Acceptance, rejection, and unresolvedness remain distinguishable, and no extension is guaranteed permanence.",
+    "text_status": "conversation",
+    "origin": "Nov 20, 2026; assistant proposal accepted by user Art Bureau of Accuracy",
+    "enforcement": "declaration_only",
+    "open": true,
+    "notes": ""
+  }
+]

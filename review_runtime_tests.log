@@ -1,0 +1,18 @@
+test_failed_learning (test_learning.LearningIntegrationTests.test_failed_learning) ... ok
+test_reject_false_claim (test_learning.LearningIntegrationTests.test_reject_false_claim) ... ok
+test_reject_knowledge_loss (test_learning.LearningIntegrationTests.test_reject_knowledge_loss) ... ok
+test_source_intact_and_hook_placed (test_learning.LearningIntegrationTests.test_source_intact_and_hook_placed) ... ok
+test_true_learning (test_learning.LearningIntegrationTests.test_true_learning) ... ok
+test_unresolved_offers (test_learning.LearningIntegrationTests.test_unresolved_offers) ... ok
+test_detach_stops_new_plans (test_sheet_pawne.TestSheetLive.test_detach_stops_new_plans) ... ok
+test_invalid_reader_doesnt_get_guessed (test_sheet_pawne.TestSheetLive.test_invalid_reader_doesnt_get_guessed) ... ok
+test_no_default_choice (test_sheet_pawne.TestSheetLive.test_no_default_choice) ... ok
+test_no_selection_no_plan (test_sheet_pawne.TestSheetLive.test_no_selection_no_plan) ... ok
+test_patch_copies_simulator (test_sheet_pawne.TestSheetLive.test_patch_copies_simulator) ... ok
+test_private_pixels_do_not_enter_plan (test_sheet_pawne.TestSheetLive.test_private_pixels_do_not_enter_plan) ... ok
+test_review_render_does_not_mutate_original (test_sheet_pawne.TestSheetLive.test_review_render_does_not_mutate_original) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.617s
+
+OK

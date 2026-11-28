@@ -1,0 +1,88 @@
+{
+ "title": "96969",
+ "seconds": 96.969,
+ "fingerprint": "9dfe83e64150eb1273e5defb9a8182845af9e05b3af22b48d2dbbf9c302fe44e",
+ "bars": 51,
+ "engines": [
+  {
+   "name": "anger engine",
+   "triple": [
+    1,
+    0,
+    0
+   ],
+   "born_bar": -1,
+   "transmuted": false
+  },
+  {
+   "name": "love engine",
+   "triple": [
+    0,
+    1,
+    0
+   ],
+   "born_bar": -1,
+   "transmuted": false
+  },
+  {
+   "name": "fear engine",
+   "triple": [
+    0,
+    0,
+    1
+   ],
+   "born_bar": -1,
+   "transmuted": false
+  },
+  {
+   "name": "all three, transmuted",
+   "triple": [
+    1,
+    1,
+    1
+   ],
+   "born_bar": 1,
+   "transmuted": true
+  },
+  {
+   "name": "love and fear, transmuted",
+   "triple": [
+    0,
+    1,
+    1
+   ],
+   "born_bar": 3,
+   "transmuted": true
+  }
+ ],
+ "counts": {
+  "fit": 34,
+  "new mark": 2,
+  "gap": 15
+ },
+ "gate_peaks": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "checks": {
+  "same_config_same_run": true,
+  "glyph_rule_reproducible": true,
+  "every_gate_is_digital_silence": true,
+  "new_marks_only_with_love": true,
+  "gaps_only_without_love": true,
+  "audio_not_clipped": true,
+  "length_96_969_s": true
+ },
+ "build_seconds": 41.1
+}

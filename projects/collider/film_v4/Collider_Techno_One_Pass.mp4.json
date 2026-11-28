@@ -1,0 +1,46 @@
+{
+ "seconds": 1488.0,
+ "frames": 14880,
+ "fps": 10,
+ "one_pass": true,
+ "soundtrack": [
+  [
+   "song",
+   0.0,
+   382.34
+  ],
+  [
+   "techno remix (seed 1)",
+   382.34,
+   443.39
+  ],
+  [
+   "house remix (seed 2)",
+   825.72,
+   447.72
+  ],
+  [
+   "ambient remix (seed 3)",
+   1273.44,
+   450.79
+  ]
+ ],
+ "structures": [
+  "projects/collider/structures/page_1.json",
+  "projects/collider/structures/page_2.json",
+  "projects/collider/structures/page_3.json",
+  "projects/collider/structures/page_4.json",
+  "projects/collider/structures/page_5.json",
+  "projects/collider/structures/page_6.json"
+ ],
+ "art": [
+  "projects/collider/pictures/art_1.jpg",
+  "projects/collider/pictures/art_2.jpg",
+  "projects/collider/pictures/art_3.jpg"
+ ],
+ "viewer": "#io-",
+ "minutes": 187.1,
+ "encoder": "pawne_engine.mp4 (compressing H.264 encoder h264_transform, AAC, MP4 writer)",
+ "qp": 34,
+ "keyframe_every": 1200
+}

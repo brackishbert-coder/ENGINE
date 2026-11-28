@@ -1,0 +1,404 @@
+{
+  "format": "pawne.live-integration.v1",
+  "axioms": [
+    {
+      "number": 1,
+      "key": "axiom-1",
+      "text": "Every sheet is a mark on every other sheet, and every mark is a sheet.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 2,
+      "key": "axiom-2",
+      "text": "There is exactly one sheet, and it can mark itself. It is distinct from all other sheets that are not representations and are on that sheet. Representations are actually full sheets themselves.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 3,
+      "key": "axiom-3",
+      "text": "Every sheet is an observer of itself.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 4,
+      "key": "axiom-4",
+      "text": "For every statistic that there could be, there is a sheet that tracks that statistic.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 5,
+      "key": "axiom-5",
+      "text": "A player may write their own axioms.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 6,
+      "key": "axiom-6",
+      "text": "Any distinction used by the construction must be specified by its marked configuration or by an explicitly declared structural relation.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 7,
+      "key": "axiom-7",
+      "text": "An order specification is itself represented by marks.",
+      "text_status": "partial",
+      "origin": "Simone, Nov 4, 2026; opening sentence only; original continuation explains admissibility R and nonunique successors",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 8,
+      "key": "axiom-8",
+      "text": "The order specification and its amendments belong to the configurations governed by R.",
+      "text_status": "partial",
+      "origin": "Simone, Nov 4, 2026; recovered sentence only; full wording unavailable",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 9,
+      "key": "axiom-9",
+      "text": "A handshake is a marked relationship of reciprocal acknowledgment between distinct player identifiers.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 10,
+      "key": "axiom-10",
+      "text": "A compact distinguishes marks attributed to a player from marks generated under that player's recorded delegation.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 11,
+      "key": "axiom-11",
+      "text": "When a compact supplies no admissible resolution, the construction must not report the dispute as resolved.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 12,
+      "key": "axiom-12",
+      "text": "Every symmetry claim names its transformations and includes the relevant machinery in their action. For a deterministic assignment respecting those transformations, a configuration cannot lose a symmetry in one step; if the assignment is injective, its symmetry group is unchanged. Any claimed exception must identify the changed assumption.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 13,
+      "key": "axiom-13",
+      "text": "EVERY PLAYER IS ME. Every player identifier marks the player who wrote this axiom. Any player may write this axiom.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 14,
+      "key": "axiom-14",
+      "text": "This axiom was written by no player.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 15,
+      "key": "axiom-15",
+      "text": "Axioms can be reordered in any way anybody sees fit. Once the axioms settle into a logical structure, that is the new ordering for the axioms.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 16,
+      "key": "axiom-16",
+      "text": "Every participant may define their own interpretation of an input. No interpretation is privileged by the architecture, and no participant is required to adopt another's interpretation.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted in conversation",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 17,
+      "key": "axiom-17",
+      "text": "Additional axioms may be introduced ad nauseam. No existing axiom may declare the system permanently closed to new axioms.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; conversation wording, restored from incorrectly renamed heuristic catalog",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 18,
+      "key": "axiom-18",
+      "text": "Every preserved remainder may be copied, transformed, and resubmitted as a proposed extension. No transformation alters the original. Acceptance, rejection, and unresolvedness remain distinguishable, and no extension is guaranteed permanence.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted by user Art Bureau of Accuracy",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    }
+  ],
+  "meetings": [
+    {
+      "conversation_index": 0,
+      "time": 8.083333333333334,
+      "characters": [
+        1,
+        2
+      ],
+      "character_tags": [
+        "#io-",
+        "#ONE"
+      ],
+      "place": "General Store",
+      "midpoint": [
+        1575.4166666666704,
+        1971.6875
+      ],
+      "offer_id": "becb931c461bbd8ebda6",
+      "decision": "redirect",
+      "actual_executor": "object",
+      "decision_hash": "d5353e6b0cb0ce2cb423d360e750e564b3b4fcf70563b441dfe673b373873337"
+    },
+    {
+      "conversation_index": 1,
+      "time": 41.25,
+      "characters": [
+        1,
+        3
+      ],
+      "character_tags": [
+        "#io-",
+        "#ZRO"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        900.0,
+        2190.38298834364
+      ],
+      "offer_id": "a94d5dd01195e582ca82",
+      "decision": "accept",
+      "actual_executor": "path",
+      "decision_hash": "a81708b01067d6d2818f5e3c8d329ed82865beb95641a9fb1fe0c0ee34b085b4"
+    },
+    {
+      "conversation_index": 2,
+      "time": 66.25,
+      "characters": [
+        1,
+        4
+      ],
+      "character_tags": [
+        "#io-",
+        "#TRASH"
+      ],
+      "place": "Noodle Hammock",
+      "midpoint": [
+        936.8333333333352,
+        2153.9994455350916
+      ],
+      "offer_id": "0eab8c32a9048d4ae483",
+      "decision": "unresolved"
+    },
+    {
+      "conversation_index": 3,
+      "time": 106.25,
+      "characters": [
+        2,
+        4
+      ],
+      "character_tags": [
+        "#ONE",
+        "#TRASH"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        897.9999999999997,
+        2184.9152298679733
+      ],
+      "offer_id": "026d7de95578b6bce1b6",
+      "decision": "unresolved"
+    }
+  ],
+  "participation": {
+    "format": "pawne-participation-v1",
+    "initial_slots": {
+      "0": "object",
+      "1": "path",
+      "2": "inside"
+    },
+    "events": [
+      {
+        "sequence": 0,
+        "offer": {
+          "id": "becb931c461bbd8ebda6",
+          "time": 8.083333333333334,
+          "actor": "#io- + #ONE",
+          "public_slot": 2,
+          "appeared_as": "inside",
+          "action": "inspect",
+          "payload": "meeting:0:General Store",
+          "options": [
+            "accept",
+            "redirect",
+            "defer",
+            "decline"
+          ]
+        },
+        "choice": {
+          "offer_id": "becb931c461bbd8ebda6",
+          "occupant": "stage2 explicit test fixture",
+          "outcome": "redirect",
+          "target": "object",
+          "note": ""
+        },
+        "executor": "object",
+        "before_slots": {
+          "0": "object",
+          "1": "path",
+          "2": "inside"
+        },
+        "after_slots": {
+          "0": "inside",
+          "1": "path",
+          "2": "object"
+        },
+        "change": {
+          "type": "public-slot-exchange",
+          "at": 8.083333333333334,
+          "a": 2,
+          "b": 0,
+          "from": "inside",
+          "to": "object",
+          "town_change": "host-defined"
+        },
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "event_hash": "d5353e6b0cb0ce2cb423d360e750e564b3b4fcf70563b441dfe673b373873337"
+      },
+      {
+        "sequence": 1,
+        "offer": {
+          "id": "a94d5dd01195e582ca82",
+          "time": 41.25,
+          "actor": "#io- + #ZRO",
+          "public_slot": 1,
+          "appeared_as": "path",
+          "action": "inspect",
+          "payload": "meeting:1:Toast Across America",
+          "options": [
+            "accept",
+            "defer",
+            "decline"
+          ]
+        },
+        "choice": {
+          "offer_id": "a94d5dd01195e582ca82",
+          "occupant": "stage2 explicit test fixture",
+          "outcome": "accept",
+          "target": null,
+          "note": ""
+        },
+        "executor": "path",
+        "before_slots": {
+          "0": "inside",
+          "1": "path",
+          "2": "object"
+        },
+        "after_slots": {
+          "0": "inside",
+          "1": "path",
+          "2": "object"
+        },
+        "change": null,
+        "previous_hash": "d5353e6b0cb0ce2cb423d360e750e564b3b4fcf70563b441dfe673b373873337",
+        "event_hash": "a81708b01067d6d2818f5e3c8d329ed82865beb95641a9fb1fe0c0ee34b085b4"
+      }
+    ],
+    "final_hash": "a81708b01067d6d2818f5e3c8d329ed82865beb95641a9fb1fe0c0ee34b085b4",
+    "unresolved": [
+      {
+        "id": "0eab8c32a9048d4ae483",
+        "time": 66.25,
+        "actor": "#io- + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "object",
+        "action": "inspect",
+        "payload": "meeting:2:Noodle Hammock",
+        "options": [
+          "accept",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "026d7de95578b6bce1b6",
+        "time": 106.25,
+        "actor": "#ONE + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "object",
+        "action": "inspect",
+        "payload": "meeting:3:Toast Across America",
+        "options": [
+          "accept",
+          "defer",
+          "decline"
+        ]
+      }
+    ]
+  },
+  "world_additions": [],
+  "remainder": {
+    "format": "pawne.remainder.v1",
+    "entries": [],
+    "head": ""
+  },
+  "extension_workspace": {
+    "format": "pawne.extension.workspace.v1",
+    "copies": [],
+    "snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

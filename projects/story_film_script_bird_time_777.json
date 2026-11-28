@@ -1,0 +1,503 @@
+{
+ "story_found": true,
+ "dominant": "branch",
+ "source": "structures",
+ "scenes": [
+  {
+   "beat": "arrival",
+   "motif": "cycle",
+   "weight": 1.0,
+   "start": 0.0,
+   "end": 35.81133333333333,
+   "place": "the loop",
+   "who": [
+    "#io+",
+    "#io-",
+    "#ONE",
+    "#ZRO",
+    "#TRASH"
+   ],
+   "caption": "#io+ arrives at the loop.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      219,
+      219,
+      182
+     ],
+     [
+      146,
+      146,
+      146
+     ],
+     [
+      36,
+      36,
+      0
+     ],
+     [
+      73,
+      73,
+      73
+     ]
+    ],
+    "background": [
+     182,
+     182,
+     146
+    ],
+    "cut_seconds": 4.07,
+    "swirl": 0.824,
+    "drift": 7.3,
+    "brightness": 0.624,
+    "warmth": 0.082,
+    "mirror": -0.097,
+    "weights": [
+     0.92,
+     0.08,
+     0.0
+    ]
+   }
+  },
+  {
+   "beat": "journey",
+   "motif": "cycle",
+   "weight": 2.55,
+   "page": 0,
+   "start": 35.81133333333333,
+   "end": 93.96631138975967,
+   "place": "the ring road",
+   "who": [
+    "#io+"
+   ],
+   "caption": "#io+ reaches the ring road.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      219,
+      219,
+      182
+     ],
+     [
+      146,
+      146,
+      146
+     ],
+     [
+      36,
+      36,
+      0
+     ],
+     [
+      73,
+      73,
+      73
+     ]
+    ],
+    "background": [
+     182,
+     182,
+     146
+    ],
+    "cut_seconds": 3.77,
+    "swirl": 0.849,
+    "drift": 0.6,
+    "brightness": 0.617,
+    "warmth": 0.081,
+    "mirror": -0.02,
+    "weights": [
+     0.7,
+     0.3,
+     0.0
+    ]
+   }
+  },
+  {
+   "beat": "journey",
+   "motif": "cycle",
+   "weight": 2.25,
+   "page": 1,
+   "start": 93.96631138975967,
+   "end": 163.42133333333334,
+   "place": "the carousel",
+   "who": [
+    "#io+"
+   ],
+   "caption": "#io+ reaches the carousel.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      182,
+      182,
+      146
+     ],
+     [
+      73,
+      36,
+      73
+     ],
+     [
+      255,
+      219,
+      219
+     ],
+     [
+      146,
+      109,
+      109
+     ]
+    ],
+    "background": [
+     219,
+     219,
+     182
+    ],
+    "cut_seconds": 3.43,
+    "swirl": 0.884,
+    "drift": 170.3,
+    "brightness": 0.608,
+    "warmth": 0.079,
+    "mirror": 0.085,
+    "weights": [
+     0.4,
+     0.6,
+     0.0
+    ]
+   }
+  },
+  {
+   "beat": "journey",
+   "motif": "branch",
+   "weight": 1.9,
+   "page": 2,
+   "start": 163.42133333333334,
+   "end": 192.04133333333334,
+   "place": "the crossroads",
+   "who": [
+    "#io-"
+   ],
+   "caption": "#io- reaches the crossroads.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      182,
+      182,
+      146
+     ],
+     [
+      73,
+      36,
+      73
+     ],
+     [
+      255,
+      219,
+      219
+     ],
+     [
+      146,
+      109,
+      109
+     ]
+    ],
+    "background": [
+     219,
+     219,
+     182
+    ],
+    "cut_seconds": 3.21,
+    "swirl": 0.911,
+    "drift": 162.9,
+    "brightness": 0.601,
+    "warmth": 0.077,
+    "mirror": 0.165,
+    "weights": [
+     0.17,
+     0.83,
+     0.0
+    ]
+   }
+  },
+  {
+   "beat": "journey",
+   "motif": "branch",
+   "weight": 1.7,
+   "page": 3,
+   "start": 192.04133333333334,
+   "end": 249.27133333333333,
+   "place": "the fork",
+   "who": [
+    "#io-"
+   ],
+   "caption": "#io- reaches the fork.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      182,
+      182,
+      146
+     ],
+     [
+      73,
+      36,
+      73
+     ],
+     [
+      255,
+      219,
+      219
+     ],
+     [
+      146,
+      109,
+      109
+     ]
+    ],
+    "background": [
+     219,
+     219,
+     182
+    ],
+    "cut_seconds": 3.05,
+    "swirl": 0.925,
+    "drift": 158.5,
+    "brightness": 0.587,
+    "warmth": 0.078,
+    "mirror": 0.232,
+    "weights": [
+     0.0,
+     0.97,
+     0.03
+    ]
+   }
+  },
+  {
+   "beat": "problem",
+   "motif": "tangle",
+   "weight": 3.4,
+   "page": 4,
+   "start": 249.27133333333333,
+   "end": 330.04133333333334,
+   "place": "the tangle",
+   "who": [
+    "#TRASH"
+   ],
+   "caption": "#TRASH cannot get through the tangle.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      182,
+      182,
+      146
+     ],
+     [
+      73,
+      36,
+      73
+     ],
+     [
+      255,
+      219,
+      219
+     ],
+     [
+      146,
+      109,
+      109
+     ]
+    ],
+    "background": [
+     219,
+     219,
+     182
+    ],
+    "cut_seconds": 2.97,
+    "swirl": 0.856,
+    "drift": 165.9,
+    "brightness": 0.488,
+    "warmth": 0.101,
+    "mirror": 0.301,
+    "weights": [
+     0.0,
+     0.65,
+     0.35
+    ]
+   }
+  },
+  {
+   "beat": "turn",
+   "motif": "branch",
+   "weight": 1.95,
+   "page": 5,
+   "start": 330.04133333333334,
+   "end": 387.04133333333334,
+   "place": "the many doors",
+   "who": [
+    "#io-"
+   ],
+   "caption": "#io- finds another way out of the many doors.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      73,
+      73,
+      73
+     ],
+     [
+      36,
+      36,
+      0
+     ],
+     [
+      182,
+      109,
+      0
+     ],
+     [
+      109,
+      73,
+      0
+     ]
+    ],
+    "background": [
+     0,
+     0,
+     0
+    ],
+    "cut_seconds": 2.9,
+    "swirl": 0.786,
+    "drift": 173.7,
+    "brightness": 0.388,
+    "warmth": 0.125,
+    "mirror": 0.37,
+    "weights": [
+     0.0,
+     0.33,
+     0.67
+    ]
+   }
+  },
+  {
+   "beat": "party",
+   "motif": "hub",
+   "weight": 1.2,
+   "start": 387.04133333333334,
+   "end": 422.18666666666667,
+   "place": "the party",
+   "who": [
+    "#io+",
+    "#io-",
+    "#ONE",
+    "#ZRO",
+    "#TRASH"
+   ],
+   "caption": "Everyone gathers at the party.",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      73,
+      73,
+      73
+     ],
+     [
+      36,
+      36,
+      0
+     ],
+     [
+      182,
+      109,
+      0
+     ],
+     [
+      109,
+      73,
+      0
+     ]
+    ],
+    "background": [
+     0,
+     0,
+     0
+    ],
+    "cut_seconds": 2.85,
+    "swirl": 0.74,
+    "drift": 178.6,
+    "brightness": 0.322,
+    "warmth": 0.14,
+    "mirror": 0.416,
+    "weights": [
+     0.0,
+     0.12,
+     0.88
+    ]
+   }
+  },
+  {
+   "beat": "credits",
+   "motif": "scatter",
+   "weight": 0.0,
+   "start": 422.18666666666667,
+   "end": 430.18666666666667,
+   "place": "the end",
+   "who": [
+    "#io+",
+    "#io-",
+    "#ONE",
+    "#ZRO",
+    "#TRASH"
+   ],
+   "caption": "",
+   "credits": [],
+   "look": {
+    "colours": [
+     [
+      73,
+      73,
+      73
+     ],
+     [
+      36,
+      36,
+      0
+     ],
+     [
+      182,
+      109,
+      0
+     ],
+     [
+      109,
+      73,
+      0
+     ]
+    ],
+    "background": [
+     0,
+     0,
+     0
+    ],
+    "cut_seconds": 2.83,
+    "swirl": 0.718,
+    "drift": 0.8,
+    "brightness": 0.291,
+    "warmth": 0.148,
+    "mirror": 0.438,
+    "weights": [
+     0.0,
+     0.02,
+     0.98
+    ]
+   }
+  }
+ ],
+ "seconds": 430.18666666666667
+}

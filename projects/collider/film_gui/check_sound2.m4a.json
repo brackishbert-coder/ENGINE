@@ -1,0 +1,16 @@
+{
+ "seconds": 6.0,
+ "aac_frames": 282,
+ "channels": 2,
+ "sample_rate": 48000,
+ "soundtrack": [
+  [
+   "song",
+   0.0,
+   382.34
+  ]
+ ],
+ "bytes": 42109,
+ "minutes": 0.5,
+ "encoder": "pawne_engine.mp4 (AAC-LC encoder, MP4 writer; one audio track, no video)"
+}

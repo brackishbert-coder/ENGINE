@@ -1,0 +1,5127 @@
+{
+  "schema": "PawnE/question-queue/v2-data-only",
+  "seed": 314,
+  "source_queue_sha256": "9b246956155a31992641c19494677aedc5b9f078b36a11cde270d6eda6b9d985",
+  "scope": "Queue data only. No edits to gen_script.py, original BNF/cards, film/sim/movement, Doodle Director, audio, or command-line renderer.",
+  "opening_question_slot": {
+    "id": "Q0",
+    "status": "RESERVED_FOR_USER_DOODLE",
+    "content": null,
+    "authority": "user-authored question structure; no assistant-supplied replacement",
+    "not_enqueued": true
+  },
+  "learning_constraints": [
+    "Original grammar is authoritative; this queue package invents no grammar productions.",
+    "Source documents provide questions and exact provenance, not predetermined dialogue or outcomes.",
+    "Make statements short enough to exchange, retaining a pointer to the full meaning; do not display whole paragraphs.",
+    "A transferred question is not a verified answer. Keep claims and evidence separate.",
+    "Do not let a participant self-certify its own unchecked claim, directly or through circular relays.",
+    "Preserve independently meaningful OPEN, REJECTED, VERIFIED; a timeout remains OPEN.",
+    "Do not use the rendered movie as a substitute for an actual new character-decision run.",
+    "Keep the town authoritative, and do not convert a proposed interpretation into an automatic world action.",
+    "Use the user-supplied source art as source data, not as pictures substituted for generated characters.",
+    "Keep the exact music input intact unless explicitly instructed to transform it.",
+    "Question transformations must preserve earlier states and counterexamples; never silently overwrite."
+  ],
+  "existing_grammar_reference": "DBT_pawnee_scripts.zip/gen_script.py \u2014 operators say, negate, swap, vet, sew, push, pop; no new BNF supplied.",
+  "event_fields": [
+    "event_id",
+    "time_or_order",
+    "actor",
+    "operation_from_original_grammar",
+    "question_id",
+    "input_version",
+    "output_version",
+    "other_actor",
+    "claim_or_evidence_reference",
+    "witness_id",
+    "decision",
+    "source_provenance"
+  ],
+  "status_contract": {
+    "VERIFIED": "external witness check completed under declared assumptions",
+    "REJECTED": "explicit counterexample or failed declared check with retained witness",
+    "OPEN": "unknown, deferred, uncheckable or timeout"
+  },
+  "question_authority": {
+    "question_origin": "user doodle for Q0; preserved PDF source for 54 subquestions",
+    "claims_are_not_commands": true,
+    "no_automatic_referee": true,
+    "two_actors_agreeing_without_evidence_does_not_prove": true,
+    "reversible_event_log_expected": true
+  },
+  "actors": {
+    "#io+": {
+      "incoming_queue": [
+        "ASYM-01",
+        "ASYM-06",
+        "ASYM-11",
+        "ASYM-16",
+        "RIEM-05",
+        "RIEM-10",
+        "RIEM-15",
+        "CHESS-04",
+        "CHESS-09",
+        "CHESS-14"
+      ],
+      "pending": [],
+      "history": [],
+      "capacity": "unbounded",
+      "can_defer": true,
+      "can_transfer": true,
+      "may_add_question": true,
+      "role": {
+        "job": "introduce and circulate candidate questions, never install an answer",
+        "can_offer": [
+          "propose",
+          "transfer",
+          "push",
+          "say"
+        ],
+        "must_request": [
+          "a specific testable condition",
+          "a recipient or unresolved destination"
+        ],
+        "refuse": [
+          "a proposal promoted to fact without a witness"
+        ]
+      },
+      "queue_contract": {
+        "front": "next concrete question, or pending witnessed reply",
+        "FIFO_default": true,
+        "interrupts_allowed_for": [
+          "counterexample",
+          "required evidence reply",
+          "question about an active claim"
+        ],
+        "transfer": "copy question id and provenance, append event and never silently transfer authority",
+        "completion": "requires independent verification witness",
+        "defer": "retains OPEN and reason",
+        "empty_queue": "do not invent a conclusion",
+        "sharing": "the same question id may be held by several actors, but claims must identify their source"
+      },
+      "working_set": [],
+      "outgoing_queue": [],
+      "blocked_on": [],
+      "evidence_inbox": [],
+      "event_log": []
+    },
+    "#io-": {
+      "incoming_queue": [
+        "ASYM-02",
+        "ASYM-07",
+        "ASYM-12",
+        "ASYM-17",
+        "RIEM-01",
+        "RIEM-06",
+        "RIEM-11",
+        "RIEM-16",
+        "CHESS-05",
+        "CHESS-10",
+        "CHESS-15"
+      ],
+      "pending": [],
+      "history": [],
+      "capacity": "unbounded",
+      "can_defer": true,
+      "can_transfer": true,
+      "may_add_question": true,
+      "role": {
+        "job": "check claims under stated assumptions and log counterexamples",
+        "can_offer": [
+          "vet",
+          "negate",
+          "transfer",
+          "say"
+        ],
+        "must_request": [
+          "declared assumptions",
+          "a reproducible witness or counterexample"
+        ],
+        "refuse": [
+          "unwitnessed VERIFIED and timeout-as-REJECTED"
+        ]
+      },
+      "queue_contract": {
+        "front": "next concrete question, or pending witnessed reply",
+        "FIFO_default": true,
+        "interrupts_allowed_for": [
+          "counterexample",
+          "required evidence reply",
+          "question about an active claim"
+        ],
+        "transfer": "copy question id and provenance, append event and never silently transfer authority",
+        "completion": "requires independent verification witness",
+        "defer": "retains OPEN and reason",
+        "empty_queue": "do not invent a conclusion",
+        "sharing": "the same question id may be held by several actors, but claims must identify their source"
+      },
+      "working_set": [],
+      "outgoing_queue": [],
+      "blocked_on": [],
+      "evidence_inbox": [],
+      "event_log": []
+    },
+    "#ONE": {
+      "incoming_queue": [
+        "ASYM-03",
+        "ASYM-08",
+        "ASYM-13",
+        "ASYM-18",
+        "RIEM-02",
+        "RIEM-07",
+        "RIEM-12",
+        "RIEM-17",
+        "CHESS-01",
+        "CHESS-06",
+        "CHESS-11",
+        "CHESS-16"
+      ],
+      "pending": [],
+      "history": [],
+      "capacity": "unbounded",
+      "can_defer": true,
+      "can_transfer": true,
+      "may_add_question": true,
+      "role": {
+        "job": "trace legal or causal paths and preserve histories",
+        "can_offer": [
+          "push",
+          "pop",
+          "transfer",
+          "say"
+        ],
+        "must_request": [
+          "starting state",
+          "permitted transition",
+          "path witness"
+        ],
+        "refuse": [
+          "invented edges or discontinuous transitions represented as moves"
+        ]
+      },
+      "queue_contract": {
+        "front": "next concrete question, or pending witnessed reply",
+        "FIFO_default": true,
+        "interrupts_allowed_for": [
+          "counterexample",
+          "required evidence reply",
+          "question about an active claim"
+        ],
+        "transfer": "copy question id and provenance, append event and never silently transfer authority",
+        "completion": "requires independent verification witness",
+        "defer": "retains OPEN and reason",
+        "empty_queue": "do not invent a conclusion",
+        "sharing": "the same question id may be held by several actors, but claims must identify their source"
+      },
+      "working_set": [],
+      "outgoing_queue": [],
+      "blocked_on": [],
+      "evidence_inbox": [],
+      "event_log": []
+    },
+    "#ZRO": {
+      "incoming_queue": [
+        "ASYM-04",
+        "ASYM-09",
+        "ASYM-14",
+        "RIEM-03",
+        "RIEM-08",
+        "RIEM-13",
+        "RIEM-18",
+        "CHESS-02",
+        "CHESS-07",
+        "CHESS-12",
+        "CHESS-17"
+      ],
+      "pending": [],
+      "history": [],
+      "capacity": "unbounded",
+      "can_defer": true,
+      "can_transfer": true,
+      "may_add_question": true,
+      "role": {
+        "job": "compare representations and identify distinctions erased or retained",
+        "can_offer": [
+          "swap",
+          "sew",
+          "transfer",
+          "say"
+        ],
+        "must_request": [
+          "source representation",
+          "target representation",
+          "a recoverability test"
+        ],
+        "refuse": [
+          "declaring equality from a lossy summary alone"
+        ]
+      },
+      "queue_contract": {
+        "front": "next concrete question, or pending witnessed reply",
+        "FIFO_default": true,
+        "interrupts_allowed_for": [
+          "counterexample",
+          "required evidence reply",
+          "question about an active claim"
+        ],
+        "transfer": "copy question id and provenance, append event and never silently transfer authority",
+        "completion": "requires independent verification witness",
+        "defer": "retains OPEN and reason",
+        "empty_queue": "do not invent a conclusion",
+        "sharing": "the same question id may be held by several actors, but claims must identify their source"
+      },
+      "working_set": [],
+      "outgoing_queue": [],
+      "blocked_on": [],
+      "evidence_inbox": [],
+      "event_log": []
+    },
+    "#TRASH": {
+      "incoming_queue": [
+        "ASYM-05",
+        "ASYM-10",
+        "ASYM-15",
+        "RIEM-04",
+        "RIEM-09",
+        "RIEM-14",
+        "CHESS-03",
+        "CHESS-08",
+        "CHESS-13",
+        "CHESS-18"
+      ],
+      "pending": [],
+      "history": [],
+      "capacity": "unbounded",
+      "can_defer": true,
+      "can_transfer": true,
+      "may_add_question": true,
+      "role": {
+        "job": "retain rejected claims, conflicts, and failed attempts as reusable evidence",
+        "can_offer": [
+          "negate",
+          "vet",
+          "push",
+          "pop",
+          "transfer"
+        ],
+        "must_request": [
+          "failed assertion and original context",
+          "counterexample or missing witness"
+        ],
+        "refuse": [
+          "silent deletion or mutation of failures"
+        ]
+      },
+      "queue_contract": {
+        "front": "next concrete question, or pending witnessed reply",
+        "FIFO_default": true,
+        "interrupts_allowed_for": [
+          "counterexample",
+          "required evidence reply",
+          "question about an active claim"
+        ],
+        "transfer": "copy question id and provenance, append event and never silently transfer authority",
+        "completion": "requires independent verification witness",
+        "defer": "retains OPEN and reason",
+        "empty_queue": "do not invent a conclusion",
+        "sharing": "the same question id may be held by several actors, but claims must identify their source"
+      },
+      "working_set": [],
+      "outgoing_queue": [],
+      "blocked_on": [],
+      "evidence_inbox": [],
+      "event_log": []
+    }
+  },
+  "questions": {
+    "ASYM-01": {
+      "id": "ASYM-01",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Which declared group G acts on the input configurations X, and how does G act on outputs Y?",
+      "topic": "group/action",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "declared",
+        "group",
+        "G",
+        "acts",
+        "on",
+        "the",
+        "input",
+        "configurations",
+        "X",
+        ",",
+        "and",
+        "how",
+        "does",
+        "G",
+        "act",
+        "on",
+        "outputs",
+        "Y"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which declared group G acts on the input configurations X, and how does G act on outputs Y?",
+        "required_result_kind": "group-action specification",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "declared",
+        "group",
+        "G",
+        "acts",
+        "on",
+        "the",
+        "input",
+        "configurations",
+        "X",
+        ",",
+        "and",
+        "how",
+        "does",
+        "G",
+        "act",
+        "on",
+        "outputs",
+        "Y"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-02": {
+      "id": "ASYM-02",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "For each operation F, does F(g\u00b7x)=g\u00b7F(x) hold for every tested g and x?",
+      "topic": "equivariance",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "For",
+        "each",
+        "operation",
+        "F",
+        ",",
+        "does",
+        "F(g\u00b7x)=g\u00b7F(x)",
+        "hold",
+        "for",
+        "every",
+        "tested",
+        "g",
+        "and",
+        "x"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "RIEM-08"
+      ],
+      "task_contract": {
+        "question_text_exact": "For each operation F, does F(g\u00b7x)=g\u00b7F(x) hold for every tested g and x?",
+        "required_result_kind": "commutation test with explicit actions",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "For",
+        "each",
+        "operation",
+        "F",
+        ",",
+        "does",
+        "F(g\u00b7x)=g\u00b7F(x)",
+        "hold",
+        "for",
+        "every",
+        "tested",
+        "g",
+        "and",
+        "x"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-03": {
+      "id": "ASYM-03",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "What is the input stabilizer G_x for this exact configuration?",
+      "topic": "stabilizer",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "is",
+        "the",
+        "input",
+        "stabilizer",
+        "G_x",
+        "for",
+        "this",
+        "exact",
+        "configuration"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What is the input stabilizer G_x for this exact configuration?",
+        "required_result_kind": "named subgroup and a witness for each membership claim",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "is",
+        "the",
+        "input",
+        "stabilizer",
+        "G_x",
+        "for",
+        "this",
+        "exact",
+        "configuration"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-04": {
+      "id": "ASYM-04",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "What is the output stabilizer G_F(x) after this exact operation?",
+      "topic": "stabilizer",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "is",
+        "the",
+        "output",
+        "stabilizer",
+        "G_F(x)",
+        "after",
+        "this",
+        "exact",
+        "operation"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What is the output stabilizer G_F(x) after this exact operation?",
+        "required_result_kind": "named subgroup and a witness for each membership claim",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "is",
+        "the",
+        "output",
+        "stabilizer",
+        "G_F(x)",
+        "after",
+        "this",
+        "exact",
+        "operation"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-05": {
+      "id": "ASYM-05",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Does every element of G_x remain in G_F(x)?",
+      "topic": "inclusion",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "every",
+        "element",
+        "of",
+        "G_x",
+        "remain",
+        "in",
+        "G_F(x)"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does every element of G_x remain in G_F(x)?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "every",
+        "element",
+        "of",
+        "G_x",
+        "remain",
+        "in",
+        "G_F(x)"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-06": {
+      "id": "ASYM-06",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Can an output gain symmetry without an input-orbit collision?",
+      "topic": "collision",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "an",
+        "output",
+        "gain",
+        "symmetry",
+        "without",
+        "an",
+        "input-orbit",
+        "collision"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Can an output gain symmetry without an input-orbit collision?",
+        "required_result_kind": "two exact input states or proof of injectivity on declared domain",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "an",
+        "output",
+        "gain",
+        "symmetry",
+        "without",
+        "an",
+        "input-orbit",
+        "collision"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-07": {
+      "id": "ASYM-07",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Can we name g with g\u00b7x different from x but F(g\u00b7x)=F(x)?",
+      "topic": "witness",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "we",
+        "name",
+        "g",
+        "with",
+        "g\u00b7x",
+        "different",
+        "from",
+        "x",
+        "but",
+        "F(g\u00b7x)=F(x)"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "CHESS-09"
+      ],
+      "task_contract": {
+        "question_text_exact": "Can we name g with g\u00b7x different from x but F(g\u00b7x)=F(x)?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "we",
+        "name",
+        "g",
+        "with",
+        "g\u00b7x",
+        "different",
+        "from",
+        "x",
+        "but",
+        "F(g\u00b7x)=F(x)"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-08": {
+      "id": "ASYM-08",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Is F injective on the orbit G\u00b7x even if it is not injective on X?",
+      "topic": "orbit/injectivity",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Is",
+        "F",
+        "injective",
+        "on",
+        "the",
+        "orbit",
+        "G\u00b7x",
+        "even",
+        "if",
+        "it",
+        "is",
+        "not",
+        "injective",
+        "on",
+        "X"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Is F injective on the orbit G\u00b7x even if it is not injective on X?",
+        "required_result_kind": "two exact input states or proof of injectivity on declared domain",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Is",
+        "F",
+        "injective",
+        "on",
+        "the",
+        "orbit",
+        "G\u00b7x",
+        "even",
+        "if",
+        "it",
+        "is",
+        "not",
+        "injective",
+        "on",
+        "X"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-09": {
+      "id": "ASYM-09",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "What happens to the stabilizer when F is injective on G\u00b7x?",
+      "topic": "stabilizer/equality",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "happens",
+        "to",
+        "the",
+        "stabilizer",
+        "when",
+        "F",
+        "is",
+        "injective",
+        "on",
+        "G\u00b7x"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What happens to the stabilizer when F is injective on G\u00b7x?",
+        "required_result_kind": "named subgroup and a witness for each membership claim",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "happens",
+        "to",
+        "the",
+        "stabilizer",
+        "when",
+        "F",
+        "is",
+        "injective",
+        "on",
+        "G\u00b7x"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-10": {
+      "id": "ASYM-10",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Can F identify two input orbits without increasing stabilizers?",
+      "topic": "noninjective",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "F",
+        "identify",
+        "two",
+        "input",
+        "orbits",
+        "without",
+        "increasing",
+        "stabilizers"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Can F identify two input orbits without increasing stabilizers?",
+        "required_result_kind": "named subgroup and a witness for each membership claim",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "F",
+        "identify",
+        "two",
+        "input",
+        "orbits",
+        "without",
+        "increasing",
+        "stabilizers"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-11": {
+      "id": "ASYM-11",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Does the orbit size ratio equal the stabilizer subgroup index for finite G?",
+      "topic": "orbit/stabilizer",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "the",
+        "orbit",
+        "size",
+        "ratio",
+        "equal",
+        "the",
+        "stabilizer",
+        "subgroup",
+        "index",
+        "for",
+        "finite",
+        "G"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does the orbit size ratio equal the stabilizer subgroup index for finite G?",
+        "required_result_kind": "named subgroup and a witness for each membership claim",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "the",
+        "orbit",
+        "size",
+        "ratio",
+        "equal",
+        "the",
+        "stabilizer",
+        "subgroup",
+        "index",
+        "for",
+        "finite",
+        "G"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-12": {
+      "id": "ASYM-12",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "After repeated application of F, when does the stabilizer chain stop growing?",
+      "topic": "iteration",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "After",
+        "repeated",
+        "application",
+        "of",
+        "F",
+        ",",
+        "when",
+        "does",
+        "the",
+        "stabilizer",
+        "chain",
+        "stop",
+        "growing"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "After repeated application of F, when does the stabilizer chain stop growing?",
+        "required_result_kind": "named subgroup and a witness for each membership claim",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "After",
+        "repeated",
+        "application",
+        "of",
+        "F",
+        ",",
+        "when",
+        "does",
+        "the",
+        "stabilizer",
+        "chain",
+        "stop",
+        "growing"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-13": {
+      "id": "ASYM-13",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "What breaks if the transformation is not equivariant?",
+      "topic": "counterexample",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "breaks",
+        "if",
+        "the",
+        "transformation",
+        "is",
+        "not",
+        "equivariant"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What breaks if the transformation is not equivariant?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "breaks",
+        "if",
+        "the",
+        "transformation",
+        "is",
+        "not",
+        "equivariant"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-14": {
+      "id": "ASYM-14",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Does storing (x,F(x)) prevent an observational merge that F(x) alone creates?",
+      "topic": "record/input",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "storing",
+        "(x",
+        ",F(x))",
+        "prevent",
+        "an",
+        "observational",
+        "merge",
+        "that",
+        "F(x)",
+        "alone",
+        "creates"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "CHESS-10"
+      ],
+      "task_contract": {
+        "question_text_exact": "Does storing (x,F(x)) prevent an observational merge that F(x) alone creates?",
+        "required_result_kind": "two exact input states or proof of injectivity on declared domain",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "storing",
+        "(x",
+        ",F(x))",
+        "prevent",
+        "an",
+        "observational",
+        "merge",
+        "that",
+        "F(x)",
+        "alone",
+        "creates"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-15": {
+      "id": "ASYM-15",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Which grid translations commute with this cellular automaton update rule?",
+      "topic": "automata/translation",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "grid",
+        "translations",
+        "commute",
+        "with",
+        "this",
+        "cellular",
+        "automaton",
+        "update",
+        "rule"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which grid translations commute with this cellular automaton update rule?",
+        "required_result_kind": "commutation test with explicit actions",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "grid",
+        "translations",
+        "commute",
+        "with",
+        "this",
+        "cellular",
+        "automaton",
+        "update",
+        "rule"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-16": {
+      "id": "ASYM-16",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 2,
+      "question": "Which reflections or rotations commute with the rule rather than merely with the display?",
+      "topic": "automata/symmetry",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "reflections",
+        "or",
+        "rotations",
+        "commute",
+        "with",
+        "the",
+        "rule",
+        "rather",
+        "than",
+        "merely",
+        "with",
+        "the",
+        "display"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which reflections or rotations commute with the rule rather than merely with the display?",
+        "required_result_kind": "commutation test with explicit actions",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "reflections",
+        "or",
+        "rotations",
+        "commute",
+        "with",
+        "the",
+        "rule",
+        "rather",
+        "than",
+        "merely",
+        "with",
+        "the",
+        "display"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-17": {
+      "id": "ASYM-17",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 3,
+      "question": "When a layer is added in dimension N+1, which perturbations survive independently?",
+      "topic": "dimensional/lift",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "When",
+        "a",
+        "layer",
+        "is",
+        "added",
+        "in",
+        "dimension",
+        "N+1",
+        ",",
+        "which",
+        "perturbations",
+        "survive",
+        "independently"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "When a layer is added in dimension N+1, which perturbations survive independently?",
+        "required_result_kind": "specified rule, seed, boundary and measured exact states",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "When",
+        "a",
+        "layer",
+        "is",
+        "added",
+        "in",
+        "dimension",
+        "N+1",
+        ",",
+        "which",
+        "perturbations",
+        "survive",
+        "independently"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "ASYM-18": {
+      "id": "ASYM-18",
+      "source": "Conservation_of_Asymmetry_Formal_Draft(3).pdf",
+      "page": 3,
+      "question": "Which observed merges come from projection, coupling, or boundary conditions?",
+      "topic": "dimensional/observation",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "observed",
+        "merges",
+        "come",
+        "from",
+        "projection",
+        ",",
+        "coupling",
+        ",",
+        "or",
+        "boundary",
+        "conditions"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which observed merges come from projection, coupling, or boundary conditions?",
+        "required_result_kind": "two exact input states or proof of injectivity on declared domain",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "observed",
+        "merges",
+        "come",
+        "from",
+        "projection",
+        ",",
+        "coupling",
+        ",",
+        "or",
+        "boundary",
+        "conditions"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-01": {
+      "id": "RIEM-01",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 1,
+      "question": "What precisely is the formal statement about nontrivial zeta zeros and real part one-half?",
+      "topic": "statement",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "precisely",
+        "is",
+        "the",
+        "formal",
+        "statement",
+        "about",
+        "nontrivial",
+        "zeta",
+        "zeros",
+        "and",
+        "real",
+        "part",
+        "one-half"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What precisely is the formal statement about nontrivial zeta zeros and real part one-half?",
+        "required_result_kind": "formal statement / dependency witness / named proof calculus",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "precisely",
+        "is",
+        "the",
+        "formal",
+        "statement",
+        "about",
+        "nontrivial",
+        "zeta",
+        "zeros",
+        "and",
+        "real",
+        "part",
+        "one-half"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-02": {
+      "id": "RIEM-02",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 1,
+      "question": "Which definitions must be supplied before the short statement has a precise meaning?",
+      "topic": "definitions",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "definitions",
+        "must",
+        "be",
+        "supplied",
+        "before",
+        "the",
+        "short",
+        "statement",
+        "has",
+        "a",
+        "precise",
+        "meaning"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which definitions must be supplied before the short statement has a precise meaning?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "definitions",
+        "must",
+        "be",
+        "supplied",
+        "before",
+        "the",
+        "short",
+        "statement",
+        "has",
+        "a",
+        "precise",
+        "meaning"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-03": {
+      "id": "RIEM-03",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 1,
+      "question": "How large is the statement under a fixed formal language?",
+      "topic": "expression/length",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "How",
+        "large",
+        "is",
+        "the",
+        "statement",
+        "under",
+        "a",
+        "fixed",
+        "formal",
+        "language"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "How large is the statement under a fixed formal language?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "compare measured outputs under identical declared conditions",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "How",
+        "large",
+        "is",
+        "the",
+        "statement",
+        "under",
+        "a",
+        "fixed",
+        "formal",
+        "language"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-04": {
+      "id": "RIEM-04",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 1,
+      "question": "What is the shortest derivation under a specified proof calculus?",
+      "topic": "proof/length",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "is",
+        "the",
+        "shortest",
+        "derivation",
+        "under",
+        "a",
+        "specified",
+        "proof",
+        "calculus"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What is the shortest derivation under a specified proof calculus?",
+        "required_result_kind": "formal statement / dependency witness / named proof calculus",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "is",
+        "the",
+        "shortest",
+        "derivation",
+        "under",
+        "a",
+        "specified",
+        "proof",
+        "calculus"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-05": {
+      "id": "RIEM-05",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 1,
+      "question": "What resources does the chosen search algorithm use to find a proof?",
+      "topic": "discovery/cost",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "resources",
+        "does",
+        "the",
+        "chosen",
+        "search",
+        "algorithm",
+        "use",
+        "to",
+        "find",
+        "a",
+        "proof"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What resources does the chosen search algorithm use to find a proof?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "compare measured outputs under identical declared conditions",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "resources",
+        "does",
+        "the",
+        "chosen",
+        "search",
+        "algorithm",
+        "use",
+        "to",
+        "find",
+        "a",
+        "proof"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-06": {
+      "id": "RIEM-06",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 1,
+      "question": "How does proof checking cost differ from proof discovery cost?",
+      "topic": "verify/search",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "How",
+        "does",
+        "proof",
+        "checking",
+        "cost",
+        "differ",
+        "from",
+        "proof",
+        "discovery",
+        "cost"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "How does proof checking cost differ from proof discovery cost?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "compare measured outputs under identical declared conditions",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "How",
+        "does",
+        "proof",
+        "checking",
+        "cost",
+        "differ",
+        "from",
+        "proof",
+        "discovery",
+        "cost"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-07": {
+      "id": "RIEM-07",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 2,
+      "question": "Can two representations preserve the same semantics while changing proof-search cost?",
+      "topic": "representation/cost",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "two",
+        "representations",
+        "preserve",
+        "the",
+        "same",
+        "semantics",
+        "while",
+        "changing",
+        "proof-search",
+        "cost"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Can two representations preserve the same semantics while changing proof-search cost?",
+        "required_result_kind": "exact source and projection with recovery/collision evidence",
+        "verification_gate": "compare measured outputs under identical declared conditions",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "two",
+        "representations",
+        "preserve",
+        "the",
+        "same",
+        "semantics",
+        "while",
+        "changing",
+        "proof-search",
+        "cost"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-08": {
+      "id": "RIEM-08",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 2,
+      "question": "Which transformations in a proof representation commute with a declared group action?",
+      "topic": "equivariance",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "transformations",
+        "in",
+        "a",
+        "proof",
+        "representation",
+        "commute",
+        "with",
+        "a",
+        "declared",
+        "group",
+        "action"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which transformations in a proof representation commute with a declared group action?",
+        "required_result_kind": "group-action specification",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "transformations",
+        "in",
+        "a",
+        "proof",
+        "representation",
+        "commute",
+        "with",
+        "a",
+        "declared",
+        "group",
+        "action"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-09": {
+      "id": "RIEM-09",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 2,
+      "question": "What distinctions are lost by a particular observation map O:X\u2192Y?",
+      "topic": "observation/loss",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "distinctions",
+        "are",
+        "lost",
+        "by",
+        "a",
+        "particular",
+        "observation",
+        "map",
+        "O:X\u2192Y"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What distinctions are lost by a particular observation map O:X\u2192Y?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "distinctions",
+        "are",
+        "lost",
+        "by",
+        "a",
+        "particular",
+        "observation",
+        "map",
+        "O:X\u2192Y"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-10": {
+      "id": "RIEM-10",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 2,
+      "question": "Are the erased distinctions irrelevant to the theorem, or needed for soundness?",
+      "topic": "soundness",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Are",
+        "the",
+        "erased",
+        "distinctions",
+        "irrelevant",
+        "to",
+        "the",
+        "theorem",
+        ",",
+        "or",
+        "needed",
+        "for",
+        "soundness"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "CHESS-10"
+      ],
+      "task_contract": {
+        "question_text_exact": "Are the erased distinctions irrelevant to the theorem, or needed for soundness?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "declare domain and witness conditions first",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Are",
+        "the",
+        "erased",
+        "distinctions",
+        "irrelevant",
+        "to",
+        "the",
+        "theorem",
+        ",",
+        "or",
+        "needed",
+        "for",
+        "soundness"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-11": {
+      "id": "RIEM-11",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 2,
+      "question": "Which steps are hard because of spatial-to-symbolic translation rather than inference?",
+      "topic": "translation",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "steps",
+        "are",
+        "hard",
+        "because",
+        "of",
+        "spatial-to-symbolic",
+        "translation",
+        "rather",
+        "than",
+        "inference"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which steps are hard because of spatial-to-symbolic translation rather than inference?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "steps",
+        "are",
+        "hard",
+        "because",
+        "of",
+        "spatial-to-symbolic",
+        "translation",
+        "rather",
+        "than",
+        "inference"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-12": {
+      "id": "RIEM-12",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 2,
+      "question": "How can equivalent visual and textual versions be compared for errors and understanding?",
+      "topic": "experiment",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "How",
+        "can",
+        "equivalent",
+        "visual",
+        "and",
+        "textual",
+        "versions",
+        "be",
+        "compared",
+        "for",
+        "errors",
+        "and",
+        "understanding"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "How can equivalent visual and textual versions be compared for errors and understanding?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "How",
+        "can",
+        "equivalent",
+        "visual",
+        "and",
+        "textual",
+        "versions",
+        "be",
+        "compared",
+        "for",
+        "errors",
+        "and",
+        "understanding"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-13": {
+      "id": "RIEM-13",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 3,
+      "question": "Does a lifted automaton satisfy P(T(E(x)))=F(x) for the tested state x?",
+      "topic": "lift/commutation",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "a",
+        "lifted",
+        "automaton",
+        "satisfy",
+        "P(T(E(x)))=F(x)",
+        "for",
+        "the",
+        "tested",
+        "state",
+        "x"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "ASYM-17"
+      ],
+      "task_contract": {
+        "question_text_exact": "Does a lifted automaton satisfy P(T(E(x)))=F(x) for the tested state x?",
+        "required_result_kind": "commutation test with explicit actions",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "a",
+        "lifted",
+        "automaton",
+        "satisfy",
+        "P(T(E(x)))=F(x)",
+        "for",
+        "the",
+        "tested",
+        "state",
+        "x"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-14": {
+      "id": "RIEM-14",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 3,
+      "question": "Does a one-cell perturbation in the extra coordinate persist or synchronize?",
+      "topic": "lift/perturbation",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "a",
+        "one-cell",
+        "perturbation",
+        "in",
+        "the",
+        "extra",
+        "coordinate",
+        "persist",
+        "or",
+        "synchronize"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does a one-cell perturbation in the extra coordinate persist or synchronize?",
+        "required_result_kind": "specified rule, seed, boundary and measured exact states",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "a",
+        "one-cell",
+        "perturbation",
+        "in",
+        "the",
+        "extra",
+        "coordinate",
+        "persist",
+        "or",
+        "synchronize"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-15": {
+      "id": "RIEM-15",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 3,
+      "question": "Which boundaries, seeds, and coupling parameters change that outcome?",
+      "topic": "lift/boundaries",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "boundaries",
+        ",",
+        "seeds",
+        ",",
+        "and",
+        "coupling",
+        "parameters",
+        "change",
+        "that",
+        "outcome"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which boundaries, seeds, and coupling parameters change that outcome?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "boundaries",
+        ",",
+        "seeds",
+        ",",
+        "and",
+        "coupling",
+        "parameters",
+        "change",
+        "that",
+        "outcome"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-16": {
+      "id": "RIEM-16",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 3,
+      "question": "Can an explanation shorten a certified proof while preserving necessary assumptions?",
+      "topic": "proof/compression",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "an",
+        "explanation",
+        "shorten",
+        "a",
+        "certified",
+        "proof",
+        "while",
+        "preserving",
+        "necessary",
+        "assumptions"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Can an explanation shorten a certified proof while preserving necessary assumptions?",
+        "required_result_kind": "formal statement / dependency witness / named proof calculus",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "an",
+        "explanation",
+        "shorten",
+        "a",
+        "certified",
+        "proof",
+        "while",
+        "preserving",
+        "necessary",
+        "assumptions"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-17": {
+      "id": "RIEM-17",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 3,
+      "question": "Can a reader identify an inserted false inference from the shortened explanation?",
+      "topic": "audit/error",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "a",
+        "reader",
+        "identify",
+        "an",
+        "inserted",
+        "false",
+        "inference",
+        "from",
+        "the",
+        "shortened",
+        "explanation"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Can a reader identify an inserted false inference from the shortened explanation?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "a",
+        "reader",
+        "identify",
+        "an",
+        "inserted",
+        "false",
+        "inference",
+        "from",
+        "the",
+        "shortened",
+        "explanation"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "RIEM-18": {
+      "id": "RIEM-18",
+      "source": "Riemann_Representation_Theoretical_Draft(3).pdf",
+      "page": 3,
+      "question": "Which proposed link from the stabilizer theorem to zeta zeros has an actual bridge theorem?",
+      "topic": "bridge/open",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "proposed",
+        "link",
+        "from",
+        "the",
+        "stabilizer",
+        "theorem",
+        "to",
+        "zeta",
+        "zeros",
+        "has",
+        "an",
+        "actual",
+        "bridge",
+        "theorem"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "CHESS-18"
+      ],
+      "task_contract": {
+        "question_text_exact": "Which proposed link from the stabilizer theorem to zeta zeros has an actual bridge theorem?",
+        "required_result_kind": "named subgroup and a witness for each membership claim",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "proposed",
+        "link",
+        "from",
+        "the",
+        "stabilizer",
+        "theorem",
+        "to",
+        "zeta",
+        "zeros",
+        "has",
+        "an",
+        "actual",
+        "bridge",
+        "theorem"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-01": {
+      "id": "CHESS-01",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Does the state record include board, turn, rights, clocks, and repetition-relevant history?",
+      "topic": "exact/state",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "the",
+        "state",
+        "record",
+        "include",
+        "board",
+        ",",
+        "turn",
+        ",",
+        "rights",
+        ",",
+        "clocks",
+        ",",
+        "and",
+        "repetition-relevant",
+        "history"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does the state record include board, turn, rights, clocks, and repetition-relevant history?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "the",
+        "state",
+        "record",
+        "include",
+        "board",
+        ",",
+        "turn",
+        ",",
+        "rights",
+        ",",
+        "clocks",
+        ",",
+        "and",
+        "repetition-relevant",
+        "history"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-02": {
+      "id": "CHESS-02",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Which exact move edges are legal under the declared chess rules?",
+      "topic": "legal/edge",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "exact",
+        "move",
+        "edges",
+        "are",
+        "legal",
+        "under",
+        "the",
+        "declared",
+        "chess",
+        "rules"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which exact move edges are legal under the declared chess rules?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "exact",
+        "move",
+        "edges",
+        "are",
+        "legal",
+        "under",
+        "the",
+        "declared",
+        "chess",
+        "rules"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-03": {
+      "id": "CHESS-03",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Does a proposed path consist solely of verified legal edges?",
+      "topic": "path/witness",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "a",
+        "proposed",
+        "path",
+        "consist",
+        "solely",
+        "of",
+        "verified",
+        "legal",
+        "edges"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does a proposed path consist solely of verified legal edges?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "a",
+        "proposed",
+        "path",
+        "consist",
+        "solely",
+        "of",
+        "verified",
+        "legal",
+        "edges"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-04": {
+      "id": "CHESS-04",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Does the proposed prime identifier P(s) uniquely reconstruct the exact state s?",
+      "topic": "prime/index",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "the",
+        "proposed",
+        "prime",
+        "identifier",
+        "P(s)",
+        "uniquely",
+        "reconstruct",
+        "the",
+        "exact",
+        "state",
+        "s"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does the proposed prime identifier P(s) uniquely reconstruct the exact state s?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "the",
+        "proposed",
+        "prime",
+        "identifier",
+        "P(s)",
+        "uniquely",
+        "reconstruct",
+        "the",
+        "exact",
+        "state",
+        "s"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-05": {
+      "id": "CHESS-05",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Does prime ordering improve search beyond a shuffled and ordinary ordering at equal budget?",
+      "topic": "prime/baseline",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "prime",
+        "ordering",
+        "improve",
+        "search",
+        "beyond",
+        "a",
+        "shuffled",
+        "and",
+        "ordinary",
+        "ordering",
+        "at",
+        "equal",
+        "budget"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does prime ordering improve search beyond a shuffled and ordinary ordering at equal budget?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "prime",
+        "ordering",
+        "improve",
+        "search",
+        "beyond",
+        "a",
+        "shuffled",
+        "and",
+        "ordinary",
+        "ordering",
+        "at",
+        "equal",
+        "budget"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-06": {
+      "id": "CHESS-06",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Can a modular fingerprint collision be recovered to two distinct exact states?",
+      "topic": "collision",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "a",
+        "modular",
+        "fingerprint",
+        "collision",
+        "be",
+        "recovered",
+        "to",
+        "two",
+        "distinct",
+        "exact",
+        "states"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Can a modular fingerprint collision be recovered to two distinct exact states?",
+        "required_result_kind": "two exact input states or proof of injectivity on declared domain",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "a",
+        "modular",
+        "fingerprint",
+        "collision",
+        "be",
+        "recovered",
+        "to",
+        "two",
+        "distinct",
+        "exact",
+        "states"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-07": {
+      "id": "CHESS-07",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "What happens when a prime-neighborhood jump is not an actual chess move?",
+      "topic": "prime/path",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "happens",
+        "when",
+        "a",
+        "prime-neighborhood",
+        "jump",
+        "is",
+        "not",
+        "an",
+        "actual",
+        "chess",
+        "move"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What happens when a prime-neighborhood jump is not an actual chess move?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "happens",
+        "when",
+        "a",
+        "prime-neighborhood",
+        "jump",
+        "is",
+        "not",
+        "an",
+        "actual",
+        "chess",
+        "move"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-08": {
+      "id": "CHESS-08",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Which declared position attributes can be encoded reversibly by prime factors?",
+      "topic": "factor/attributes",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "declared",
+        "position",
+        "attributes",
+        "can",
+        "be",
+        "encoded",
+        "reversibly",
+        "by",
+        "prime",
+        "factors"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which declared position attributes can be encoded reversibly by prime factors?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "declared",
+        "position",
+        "attributes",
+        "can",
+        "be",
+        "encoded",
+        "reversibly",
+        "by",
+        "prime",
+        "factors"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-09": {
+      "id": "CHESS-09",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Which lossy quotient merges states with different legal options or outcomes?",
+      "topic": "projection/failure",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Which",
+        "lossy",
+        "quotient",
+        "merges",
+        "states",
+        "with",
+        "different",
+        "legal",
+        "options",
+        "or",
+        "outcomes"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Which lossy quotient merges states with different legal options or outcomes?",
+        "required_result_kind": "two exact input states or proof of injectivity on declared domain",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Which",
+        "lossy",
+        "quotient",
+        "merges",
+        "states",
+        "with",
+        "different",
+        "legal",
+        "options",
+        "or",
+        "outcomes"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-10": {
+      "id": "CHESS-10",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 2,
+      "question": "Can each compressed claim carry an exact witness for later reconciliation?",
+      "topic": "lossless/witness",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Can",
+        "each",
+        "compressed",
+        "claim",
+        "carry",
+        "an",
+        "exact",
+        "witness",
+        "for",
+        "later",
+        "reconciliation"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Can each compressed claim carry an exact witness for later reconciliation?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Can",
+        "each",
+        "compressed",
+        "claim",
+        "carry",
+        "an",
+        "exact",
+        "witness",
+        "for",
+        "later",
+        "reconciliation"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-11": {
+      "id": "CHESS-11",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 3,
+      "question": "What can Object certify without relying on an unchecked strategic heuristic?",
+      "topic": "object/authority",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "can",
+        "Object",
+        "certify",
+        "without",
+        "relying",
+        "on",
+        "an",
+        "unchecked",
+        "strategic",
+        "heuristic"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What can Object certify without relying on an unchecked strategic heuristic?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "can",
+        "Object",
+        "certify",
+        "without",
+        "relying",
+        "on",
+        "an",
+        "unchecked",
+        "strategic",
+        "heuristic"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-12": {
+      "id": "CHESS-12",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 3,
+      "question": "What can Path establish without inventing a move edge?",
+      "topic": "path/authority",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "can",
+        "Path",
+        "establish",
+        "without",
+        "inventing",
+        "a",
+        "move",
+        "edge"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What can Path establish without inventing a move edge?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "can",
+        "Path",
+        "establish",
+        "without",
+        "inventing",
+        "a",
+        "move",
+        "edge"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-13": {
+      "id": "CHESS-13",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 3,
+      "question": "What may Interpretation propose without changing the board or town?",
+      "topic": "interpretation/authority",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "may",
+        "Interpretation",
+        "propose",
+        "without",
+        "changing",
+        "the",
+        "board",
+        "or",
+        "town"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "CHESS-14"
+      ],
+      "task_contract": {
+        "question_text_exact": "What may Interpretation propose without changing the board or town?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "may",
+        "Interpretation",
+        "propose",
+        "without",
+        "changing",
+        "the",
+        "board",
+        "or",
+        "town"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-14": {
+      "id": "CHESS-14",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 3,
+      "question": "How should conflicting claims be retained when none has a decisive witness?",
+      "topic": "disagreement",
+      "owner": "#io+",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "How",
+        "should",
+        "conflicting",
+        "claims",
+        "be",
+        "retained",
+        "when",
+        "none",
+        "has",
+        "a",
+        "decisive",
+        "witness"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "How should conflicting claims be retained when none has a decisive witness?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "How",
+        "should",
+        "conflicting",
+        "claims",
+        "be",
+        "retained",
+        "when",
+        "none",
+        "has",
+        "a",
+        "decisive",
+        "witness"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-15": {
+      "id": "CHESS-15",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 3,
+      "question": "Should this claim be VERIFIED, REJECTED, or OPEN under the declared check?",
+      "topic": "status",
+      "owner": "#io-",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Should",
+        "this",
+        "claim",
+        "be",
+        "VERIFIED",
+        ",",
+        "REJECTED",
+        ",",
+        "or",
+        "OPEN",
+        "under",
+        "the",
+        "declared",
+        "check"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [
+        "ASYM-07"
+      ],
+      "task_contract": {
+        "question_text_exact": "Should this claim be VERIFIED, REJECTED, or OPEN under the declared check?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Should",
+        "this",
+        "claim",
+        "be",
+        "VERIFIED",
+        ",",
+        "REJECTED",
+        ",",
+        "or",
+        "OPEN",
+        "under",
+        "the",
+        "declared",
+        "check"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-16": {
+      "id": "CHESS-16",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 4,
+      "question": "Does the board exist as a first-class object on the persistent town map?",
+      "topic": "environment",
+      "owner": "#ONE",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Does",
+        "the",
+        "board",
+        "exist",
+        "as",
+        "a",
+        "first-class",
+        "object",
+        "on",
+        "the",
+        "persistent",
+        "town",
+        "map"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Does the board exist as a first-class object on the persistent town map?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "answer only for declared domain; preserve OPEN if no sufficient witness",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Does",
+        "the",
+        "board",
+        "exist",
+        "as",
+        "a",
+        "first-class",
+        "object",
+        "on",
+        "the",
+        "persistent",
+        "town",
+        "map"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-17": {
+      "id": "CHESS-17",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 4,
+      "question": "Did the participant explicitly accept the proposed world-changing action?",
+      "topic": "permission",
+      "owner": "#ZRO",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "Did",
+        "the",
+        "participant",
+        "explicitly",
+        "accept",
+        "the",
+        "proposed",
+        "world-changing",
+        "action"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "Did the participant explicitly accept the proposed world-changing action?",
+        "required_result_kind": "explicit assumptions and a reproducible witness or counterexample",
+        "verification_gate": "declare domain and witness conditions first",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "Did",
+        "the",
+        "participant",
+        "explicitly",
+        "accept",
+        "the",
+        "proposed",
+        "world-changing",
+        "action"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    },
+    "CHESS-18": {
+      "id": "CHESS-18",
+      "source": "Prime_Indexed_Chess_Trireme_Pawn_E_Theoretical_Architecture(3).pdf",
+      "page": 5,
+      "question": "What exact benchmark result would reject prime guidance for the tested regime?",
+      "topic": "falsification",
+      "owner": "#TRASH",
+      "status": "OPEN",
+      "origin": "paper-derived question (reformulated)",
+      "fragments": [
+        "What",
+        "exact",
+        "benchmark",
+        "result",
+        "would",
+        "reject",
+        "prime",
+        "guidance",
+        "for",
+        "the",
+        "tested",
+        "regime"
+      ],
+      "incoming_from": null,
+      "witnesses": [],
+      "objections": [],
+      "history": [],
+      "depends_on": [],
+      "task_contract": {
+        "question_text_exact": "What exact benchmark result would reject prime guidance for the tested regime?",
+        "required_result_kind": "complete game state, legal transition, or matched benchmark",
+        "verification_gate": "compare measured outputs under identical declared conditions",
+        "may_return": [
+          "VERIFIED",
+          "REJECTED",
+          "OPEN"
+        ],
+        "must_preserve": [
+          "question",
+          "source",
+          "page",
+          "assumptions",
+          "counterexamples",
+          "witnesses",
+          "objections",
+          "history"
+        ],
+        "no_assumed_answer": true,
+        "expected_exchange": "short question/claim/witness pieces with original text recoverable",
+        "request_to_other_character": "Ask for missing evidence or a complementary test; do not narrate a complete paper."
+      },
+      "state": {
+        "stage": "unexamined",
+        "version": 0,
+        "assumptions": [],
+        "claims": [],
+        "witnesses": [],
+        "counterexamples": [],
+        "missing": [],
+        "outbox": [],
+        "receipts": [],
+        "authority_checks": []
+      },
+      "adjudication": {
+        "verdict": "OPEN",
+        "certified_by": null,
+        "requires_witness": true,
+        "origin_may_self_certify": false
+      },
+      "fragments_preserved_for_compatibility": [
+        "What",
+        "exact",
+        "benchmark",
+        "result",
+        "would",
+        "reject",
+        "prime",
+        "guidance",
+        "for",
+        "the",
+        "tested",
+        "regime"
+      ],
+      "fragment_handling": {
+        "old_token_sequence_not_a_semantic_parse": true,
+        "allowed": "break at punctuation or explicit claim/condition boundary only when parent text stays recoverable",
+        "no_new_proposition_by_sew": true
+      }
+    }
+  }
+}

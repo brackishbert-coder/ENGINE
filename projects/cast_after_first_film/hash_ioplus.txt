@@ -1,0 +1,11 @@
+HIGH-LEVEL, OUT-OF-SYSTEM WORK
+character: #io+
+films: 1
+jobs: draw
+liking: draw 3
+met: #io-, #ONE, #ZRO, #TRASH
+places: the loop, the ring road, the carousel, the party
+carried: 
+history:
+- film 0: started with draw
+- film 1: kept draw

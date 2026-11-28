@@ -1,0 +1,11 @@
+HIGH-LEVEL, OUT-OF-SYSTEM WORK
+character: #ONE
+films: 1
+jobs: observe, listen
+liking: observe 1, listen 0
+met: #io+, #io-, #ZRO, #TRASH
+places: the loop, the party
+carried: 
+history:
+- film 0: started with observe, listen
+- film 1: kept observe, listen

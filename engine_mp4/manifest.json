@@ -1,0 +1,123 @@
+{
+  "package": "PawnE MP4 Engine 08 final",
+  "scope": "self-authored H264/AAC/MP4 + Director bridge",
+  "bundled_media": false,
+  "test_count": 35,
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 5235,
+      "sha256": "c9c4fe613f5b8ae77b9f20b26bd1d3f1b90e831bf53c5925a5be7d0291a1aaec"
+    },
+    {
+      "file": "aac_encoder.py",
+      "bytes": 6104,
+      "sha256": "56cbd66a8be81e3b5d58533c17c1f763fa8b165566ed73b1df235c3c3b3faed3"
+    },
+    {
+      "file": "av_engine.py",
+      "bytes": 3957,
+      "sha256": "6dfa0d55e804ab8927f66bd2e7e977f60f1a6f7d0aae286e5a8868ab983d32f7"
+    },
+    {
+      "file": "director_bridge.py",
+      "bytes": 2988,
+      "sha256": "b9bb453728e3e3c898f03370d8d868f80a3495eaee01a440bb90f4a0d1731b8a"
+    },
+    {
+      "file": "doodle_director_original.py",
+      "bytes": 81487,
+      "sha256": "86fcc70f45c5ce586e4a84e4c62fdadf93523da60ad7daf70b0c85823e817bdb"
+    },
+    {
+      "file": "example_audio.py",
+      "bytes": 231,
+      "sha256": "a626025212644e13c53def6fdfaefbbfd01148107f06282427911b0a41b4c3c1"
+    },
+    {
+      "file": "example_director.py",
+      "bytes": 1145,
+      "sha256": "b5cd75d4ce6b3325c16fce19c449c642df1d6cdcd56c5b479d3ee1c9671302b4"
+    },
+    {
+      "file": "h264_encoder.py",
+      "bytes": 13671,
+      "sha256": "6887f25860601ab2a52882d862fdfc161bb67d250997c9d06c5bd6f9f3739754"
+    },
+    {
+      "file": "mp4_writer.py",
+      "bytes": 11436,
+      "sha256": "3f130336c95f7ce603fba4ab78f387ed0767f1f00b4514ed1a492274dd728d6c"
+    },
+    {
+      "file": "quality_audit.py",
+      "bytes": 3881,
+      "sha256": "d68047ffe36239e3f9bf300463415ee08dcc96f2deda25dee60383ee1e562c68"
+    },
+    {
+      "file": "run_engine.py",
+      "bytes": 3424,
+      "sha256": "e7279f41e9bf79d9017d88843054d482f01b2e860a4c709b5459632053b65de8"
+    },
+    {
+      "file": "test_aac_encoder.py",
+      "bytes": 2917,
+      "sha256": "9274a4ceb65a3749cebc41262a4477b9429f1ab2ae7c673ad3ca94b251567e99"
+    },
+    {
+      "file": "test_av_engine.py",
+      "bytes": 1420,
+      "sha256": "9d05cdf74135e3aafbf08f39137ce9f9099a1ad51d81d8c1d9892a205799011d"
+    },
+    {
+      "file": "test_director_bridge.py",
+      "bytes": 1659,
+      "sha256": "dc539ff8180239c66e4bee03548390b39ad9c2c51de45cd0679696672f64533c"
+    },
+    {
+      "file": "test_final_package.py",
+      "bytes": 1980,
+      "sha256": "e386d8b9a4a291cdfb27a1e8f71fd6175441113519bee057a9d8d326527f24d4"
+    },
+    {
+      "file": "test_h264_encoder.py",
+      "bytes": 2489,
+      "sha256": "e8ca247aab06b35c583faa98a3c6a964550931cccdc248747170479811b12a81"
+    },
+    {
+      "file": "test_mp4_writer.py",
+      "bytes": 4450,
+      "sha256": "242693d6d9f4b9a15b1ee258aa1ed30026a5dfec95c358d00a2d4d1908a91e2c"
+    },
+    {
+      "file": "test_predictive_encoder.py",
+      "bytes": 3572,
+      "sha256": "2e72a8f82d2efa495fddd18f9504223d676ff7cd4d7ee870087de9929f8c7e79"
+    },
+    {
+      "file": "test_quality_audit.py",
+      "bytes": 1020,
+      "sha256": "c0764b9ea7e248bfbf5bf25c8f4873d2ca7f20904ac62bcf6560be95c5717000"
+    },
+    {
+      "file": "test_results.txt",
+      "bytes": 3525,
+      "sha256": "5bdbece2df9435b43300662b92dd8a6673bf9a33f91fc063accea02e4f0d08a9"
+    },
+    {
+      "file": "tickets/AIR-001_OpenAI_App_Glitches.md",
+      "bytes": 1994,
+      "sha256": "7c93b313bc1e09ba5c50d4d679e347e77c6f37b56698fe86052e7ae436571724"
+    },
+    {
+      "file": "tickets/ERROR-001_Test_MP4_Would_Not_Load.md",
+      "bytes": 2554,
+      "sha256": "0fda8155e07960121fa2f6ab46af1b0f229728b4333bff1c07200c417e2c2ca4"
+    },
+    {
+      "file": "tickets/GOLD-001_Frame_Rate_Benchmark.md",
+      "bytes": 1368,
+      "sha256": "9d9eedc94c4dc7c83e02da1c566dc9e35bfb3f41d040e5b0f5848659b324f6a4"
+    }
+  ]
+}

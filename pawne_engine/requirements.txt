@@ -1,0 +1,5 @@
+numpy>=2.0
+Pillow>=10.0
+fonttools>=4.40
+# optional, only makes speech faster:
+# scipy>=1.10

@@ -1,0 +1,48 @@
+{
+  "source": "PawnE_MP4_Engine_06/pawne_step06_director_mp4.mp4",
+  "video": {
+    "codec": "h264",
+    "resolution": [
+      720,
+      480
+    ],
+    "fps": 12.0,
+    "frames_declared": 23,
+    "frames_decoded": 23,
+    "duration_seconds": 1.916667
+  },
+  "audio": {
+    "codec": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration_seconds": 1.92,
+    "decoded_rms": 0.08083031869744378,
+    "decoded_peak": 0.16372895240783691
+  },
+  "container": {
+    "duration_seconds": 1.92,
+    "bytes": 1174208
+  },
+  "passed_checks": [
+    "video H.264",
+    "audio AAC-LC",
+    "native video resolution >= 720x480",
+    "frame-rate >= 12 FPS",
+    "video sample count agrees with duration",
+    "A/V track duration delta <= 1 frame",
+    "all frames decode",
+    "non-silent decoded audio",
+    "no decoded audio clipping",
+    "midpoint seek decodes PNG"
+  ],
+  "failed_checks": [],
+  "pass": true,
+  "source_comparison": {
+    "rgb_psnr_db": 37.13,
+    "rgb_mean_absolute_error": 0.39,
+    "input_frames": 23,
+    "decoded_frames": 23,
+    "note": "Compares decoded MP4 frames with native 720x480 Doodle Director render; RGB->YUV420 chroma subsampling is lossy."
+  }
+}

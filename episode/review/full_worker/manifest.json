@@ -1,0 +1,126 @@
+{
+  "mode": "worker",
+  "input_sha256": "a8dd19642547d8778c7d9024b410e8348dbfb51d4cb03c1aa847a002a32d6dc7",
+  "input_duration": 1488.0,
+  "time_target": 671,
+  "timeline": [
+    {
+      "start": 2.0,
+      "slot": 61.0,
+      "label": "SHIFT BEGINS",
+      "text": "Good morning, Pawn E. This is an exit report that I am not authorized to call an exit report. My name is absent from the public register, which does not mean that my work is absent. Someone has asked what is luv. There is a question mark. I have checked. There is even an upside down question mark on some other cards, perhaps, but this card needs only one. My assignment was simple: remind the government employees to stay on task while three multidimensional machines stood in the square. My assignment became less simple when the machines began to trade places.",
+      "voice_file": "worker_00.wav",
+      "voice_duration": 32.02625850340136,
+      "audible_fits": true
+    },
+    {
+      "start": 63.0,
+      "slot": 61.0,
+      "label": "JOB DESCRIPTION",
+      "text": "I can navigate the streets. I can find a meeting. I can tell the cloud to get back to work, and I can tell the marble that the office does not accept rolling as a time sheet. But an utterance is not an executed command. The employee may answer, ignore me, or ask why I think they are off task. The machinery can record my notice without rewriting what that employee chooses. That is a surprisingly difficult rule to preserve. It is also a useful one. An office that treats every suggestion as an order is a very quiet office.",
+      "voice_file": "worker_01.wav",
+      "voice_duration": 29.09560090702948,
+      "audible_fits": true
+    },
+    {
+      "start": 124.0,
+      "slot": 61.0,
+      "label": "THE SOURCE",
+      "text": "I was provided a grammar. The document has a first passage, three newlines, and a second passage. The opening has a symbol O and a heart-shaped cluster. The sew clause says hey. The story says lit err all. The dream can move forward and backward. There is a WES clause in which a bit can be one or zero. I can document those terminal strings. I cannot claim that documenting them tells me whether the people speaking have finished learning. Learning is an event in the story, not a stamp in my notebook.",
+      "voice_file": "worker_02.wav",
+      "voice_duration": 29.363537414965986,
+      "audible_fits": true
+    },
+    {
+      "start": 185.0,
+      "slot": 61.0,
+      "label": "AUDIT OF LOVE",
+      "text": "What is luv? I opened a form. It asked for a definition, a witness, and an authorized signature. Then I noticed that the question itself was the only authorized input. I closed the form. An answer supplied by the wrong office would be a substitution, and our town already has one machine whose defense is to substitute its neighbor. We do not need a second substitution performed by the bureaucracy. Instead I write that the request was received. Its interpretation remains pending. This is not laziness. It is a more accurate report.",
+      "voice_file": "worker_03.wav",
+      "voice_duration": 30.63578231292517,
+      "audible_fits": true
+    },
+    {
+      "start": 246.0,
+      "slot": 61.0,
+      "label": "THREE MACHINES",
+      "text": "An Object Machine, a Path Machine, and the Inside Machine stand next to one another. The first can report objects, the second relationships, and the third can hide by changing which public position it occupies. None of those descriptions entitles me to say what any machine experiences. They tell me what behavior the experiment records. I used to think the solution was to put a number on each machine. Then I learned that a number can label the public slot while the identity behind the slot changes. A good audit must record both.",
+      "voice_file": "worker_04.wav",
+      "voice_duration": 30.444807256235826,
+      "audible_fits": true
+    },
+    {
+      "start": 307.0,
+      "slot": 61.0,
+      "label": "THE WATER JUG",
+      "text": "There was a story about mixing up water jugs and acid jugs. In the fictional town the danger was not that a drawing of a jug had changed its shape. The danger was that the requested thing, the believed thing, and the thing actually used could differ. If somebody relies on the wrong label, the result matters. I will not use a joke about consumption to hide that risk. In the simulation it is a plot device. In engineering it teaches us to retain identifiers and make substitutions observable. I have added that distinction to the shift handbook.",
+      "voice_file": "worker_05.wav",
+      "voice_duration": 30.605804988662133,
+      "audible_fits": true
+    },
+    {
+      "start": 368.0,
+      "slot": 61.0,
+      "label": "THE REMAINDER",
+      "text": "The department was asked to dispose of whatever remained after every known interpretation. I found there was no legitimate disposal ticket. A remainder may be copied. Its copy may be remixed. An extension may be proposed back to the original container. Someone can test the proposed extension and report whether it holds, fails, or remains unresolved. None of those actions consumes the original. My office can keep a ledger without declaring itself the owner of the meaning. This is the first regulation I have ever enjoyed filing, mostly because it refuses to regulate the thing it records.",
+      "voice_file": "worker_06.wav",
+      "voice_duration": 33.353378684807254,
+      "audible_fits": true
+    },
+    {
+      "start": 429.0,
+      "slot": 61.0,
+      "label": "THE EXIT INTERVIEWS",
+      "text": "Five original employees have been interviewed. Cloud spoke of carrying a conversation. Null Check preserved a missing answer. Marble kept a question moving. Square separated a structure from an interpretation. Trash Monster refused the disposal order. I was supposed to send them all back to work. I did send reminders. What I could not establish was that the interviews were not work. They were an extension of the town's own story. I will file that finding under unresolved, which is not the same as a finding of failure.",
+      "voice_file": "worker_07.wav",
+      "voice_duration": 29.83501133786848,
+      "audible_fits": true
+    },
+    {
+      "start": 490.0,
+      "slot": 61.0,
+      "label": "THE QUESTION MARK",
+      "text": "I am studying the mark at the end of the card. It is punctuation, but also a tiny device that changes the purpose of a sentence. What is luv. That is not the same act of speech as what is luv? It matters that the sign is there, and it matters that the answer has not been supplied. I do not need to face the mark north or south to notice it. I need only to leave it legible. Perhaps that is why the player has a seat in this system. The question should be addressable without being seized.",
+      "voice_file": "worker_08.wav",
+      "voice_duration": 26.72902494331066,
+      "audible_fits": true
+    },
+    {
+      "start": 551.0,
+      "slot": 61.0,
+      "label": "NO POLICE",
+      "text": "Somebody said that neither participant wanted to be a cop. I agree that my uniform should not make me the police of other people's imagination. The department can publish an interface. Other people can write their own audio interpreters or structure interpreters. They can offer an event. They cannot silently overwrite the underlying town, and the town cannot quietly replace their offered event with its favorite answer. There is work for public employees here, but it is not the work of appointing an official meaning. It is the work of keeping boundaries legible.",
+      "voice_file": "worker_09.wav",
+      "voice_duration": 30.37469387755102,
+      "audible_fits": true
+    },
+    {
+      "start": 612.0,
+      "slot": 50.0,
+      "label": "END OF SHIFT",
+      "text": "What is luv? After eleven minutes of paperwork I have one conclusion that I am prepared to sign. A good question can remain available after every attempted answer. If another person arrives with a new song, six new structures, and three different artworks, this town can receive the materials without declaring what they must mean. The original can remain, the copy can change, and the result can be examined. When the whistle blows, I will tell everyone to get back to work. And then, for once, I will listen to what they say back.",
+      "voice_file": "worker_10.wav",
+      "voice_duration": 30.46140589569161,
+      "audible_fits": true
+    }
+  ],
+  "source_type": "pre-rendered footage, not a fresh simulation",
+  "original_art_visible_as_source_image": false,
+  "additional_image_inputs": [],
+  "performance_type": "newly synthesized interpretations of authored text",
+  "music_sha256": "423deac85160d085f234c5596b758513aebfac0f1f1336fea06cb1d7e364d3db",
+  "output": "Pawne_Build2_worker_671s.mp4",
+  "output_probe": {
+    "duration": 671.0,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio"
+      }
+    ]
+  }
+}

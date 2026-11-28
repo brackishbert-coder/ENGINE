@@ -1,0 +1,15 @@
+test_chapter_text_distinct (test_production.ProductionTests.test_chapter_text_distinct) ... ok
+test_exit_all_five_distinct (test_production.ProductionTests.test_exit_all_five_distinct) ... ok
+test_exit_credits_reserved (test_production.ProductionTests.test_exit_credits_reserved) ... ok
+test_modes (test_production.ProductionTests.test_modes) ... ok
+test_no_source_art_dependency (test_production.ProductionTests.test_no_source_art_dependency) ... ok
+test_responses_constrained_by_source (test_production.ProductionTests.test_responses_constrained_by_source) ... ok
+test_source_digest (test_production.ProductionTests.test_source_digest) ... ok
+test_speech_synthesis (test_production.ProductionTests.test_speech_synthesis) ... ok
+test_subtitles (test_production.ProductionTests.test_subtitles) ... ok
+test_time (test_production.ProductionTests.test_time) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.184s
+
+OK

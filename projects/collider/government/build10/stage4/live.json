@@ -1,0 +1,1100 @@
+{
+  "format": "pawne.live-integration.v1",
+  "axioms": [
+    {
+      "number": 1,
+      "key": "axiom-1",
+      "text": "Every sheet is a mark on every other sheet, and every mark is a sheet.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 2,
+      "key": "axiom-2",
+      "text": "There is exactly one sheet, and it can mark itself. It is distinct from all other sheets that are not representations and are on that sheet. Representations are actually full sheets themselves.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 3,
+      "key": "axiom-3",
+      "text": "Every sheet is an observer of itself.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 4,
+      "key": "axiom-4",
+      "text": "For every statistic that there could be, there is a sheet that tracks that statistic.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 5,
+      "key": "axiom-5",
+      "text": "A player may write their own axioms.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 6,
+      "key": "axiom-6",
+      "text": "Any distinction used by the construction must be specified by its marked configuration or by an explicitly declared structural relation.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 7,
+      "key": "axiom-7",
+      "text": "An order specification is itself represented by marks.",
+      "text_status": "partial",
+      "origin": "Simone, Nov 4, 2026; opening sentence only; original continuation explains admissibility R and nonunique successors",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 8,
+      "key": "axiom-8",
+      "text": "The order specification and its amendments belong to the configurations governed by R.",
+      "text_status": "partial",
+      "origin": "Simone, Nov 4, 2026; recovered sentence only; full wording unavailable",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": "NOT COMPLETE: original continuation must be recovered"
+    },
+    {
+      "number": 9,
+      "key": "axiom-9",
+      "text": "A handshake is a marked relationship of reciprocal acknowledgment between distinct player identifiers.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 10,
+      "key": "axiom-10",
+      "text": "A compact distinguishes marks attributed to a player from marks generated under that player's recorded delegation.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 11,
+      "key": "axiom-11",
+      "text": "When a compact supplies no admissible resolution, the construction must not report the dispute as resolved.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 12,
+      "key": "axiom-12",
+      "text": "Every symmetry claim names its transformations and includes the relevant machinery in their action. For a deterministic assignment respecting those transformations, a configuration cannot lose a symmetry in one step; if the assignment is injective, its symmetry group is unchanged. Any claimed exception must identify the changed assumption.",
+      "text_status": "quoted",
+      "origin": "Simone, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 13,
+      "key": "axiom-13",
+      "text": "EVERY PLAYER IS ME. Every player identifier marks the player who wrote this axiom. Any player may write this axiom.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 14,
+      "key": "axiom-14",
+      "text": "This axiom was written by no player.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 15,
+      "key": "axiom-15",
+      "text": "Axioms can be reordered in any way anybody sees fit. Once the axioms settle into a logical structure, that is the new ordering for the axioms.",
+      "text_status": "quoted",
+      "origin": "User, Nov 4, 2026",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 16,
+      "key": "axiom-16",
+      "text": "Every participant may define their own interpretation of an input. No interpretation is privileged by the architecture, and no participant is required to adopt another's interpretation.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted in conversation",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 17,
+      "key": "axiom-17",
+      "text": "Additional axioms may be introduced ad nauseam. No existing axiom may declare the system permanently closed to new axioms.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; conversation wording, restored from incorrectly renamed heuristic catalog",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    },
+    {
+      "number": 18,
+      "key": "axiom-18",
+      "text": "Every preserved remainder may be copied, transformed, and resubmitted as a proposed extension. No transformation alters the original. Acceptance, rejection, and unresolvedness remain distinguishable, and no extension is guaranteed permanence.",
+      "text_status": "conversation",
+      "origin": "Nov 20, 2026; assistant proposal accepted by user Art Bureau of Accuracy",
+      "enforcement": "declaration_only",
+      "open": true,
+      "notes": ""
+    }
+  ],
+  "meetings": [
+    {
+      "conversation_index": 0,
+      "time": 8.083333333333334,
+      "characters": [
+        1,
+        2
+      ],
+      "character_tags": [
+        "#io-",
+        "#ONE"
+      ],
+      "place": "General Store",
+      "midpoint": [
+        1575.4166666666704,
+        1971.6875
+      ],
+      "offer_id": "becb931c461bbd8ebda6",
+      "decision": "unresolved"
+    },
+    {
+      "conversation_index": 1,
+      "time": 41.25,
+      "characters": [
+        1,
+        3
+      ],
+      "character_tags": [
+        "#io-",
+        "#ZRO"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        900.0,
+        2190.38298834364
+      ],
+      "offer_id": "de1ce036d5e604877fba",
+      "decision": "unresolved"
+    },
+    {
+      "conversation_index": 2,
+      "time": 66.25,
+      "characters": [
+        1,
+        4
+      ],
+      "character_tags": [
+        "#io-",
+        "#TRASH"
+      ],
+      "place": "Noodle Hammock",
+      "midpoint": [
+        936.8333333333352,
+        2153.9994455350916
+      ],
+      "offer_id": "bfc5771a4b1eefb5809d",
+      "decision": "unresolved"
+    },
+    {
+      "conversation_index": 3,
+      "time": 106.25,
+      "characters": [
+        2,
+        4
+      ],
+      "character_tags": [
+        "#ONE",
+        "#TRASH"
+      ],
+      "place": "Toast Across America",
+      "midpoint": [
+        897.9999999999997,
+        2184.9152298679733
+      ],
+      "offer_id": "5475397cbefff896ac07",
+      "decision": "unresolved"
+    }
+  ],
+  "participation": {
+    "format": "pawne-participation-v1",
+    "initial_slots": {
+      "0": "object",
+      "1": "path",
+      "2": "inside"
+    },
+    "events": [],
+    "final_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "unresolved": [
+      {
+        "id": "becb931c461bbd8ebda6",
+        "time": 8.083333333333334,
+        "actor": "#io- + #ONE",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:0:General Store",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "de1ce036d5e604877fba",
+        "time": 41.25,
+        "actor": "#io- + #ZRO",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:1:Toast Across America",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "bfc5771a4b1eefb5809d",
+        "time": 66.25,
+        "actor": "#io- + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:2:Noodle Hammock",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      },
+      {
+        "id": "5475397cbefff896ac07",
+        "time": 106.25,
+        "actor": "#ONE + #TRASH",
+        "public_slot": 2,
+        "appeared_as": "inside",
+        "action": "inspect",
+        "payload": "meeting:3:Toast Across America",
+        "options": [
+          "accept",
+          "redirect",
+          "defer",
+          "decline"
+        ]
+      }
+    ]
+  },
+  "world_additions": [],
+  "remainder": {
+    "format": "pawne.remainder.v1",
+    "entries": [],
+    "head": ""
+  },
+  "extension_workspace": {
+    "format": "pawne.extension.workspace.v1",
+    "copies": [],
+    "snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "onion": [
+    {
+      "origin": {
+        "kind": "meeting",
+        "offer_id": "becb931c461bbd8ebda6",
+        "agents": [
+          1,
+          2
+        ],
+        "decision": "unresolved"
+      },
+      "source": [
+        [
+          1575.4166666666704,
+          1971.6875
+        ]
+      ],
+      "layers": [
+        {
+          "parent": "19d6b1ab305da5c9c41174a7ebd2f8563c1dd81db00bae70b13de1838facc53c",
+          "dimension": 3,
+          "input_dimension": 2,
+          "rotations": [
+            [
+              0,
+              2,
+              1.1099999999999999
+            ]
+          ],
+          "points": [
+            [
+              700.5271645001658,
+              1971.6875,
+              1411.0986377317784
+            ]
+          ],
+          "hash": "92512874df8692b64836f9dca7a7972ebd685cd64bfc436edabeab9c3e4708cc"
+        },
+        {
+          "parent": "92512874df8692b64836f9dca7a7972ebd685cd64bfc436edabeab9c3e4708cc",
+          "dimension": 5,
+          "input_dimension": 3,
+          "rotations": [
+            [
+              0,
+              3,
+              1.48
+            ],
+            [
+              1,
+              4,
+              1.85
+            ]
+          ],
+          "points": [
+            [
+              63.51793598660672,
+              -543.3778447858068,
+              1411.0986377317784,
+              697.6415842039834,
+              1895.3343017663617
+            ]
+          ],
+          "hash": "da544cc04342cf47bfc61d6a0e34433db008bbcd94797870097c1cbfbc767ff1"
+        },
+        {
+          "parent": "da544cc04342cf47bfc61d6a0e34433db008bbcd94797870097c1cbfbc767ff1",
+          "dimension": 17,
+          "input_dimension": 5,
+          "rotations": [
+            [
+              0,
+              5,
+              2.2199999999999998
+            ],
+            [
+              1,
+              6,
+              2.59
+            ],
+            [
+              2,
+              7,
+              2.96
+            ],
+            [
+              3,
+              8,
+              3.33
+            ],
+            [
+              4,
+              9,
+              3.7
+            ],
+            [
+              0,
+              10,
+              4.07
+            ],
+            [
+              1,
+              11,
+              4.4399999999999995
+            ],
+            [
+              2,
+              12,
+              4.81
+            ],
+            [
+              3,
+              13,
+              5.18
+            ],
+            [
+              4,
+              14,
+              5.55
+            ],
+            [
+              0,
+              15,
+              5.92
+            ],
+            [
+              1,
+              16,
+              6.29
+            ]
+          ],
+          "points": [
+            [
+              21.505101879175722,
+              -124.50294145025823,
+              -135.25895300467664,
+              -308.90061996615015,
+              -1194.3974302481383,
+              50.59619467463291,
+              -284.75408495822904,
+              254.83914760499536,
+              -130.664545787023,
+              -1004.216612179383,
+              30.74553434006925,
+              -445.72737293708946,
+              1381.2897559485912,
+              611.7278508204794,
+              1075.758285997272,
+              -8.172881239514789,
+              -0.8484624354714234
+            ]
+          ],
+          "hash": "0ea06bec7f056c2298fb97f26e4bb1f0c1220b275dc2658d3996ad1b86f84feb"
+        }
+      ]
+    },
+    {
+      "origin": {
+        "kind": "meeting",
+        "offer_id": "de1ce036d5e604877fba",
+        "agents": [
+          1,
+          3
+        ],
+        "decision": "unresolved"
+      },
+      "source": [
+        [
+          900.0,
+          2190.38298834364
+        ]
+      ],
+      "layers": [
+        {
+          "parent": "77fb78c129c3e2e7f494129c950e9d6f773b93386eebe11cf4ab739d5594457f",
+          "dimension": 3,
+          "input_dimension": 2,
+          "rotations": [
+            [
+              0,
+              2,
+              1.1099999999999999
+            ]
+          ],
+          "points": [
+            [
+              400.1953650675363,
+              2190.38298834364,
+              806.1288171120428
+            ]
+          ],
+          "hash": "4f37a677e923ef10a1f389cc3bed4987c3ae39f35c7e03c115535b68291b66e3"
+        },
+        {
+          "parent": "4f37a677e923ef10a1f389cc3bed4987c3ae39f35c7e03c115535b68291b66e3",
+          "dimension": 5,
+          "input_dimension": 3,
+          "rotations": [
+            [
+              0,
+              3,
+              1.48
+            ],
+            [
+              1,
+              4,
+              1.85
+            ]
+          ],
+          "points": [
+            [
+              36.28636385376097,
+              -603.648188397838,
+              806.1288171120428,
+              398.5468981435072,
+              2105.5608517136766
+            ]
+          ],
+          "hash": "29abd983988f77e4ffe196aa0faa1dec20a174de83504f27f2c18aabb0a7851d"
+        },
+        {
+          "parent": "29abd983988f77e4ffe196aa0faa1dec20a174de83504f27f2c18aabb0a7851d",
+          "dimension": 17,
+          "input_dimension": 5,
+          "rotations": [
+            [
+              0,
+              5,
+              2.2199999999999998
+            ],
+            [
+              1,
+              6,
+              2.59
+            ],
+            [
+              2,
+              7,
+              2.96
+            ],
+            [
+              3,
+              8,
+              3.33
+            ],
+            [
+              4,
+              9,
+              3.7
+            ],
+            [
+              0,
+              10,
+              4.07
+            ],
+            [
+              1,
+              11,
+              4.4399999999999995
+            ],
+            [
+              2,
+              12,
+              4.81
+            ],
+            [
+              3,
+              13,
+              5.18
+            ],
+            [
+              4,
+              14,
+              5.55
+            ],
+            [
+              0,
+              15,
+              5.92
+            ],
+            [
+              1,
+              16,
+              6.29
+            ]
+          ],
+          "points": [
+            [
+              12.285379544834555,
+              -138.3125495046197,
+              -77.27038838669687,
+              -176.46795533638794,
+              -1326.8775161058138,
+              28.904464558901573,
+              -316.33841749966183,
+              145.58385581242757,
+              -74.64570719385587,
+              -1115.602236119975,
+              17.56423014402259,
+              -495.1665287326223,
+              789.0996754427268,
+              349.466320489879,
+              1195.0791640247942,
+              -4.668982670550623,
+              -0.9425721291559739
+            ]
+          ],
+          "hash": "be4fa6a3d83e34e228c36cdb0d93da7dff7087d256583bcb921b9b6bafd95da3"
+        }
+      ]
+    },
+    {
+      "origin": {
+        "kind": "meeting",
+        "offer_id": "bfc5771a4b1eefb5809d",
+        "agents": [
+          1,
+          4
+        ],
+        "decision": "unresolved"
+      },
+      "source": [
+        [
+          936.8333333333352,
+          2153.9994455350916
+        ]
+      ],
+      "layers": [
+        {
+          "parent": "885d31c9f5d3f8c6542c26978208056a585fce879e8613d347b3248829b7f9c8",
+          "dimension": 3,
+          "input_dimension": 2,
+          "rotations": [
+            [
+              0,
+              2,
+              1.1099999999999999
+            ]
+          ],
+          "points": [
+            [
+              416.57373093418994,
+              2153.9994455350916,
+              839.1203853679262
+            ]
+          ],
+          "hash": "cd915bb426247a8ed461e5222531b9547bbce0b4edd854e4c26f781cd960e521"
+        },
+        {
+          "parent": "cd915bb426247a8ed461e5222531b9547bbce0b4edd854e4c26f781cd960e521",
+          "dimension": 5,
+          "input_dimension": 3,
+          "rotations": [
+            [
+              0,
+              3,
+              1.48
+            ],
+            [
+              1,
+              4,
+              1.85
+            ]
+          ],
+          "points": [
+            [
+              37.771416892961255,
+              -593.62123885488,
+              839.1203853679262,
+              414.8577989749367,
+              2070.5862542154287
+            ]
+          ],
+          "hash": "9903296078ca6025b9b1de7546fb6fa0051c57dab04260a11812cb9c23506f62"
+        },
+        {
+          "parent": "9903296078ca6025b9b1de7546fb6fa0051c57dab04260a11812cb9c23506f62",
+          "dimension": 17,
+          "input_dimension": 5,
+          "rotations": [
+            [
+              0,
+              5,
+              2.2199999999999998
+            ],
+            [
+              1,
+              6,
+              2.59
+            ],
+            [
+              2,
+              7,
+              2.96
+            ],
+            [
+              3,
+              8,
+              3.33
+            ],
+            [
+              4,
+              9,
+              3.7
+            ],
+            [
+              0,
+              10,
+              4.07
+            ],
+            [
+              1,
+              11,
+              4.4399999999999995
+            ],
+            [
+              2,
+              12,
+              4.81
+            ],
+            [
+              3,
+              13,
+              5.18
+            ],
+            [
+              4,
+              14,
+              5.55
+            ],
+            [
+              0,
+              15,
+              5.92
+            ],
+            [
+              1,
+              16,
+              6.29
+            ]
+          ],
+          "points": [
+            [
+              12.788170078058364,
+              -136.01509714462574,
+              -80.43275057807851,
+              -183.69006980478488,
+              -1304.8373043410927,
+              30.087406534367787,
+              -311.08385132729086,
+              151.54200991141798,
+              -77.70065187716013,
+              -1097.0714303516754,
+              18.283062525842812,
+              -486.9415230183809,
+              821.3943103080697,
+              363.76855323585437,
+              1175.2281999900613,
+              -4.860065109475018,
+              -0.92691545468681
+            ]
+          ],
+          "hash": "7573648125a08e0f4ebeaafb2b7dfd8b8303badc30dfa3d54e0f63c927fc45be"
+        }
+      ]
+    },
+    {
+      "origin": {
+        "kind": "meeting",
+        "offer_id": "5475397cbefff896ac07",
+        "agents": [
+          2,
+          4
+        ],
+        "decision": "unresolved"
+      },
+      "source": [
+        [
+          897.9999999999997,
+          2184.9152298679733
+        ]
+      ],
+      "layers": [
+        {
+          "parent": "1057fdbc2309c1fd27656e4e2219e5072b60dde2b904523f5f0b04df165d56de",
+          "dimension": 3,
+          "input_dimension": 2,
+          "rotations": [
+            [
+              0,
+              2,
+              1.1099999999999999
+            ]
+          ],
+          "points": [
+            [
+              399.30604203405267,
+              2184.9152298679733,
+              804.3374197406824
+            ]
+          ],
+          "hash": "100e1d40becccad78b87af791ddbc2cdb1ede7c58431ae6023a82f474c270b00"
+        },
+        {
+          "parent": "100e1d40becccad78b87af791ddbc2cdb1ede7c58431ae6023a82f474c270b00",
+          "dimension": 5,
+          "input_dimension": 3,
+          "rotations": [
+            [
+              0,
+              3,
+              1.48
+            ],
+            [
+              1,
+              4,
+              1.85
+            ]
+          ],
+          "points": [
+            [
+              36.20572748964148,
+              -602.1413274899522,
+              804.3374197406824,
+              397.66123836985474,
+              2100.30483107516
+            ]
+          ],
+          "hash": "335a10e2e9c8665e8dfdd9358e92c18418720a55856da5b89e80020b2681b53b"
+        },
+        {
+          "parent": "335a10e2e9c8665e8dfdd9358e92c18418720a55856da5b89e80020b2681b53b",
+          "dimension": 17,
+          "input_dimension": 5,
+          "rotations": [
+            [
+              0,
+              5,
+              2.2199999999999998
+            ],
+            [
+              1,
+              6,
+              2.59
+            ],
+            [
+              2,
+              7,
+              2.96
+            ],
+            [
+              3,
+              8,
+              3.33
+            ],
+            [
+              4,
+              9,
+              3.7
+            ],
+            [
+              0,
+              10,
+              4.07
+            ],
+            [
+              1,
+              11,
+              4.4399999999999995
+            ],
+            [
+              2,
+              12,
+              4.81
+            ],
+            [
+              3,
+              13,
+              5.18
+            ],
+            [
+              4,
+              14,
+              5.55
+            ],
+            [
+              0,
+              15,
+              5.92
+            ],
+            [
+              1,
+              16,
+              6.29
+            ]
+          ],
+          "points": [
+            [
+              12.258078701401583,
+              -137.96728585946295,
+              -77.09867641250418,
+              -176.0758043245292,
+              -1323.5652890553538,
+              28.840232415437335,
+              -315.54875556717457,
+              145.26033613284434,
+              -74.47982784453616,
+              -1112.817406428328,
+              17.525198521480313,
+              -493.9304659076496,
+              787.3461206084094,
+              348.689728666568,
+              1192.095939509738,
+              -4.658607153504952,
+              -0.9402192270491069
+            ]
+          ],
+          "hash": "a3751ba2ead27099aafe699d2ec431a85e2f9b1c36ddb2bb15a1faaf079f13ee"
+        }
+      ]
+    }
+  ],
+  "agency": [
+    {
+      "time": 56.416666666666664,
+      "actor": 4,
+      "dimension": 17,
+      "coordinates": [
+        [
+          1.71,
+          3.52,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.676,
+          4.380765976687281,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          3.6,
+          3.405702346201134,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.924,
+          4.380765976687281,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.46,
+          4.66,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "candidates": [
+        {
+          "peer": 0,
+          "potential_rules": 3,
+          "distance": 2.8039436513596345,
+          "score": 0.788655215470323
+        },
+        {
+          "peer": 1,
+          "potential_rules": 7,
+          "distance": 3.2699583544405284,
+          "score": 1.6393602510713892
+        },
+        {
+          "peer": 2,
+          "potential_rules": 5,
+          "distance": 3.2974024025473962,
+          "score": 1.163493555324519
+        },
+        {
+          "peer": 3,
+          "potential_rules": 4,
+          "distance": 2.7139026584930064,
+          "score": 1.0770341518921456
+        }
+      ],
+      "chosen": 1,
+      "policy": "experimental knowledge oracle"
+    }
+  ]
+}

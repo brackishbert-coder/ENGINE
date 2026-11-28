@@ -1,0 +1,1022 @@
+[
+ {
+  "bar": 0,
+  "t": 0.0,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3850613660444644,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.4267013427359473,
+   "fear": 0.1482971260094908
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 1,
+  "t": 1.7142857142857142,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3850613660444644,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 4,
+   "love": 0.45731345710721333,
+   "fear": 0.1718669377253797
+  },
+  "kind": "new mark",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 2,
+  "t": 3.4285714285714284,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.37350952506313045,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.31314380992357993,
+   "fear": 0.21979652839578023
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 3,
+  "t": 5.142857142857142,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.37350952506313045,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.4413248589652551,
+   "fear": 0.2269341383663827
+  },
+  "kind": "new mark",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 4,
+  "t": 6.857142857142857,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.30451765791828955,
+   "fear": 0.13978031010594327
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ },
+ {
+  "bar": 5,
+  "t": 8.571428571428571,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.43521721584029355,
+   "fear": 0.18114053942440114
+  },
+  "kind": "fit",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 6,
+  "t": 10.285714285714285,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 3,
+   "love": 0.3948892536075252,
+   "fear": 0.1790372924925403
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 7,
+  "t": 12.0,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.3526437856530486,
+   "fear": 0.16186506538987055
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ },
+ {
+  "bar": 8,
+  "t": 13.714285714285714,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 3,
+   "love": 0.4096930868483185,
+   "fear": 0.27814499938292414
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 9,
+  "t": 15.428571428571427,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.36342859536764743,
+   "fear": 0.2996189974275192
+  },
+  "kind": "fit",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 10,
+  "t": 17.142857142857142,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 3,
+   "love": 0.43426662417411793,
+   "fear": 0.22728119378718134
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 11,
+  "t": 18.857142857142858,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.3438973726245831,
+   "fear": 0.20909129356096257
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 12,
+  "t": 20.57142857142857,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.38816936786955747,
+   "fear": 0.1638000438840419
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 13,
+  "t": 22.285714285714285,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 4,
+   "love": 0.3850613660444644,
+   "fear": 0.19225512256175
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 14,
+  "t": 24.0,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.42341232330128453,
+   "fear": 0.38156292059277286
+  },
+  "kind": "fit",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 15,
+  "t": 25.71428571428571,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.4540059021540821,
+   "fear": 0.4205297511537752
+  },
+  "kind": "fit",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 16,
+  "t": 27.428571428571427,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 0,
+   "love": 0.31455897541862754,
+   "fear": 0.13507438992446621
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ },
+ {
+  "bar": 17,
+  "t": 29.142857142857142,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.4819468132286264,
+   "fear": 0.1405312730187864
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 18,
+  "t": 30.857142857142854,
+  "obs": [
+   1,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 4,
+   "love": 0.3253317525603722,
+   "fear": 0.10296520644017268
+  },
+  "kind": "gap",
+  "engine": "anger and fear, left behind",
+  "transmuted": false
+ },
+ {
+  "bar": 19,
+  "t": 32.57142857142857,
+  "obs": [
+   1,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 3,
+   "love": 0.2991586499131048,
+   "fear": 0.26679411412044923
+  },
+  "kind": "gap",
+  "engine": "anger and fear, left behind",
+  "transmuted": false
+ },
+ {
+  "bar": 20,
+  "t": 34.285714285714285,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.4908944636094478,
+   "fear": 0.1701642582560069
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 21,
+  "t": 36.0,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 0,
+   "love": 0.274259867412947,
+   "fear": 0.12632392644222062
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ },
+ {
+  "bar": 22,
+  "t": 37.714285714285715,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.4239315603371357,
+   "fear": 0.12161330777754036
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 23,
+  "t": 39.42857142857142,
+  "obs": [
+   1,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 6,
+   "love": 0.32549586337750963,
+   "fear": 0.12210748202507535
+  },
+  "kind": "gap",
+  "engine": "anger and fear, left behind",
+  "transmuted": false
+ },
+ {
+  "bar": 24,
+  "t": 41.14285714285714,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 0,
+   "love": 0.3356453386569046,
+   "fear": 0.26372214502324703
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 25,
+  "t": 42.857142857142854,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.44379713240281854,
+   "fear": 0.24604492019386714
+  },
+  "kind": "fit",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 26,
+  "t": 44.57142857142857,
+  "obs": [
+   1,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 4,
+   "love": 0.27233513594467335,
+   "fear": 0.3140771931854727
+  },
+  "kind": "gap",
+  "engine": "anger and fear, left behind",
+  "transmuted": false
+ },
+ {
+  "bar": 27,
+  "t": 46.285714285714285,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.4193278524449465,
+   "fear": 0.17148738252082332
+  },
+  "kind": "fit",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 28,
+  "t": 48.0,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.2709696176180579,
+   "fear": 0.11055112019837657
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ },
+ {
+  "bar": 29,
+  "t": 49.71428571428571,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.3520314774832854,
+   "fear": 0.17718182797031767
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 30,
+  "t": 51.42857142857142,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.3488454426094893,
+   "fear": 0.2828137057722117
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 31,
+  "t": 53.14285714285714,
+  "obs": [
+   1,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 4,
+   "love": 0.28669868887702776,
+   "fear": 0.1882980535168088
+  },
+  "kind": "gap",
+  "engine": "anger and fear, left behind",
+  "transmuted": false
+ },
+ {
+  "bar": 32,
+  "t": 54.857142857142854,
+  "obs": [
+   0,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.4637886319257722,
+   "fear": 0.18515117791044525
+  },
+  "kind": "fit",
+  "engine": "love and fear, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 33,
+  "t": 56.57142857142857,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.3387876193936188,
+   "fear": 0.1875592774412368
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 34,
+  "t": 58.285714285714285,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 6,
+   "love": 0.5172463585658856,
+   "fear": 0.21374886782028277
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 35,
+  "t": 60.0,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 7,
+   "love": 0.40716668016918267,
+   "fear": 0.11338386111514565
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 36,
+  "t": 61.71428571428571,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.26244190077435686,
+   "fear": 0.08203015506320308
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ },
+ {
+  "bar": 37,
+  "t": 63.42857142857142,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.42142280923706466,
+   "fear": 0.12522314446294996
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 38,
+  "t": 65.14285714285714,
+  "obs": [
+   1,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 4,
+   "love": 0.3146077575198122,
+   "fear": 0.1607480682408317
+  },
+  "kind": "gap",
+  "engine": "anger and fear, left behind",
+  "transmuted": false
+ },
+ {
+  "bar": 39,
+  "t": 66.85714285714285,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.35431181798256556,
+   "fear": 0.12071491821165208
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ },
+ {
+  "bar": 40,
+  "t": 68.57142857142857,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 3,
+   "love": 0.4883413091226286,
+   "fear": 0.259944360436473
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 41,
+  "t": 70.28571428571428,
+  "obs": [
+   1,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 3,
+   "love": 0.26191569271084825,
+   "fear": 0.26744879323164805
+  },
+  "kind": "gap",
+  "engine": "anger and fear, left behind",
+  "transmuted": false
+ },
+ {
+  "bar": 42,
+  "t": 72.0,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.5182116832653622,
+   "fear": 0.11004831924940074
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 43,
+  "t": 73.71428571428571,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 6,
+   "love": 0.38721265069758143,
+   "fear": 0.09799316528736542
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 44,
+  "t": 75.42857142857143,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.32899414603024274,
+   "fear": 0.13871563825437322
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 45,
+  "t": 77.14285714285714,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.43005080835193227,
+   "fear": 0.1740319461908315
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 46,
+  "t": 78.85714285714285,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.19277261034915885,
+   "fear": 0.3343990679933794
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 47,
+  "t": 80.57142857142857,
+  "obs": [
+   1,
+   1,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 5,
+   "love": 0.5102019103606558,
+   "fear": 0.2316487458165711
+  },
+  "kind": "fit",
+  "engine": "all three, transmuted",
+  "transmuted": true
+ },
+ {
+  "bar": 48,
+  "t": 82.28571428571428,
+  "obs": [
+   0,
+   0,
+   1
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 2,
+   "love": 0.302376236335126,
+   "fear": 0.39249950942855055
+  },
+  "kind": "fit",
+  "engine": "fear engine",
+  "transmuted": false
+ },
+ {
+  "bar": 49,
+  "t": 84.0,
+  "obs": [
+   0,
+   1,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 1,
+   "love": 0.5551457582110253,
+   "fear": 0.16177587956768974
+  },
+  "kind": "fit",
+  "engine": "love engine",
+  "transmuted": false
+ },
+ {
+  "bar": 50,
+  "t": 85.71428571428571,
+  "obs": [
+   0,
+   0,
+   0
+  ],
+  "anger_threshold": 2.5,
+  "love_threshold": 0.3623042393112365,
+  "fear_threshold": 0.17718182797031767,
+  "levels": {
+   "anger": 0,
+   "love": 0.309567583217956,
+   "fear": 0.09545896302363435
+  },
+  "kind": "gap",
+  "engine": "empty",
+  "transmuted": false
+ }
+]

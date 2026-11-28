@@ -1,0 +1,766 @@
+{
+  "source_files": [
+    {
+      "path": "review_runtime_tests.log",
+      "size": 1417,
+      "sha256": "bc35a6a9570be85341478d44ea246f62e2e3580289d28d875a8a9410644cfa3a"
+    },
+    {
+      "path": "README.md",
+      "size": 2197,
+      "sha256": "6ff51d4c898b58389d901b39e746a218541228f99881d657f9061ca29b25902c"
+    },
+    {
+      "path": "run_tests.py",
+      "size": 453,
+      "sha256": "c46b0abe246ab2d1f4e2166222df6164a480da00e1ad3cef1e6977964bf82cdf"
+    },
+    {
+      "path": "review_bridge.log",
+      "size": 2745,
+      "sha256": "9e112aeb4ecf83cd6abea45dd851d8388e8e4db0f2f59d1aafd85ece60edafd7"
+    },
+    {
+      "path": "review_episode_tests.log",
+      "size": 961,
+      "sha256": "2f7e06bd583d104a22b3ac26a268d90f6ecfaf310fc05759d078ba1809e9f9cc"
+    },
+    {
+      "path": "runtime/README.md",
+      "size": 1540,
+      "sha256": "213ab9936a36a343b0ff5e4088f1a3b5690fb7d517133bfa15a31381ffc74931"
+    },
+    {
+      "path": "runtime/sheet_pawne.py",
+      "size": 1451,
+      "sha256": "6e93268746337717a69cb2b7ec63acfe40319c666c73627d38c404a3f3267b5e"
+    },
+    {
+      "path": "runtime/TEST_RESULTS.txt",
+      "size": 137,
+      "sha256": "87a4dad81f21ce94f9d49dfa1a4bd32184af137332abd1b0f73859c8223c90db"
+    },
+    {
+      "path": "episode/README.md",
+      "size": 4586,
+      "sha256": "df392077c213b6d4916f57937847d09becb3d96753510dfc05c3d3f16a2e560b"
+    },
+    {
+      "path": "episode/render_all.py",
+      "size": 453,
+      "sha256": "7524cd47c27021b36ef7ca384e6852b9c5485900ff800ab05c01f598699b6f8a"
+    },
+    {
+      "path": "episode/BUILD1_DEPENDENCY.zip",
+      "size": 106819,
+      "sha256": "2c786b773afd43c29408c2f10318199d3965d53415692e0b21209dec20beca6b"
+    },
+    {
+      "path": "bridge/live_to_episode.py",
+      "size": 5763,
+      "sha256": "78a13778d74c3f64320944a4e002d23694220e29c3644a83396f1fdd62c681ee"
+    },
+    {
+      "path": "bridge/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_bridge.py",
+      "size": 2101,
+      "sha256": "5aad92306f77cd337f8d1ea1203b014ce2beb96fa816b3cfd033b1270bb14113"
+    },
+    {
+      "path": "review/combined_test_results.json",
+      "size": 634,
+      "sha256": "afa09c3beba55e999cad9bdcf3dfd013e836f2883d6e3afec176f713b3b85d45"
+    },
+    {
+      "path": "review/bridge_demo/cue_01.wav",
+      "size": 204072,
+      "sha256": "bc775b690113974858920bff62e17514096ea029090c6ca6dc918b62ee652578"
+    },
+    {
+      "path": "review/bridge_demo/learned_events_review.mp4",
+      "size": 1355138,
+      "sha256": "a47b18da900ff35aa832dad9312bb069856f011be3036abb75fed3042c6e6b99"
+    },
+    {
+      "path": "review/bridge_demo/bridge_manifest.json",
+      "size": 2745,
+      "sha256": "9e112aeb4ecf83cd6abea45dd851d8388e8e4db0f2f59d1aafd85ece60edafd7"
+    },
+    {
+      "path": "review/bridge_demo/cue_03.wav",
+      "size": 193828,
+      "sha256": "9b1fdd97a9822e2fd28c4c214c17570506c1dc09265961b0a1da76d67e72afeb"
+    },
+    {
+      "path": "review/bridge_demo/cue_02.wav",
+      "size": 194112,
+      "sha256": "d40264a496fe0dc2fa1113463e6a52c6769c912f68fc98bac1e08f2007fe7745"
+    },
+    {
+      "path": "review/bridge_demo/cue_00.wav",
+      "size": 192012,
+      "sha256": "2fd110cecbea3c654df59f3f4ad87f96696c37583aebb9f3b173ab5e7faa3011"
+    },
+    {
+      "path": "episode/assets/base_episode_24m48s.mp4",
+      "size": 67821199,
+      "sha256": "a8dd19642547d8778c7d9024b410e8348dbfb51d4cb03c1aa847a002a32d6dc7"
+    },
+    {
+      "path": "episode/assets/Hi_Ducky_v11.m4a",
+      "size": 11798302,
+      "sha256": "423deac85160d085f234c5596b758513aebfac0f1f1336fea06cb1d7e364d3db"
+    },
+    {
+      "path": "episode/inputs/exit_interviews.json",
+      "size": 3521,
+      "sha256": "94daa8abf7f985df39dbcdf0ea8bd5593b5bde06b37eb33191b8be58e4e53f08"
+    },
+    {
+      "path": "episode/inputs/worker_chapters.json",
+      "size": 7113,
+      "sha256": "2d58fcdde6c69aeadb03125967bbf023f106eb89e8fbe2d662ab43f4be43ff69"
+    },
+    {
+      "path": "episode/inputs/grammar_001.bnf",
+      "size": 1348,
+      "sha256": "cb36fb7086817b862820424f90dc053aacbb2a04cc7785de7ef33f4f46c47e45"
+    },
+    {
+      "path": "episode/inputs/source_001.txt",
+      "size": 785,
+      "sha256": "d5109ca074d366c9d81d69ed54c4cc09804b778a1a14a80f7a4c26bc59bc4495"
+    },
+    {
+      "path": "episode/inputs/lines.json",
+      "size": 61109,
+      "sha256": "7313a61f17d288ab3a5a06fb2fa3647b5e30a9383a1f67530723d933d885d2ce"
+    },
+    {
+      "path": "episode/inputs/ron_chapters.json",
+      "size": 6945,
+      "sha256": "28da5aa2303b3ffeee0cb9a4bf86e6618dbf62969c7fac7d00552b1ddacc3288"
+    },
+    {
+      "path": "episode/production/build.py",
+      "size": 9753,
+      "sha256": "853ca9c47b94d076273680d62240b82cf88b1e944a81780484316866256adea8"
+    },
+    {
+      "path": "episode/production/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "episode/tests/test_production.py",
+      "size": 2120,
+      "sha256": "2a011e85b254a4c4ff6b102912b165759fa8827278f2d602ab295474d7453f4f"
+    },
+    {
+      "path": "episode/review/full_worker_result.json",
+      "size": 9000,
+      "sha256": "22ba0872ef80d300dcd0ccd1391c810d69db3eb90d2dbfaf379d3cc2c90de69f"
+    },
+    {
+      "path": "episode/review/checks.json",
+      "size": 932,
+      "sha256": "7c1628a1d4366021a628dc692e0440a343a7989f656208acbb0857d7d76f3fea"
+    },
+    {
+      "path": "episode/review/full_ron_result.json",
+      "size": 8795,
+      "sha256": "a07bcff42f67ead01a50692d26a2a478cfe59d9907c1ac976f5dbb3e26318f09"
+    },
+    {
+      "path": "episode/review/ron_18sec_result.json",
+      "size": 8706,
+      "sha256": "d2432bf9b4adee05635b2e1ec3231ecfad10ea7dc04297566c4430da1abe9582"
+    },
+    {
+      "path": "episode/review/TEST_RESULTS.txt",
+      "size": 961,
+      "sha256": "227a1f5f0c962478ac75db92397cafdcacf3851241c23586b972e7192c8ec805"
+    },
+    {
+      "path": "episode/review/ron_preview.png",
+      "size": 19076,
+      "sha256": "0212662fb21e36c96333134992e21f82b286542307a4b49fc9da13fb8a925d7e"
+    },
+    {
+      "path": "episode/review/full_exit_result.json",
+      "size": 4862,
+      "sha256": "d70d682c3d05cf815dbfa03d6046dea60562cae5fa90ce7d332f2b29014f2e49"
+    },
+    {
+      "path": "episode/review/exit_12sec_result.json",
+      "size": 4797,
+      "sha256": "44ba3903012aa2a0f23220aa548ace8a6961d0411a8cf08cc2df03978671c510"
+    },
+    {
+      "path": "episode/review/full_ron/captions.srt",
+      "size": 520,
+      "sha256": "d2067dc0b1f8edff06e52a874971548ef52e3c89624e6c77b388224eb418e07f"
+    },
+    {
+      "path": "episode/review/full_ron/ron_06.wav",
+      "size": 1470258,
+      "sha256": "730b06a2df5fc20938cfb39d875dc12a9fe40555ce3baa1dfd6277d822d2f7ed"
+    },
+    {
+      "path": "episode/review/full_ron/ron_04.wav",
+      "size": 1532298,
+      "sha256": "a2dd203859c3966814782c3a878a02237c39fc6759f34cc4f3e4b9089c061671"
+    },
+    {
+      "path": "episode/review/full_ron/timeline.json",
+      "size": 7850,
+      "sha256": "b840b81c0c0376fd10bb9a192ab08ecad8368f42540f9615e0eb31c9b4b9fa8e"
+    },
+    {
+      "path": "episode/review/full_ron/ron_10.wav",
+      "size": 1493846,
+      "sha256": "95624c9b96ddc1e8bd6c2948c6a49024ffbb9adf8baf944d0be3fe430598094d"
+    },
+    {
+      "path": "episode/review/full_ron/ron_05.wav",
+      "size": 1399314,
+      "sha256": "8a6896dbc7d4cbae1ecd78f99505a539626b788578d8e70b6c064ddbfff14706"
+    },
+    {
+      "path": "episode/review/full_ron/ron_09.wav",
+      "size": 1534512,
+      "sha256": "9ac50573ae52243603ec339669be10d891cc573b0081d1458a8025e61bf87b7a"
+    },
+    {
+      "path": "episode/review/full_ron/ron_03.wav",
+      "size": 1564132,
+      "sha256": "0cb29195205b7ccfdc86412a45800c01afc72dc3c4ed041e8dbbec2d0ea23d0e"
+    },
+    {
+      "path": "episode/review/full_ron/ron_08.wav",
+      "size": 1485898,
+      "sha256": "59d01b5eba6962c916614292a0ac62dadfa806576c97f72dee47da1d987ca70b"
+    },
+    {
+      "path": "episode/review/full_ron/ron_01.wav",
+      "size": 1522906,
+      "sha256": "16632679cb52ce6e08cb211673828ebe79b3b687b0a17521226b72b0f0921dff"
+    },
+    {
+      "path": "episode/review/full_ron/ron_07.wav",
+      "size": 1661928,
+      "sha256": "e6d3cc8efdd11204370fc0b8792b739dcc3e9918bb2b5e114d044ae37fe6f564"
+    },
+    {
+      "path": "episode/review/full_ron/ron_00.wav",
+      "size": 1598446,
+      "sha256": "ff07af15ff0003ef6bf7441ed0eeea431ce8c400497a4570e78e62c85bd1d110"
+    },
+    {
+      "path": "episode/review/full_ron/ron_02.wav",
+      "size": 1476450,
+      "sha256": "2f56449f35b11926c3cde6be95cb8143d319f0c2bd96221e22d98d3a82d786bd"
+    },
+    {
+      "path": "episode/review/full_ron/manifest.json",
+      "size": 8794,
+      "sha256": "9f93ad0a1f5b147e870b2cd7b3558eb06b3d657580a025202c2edae2da027ee3"
+    },
+    {
+      "path": "episode/review/full_ron/Pawne_Build2_ron_671s.mp4",
+      "size": 31073798,
+      "sha256": "e362cabb103e371994bf35cf0ffa0de0ce2dbc1b7d7e9ee5f8eaee21c7251ee4"
+    },
+    {
+      "path": "episode/review/exit_12sec/captions.srt",
+      "size": 451,
+      "sha256": "159813b78689e76e1da84866c35904b81dc5eafefae248c9eaf7769cf979aa8a"
+    },
+    {
+      "path": "episode/review/exit_12sec/timeline.json",
+      "size": 4023,
+      "sha256": "56d62f29a365f4b4eda6ccfe709104a726a15bbb9febaa9a82287541f53427d4"
+    },
+    {
+      "path": "episode/review/exit_12sec/exit_02.wav",
+      "size": 1497708,
+      "sha256": "3c0be45e54724701068bf3f88dbc37ce0fcbf5d77ac7daf8ad9deed63995e414"
+    },
+    {
+      "path": "episode/review/exit_12sec/exit_03.wav",
+      "size": 1442666,
+      "sha256": "13c219f8672830cd738f7c21972e06c77436b095b53be012961fa8bfb9ed7c29"
+    },
+    {
+      "path": "episode/review/exit_12sec/exit_00.wav",
+      "size": 1493194,
+      "sha256": "1870555c0b83831076a484c34884595573814d4d2382a92720fc93103cce077c"
+    },
+    {
+      "path": "episode/review/exit_12sec/manifest.json",
+      "size": 4796,
+      "sha256": "f61fb543041e7c8acda4595c650275708782d108e77a0a69b982797df616713d"
+    },
+    {
+      "path": "episode/review/exit_12sec/Pawne_Build2_exit_12s.mp4",
+      "size": 736947,
+      "sha256": "c601e7ac0229b01cd24ad27e5b505697d537a270d6f80cb4a881fa5c36a1d6c8"
+    },
+    {
+      "path": "episode/review/exit_12sec/exit_04.wav",
+      "size": 1561540,
+      "sha256": "3ef6ef68f62720e69e49e81e091b57fa1d480ad450acd7f11dacf494be826c64"
+    },
+    {
+      "path": "episode/review/exit_12sec/exit_01.wav",
+      "size": 1390358,
+      "sha256": "fb908c84d03f86aba4e9d4398b3698c638ea2bc578945ac7cfb11b70df6f6fa9"
+    },
+    {
+      "path": "episode/review/full_exit/captions.srt",
+      "size": 451,
+      "sha256": "159813b78689e76e1da84866c35904b81dc5eafefae248c9eaf7769cf979aa8a"
+    },
+    {
+      "path": "episode/review/full_exit/timeline.json",
+      "size": 4023,
+      "sha256": "56d62f29a365f4b4eda6ccfe709104a726a15bbb9febaa9a82287541f53427d4"
+    },
+    {
+      "path": "episode/review/full_exit/exit_02.wav",
+      "size": 1497708,
+      "sha256": "3c0be45e54724701068bf3f88dbc37ce0fcbf5d77ac7daf8ad9deed63995e414"
+    },
+    {
+      "path": "episode/review/full_exit/exit_03.wav",
+      "size": 1442666,
+      "sha256": "13c219f8672830cd738f7c21972e06c77436b095b53be012961fa8bfb9ed7c29"
+    },
+    {
+      "path": "episode/review/full_exit/exit_00.wav",
+      "size": 1493194,
+      "sha256": "1870555c0b83831076a484c34884595573814d4d2382a92720fc93103cce077c"
+    },
+    {
+      "path": "episode/review/full_exit/manifest.json",
+      "size": 4861,
+      "sha256": "34208e443d60df4b38d518a0e5e11f789b4243f489c1dcb704f0b33069bd4a85"
+    },
+    {
+      "path": "episode/review/full_exit/exit_04.wav",
+      "size": 1561540,
+      "sha256": "3ef6ef68f62720e69e49e81e091b57fa1d480ad450acd7f11dacf494be826c64"
+    },
+    {
+      "path": "episode/review/full_exit/exit_01.wav",
+      "size": 1390358,
+      "sha256": "fb908c84d03f86aba4e9d4398b3698c638ea2bc578945ac7cfb11b70df6f6fa9"
+    },
+    {
+      "path": "episode/review/full_exit/Pawne_Build2_exit_671s.mp4",
+      "size": 35332530,
+      "sha256": "efb988f8b5a5f7ac7c8641edc1a3fe18c6f893c2af12ca85f58727ded642cd80"
+    },
+    {
+      "path": "episode/review/full_worker/captions.srt",
+      "size": 522,
+      "sha256": "b8b4582fe75cf6778e50ee47c2cc30d5bb5b722696cd50562e7c181b58158142"
+    },
+    {
+      "path": "episode/review/full_worker/timeline.json",
+      "size": 8049,
+      "sha256": "d5e48090be63abf63fcaab1ebc667e9362f07215462cc44f6d4e14fd934f7b5e"
+    },
+    {
+      "path": "episode/review/full_worker/Pawne_Build2_worker_671s.mp4",
+      "size": 30970941,
+      "sha256": "4d0e9cad6b9c4f869fce33fdfddaca59c1403fb99ab91303bbd7a49d550bbaed"
+    },
+    {
+      "path": "episode/review/full_worker/worker_09.wav",
+      "size": 1339568,
+      "sha256": "7cafff9564936b810bac90ef8c1e4fb002aca34e38a3d5ab5cd109b0ad6c8444"
+    },
+    {
+      "path": "episode/review/full_worker/worker_02.wav",
+      "size": 1294976,
+      "sha256": "dce29273ac226360f46ade41ef76da445f970fdf3b90950d7a94722d53ee164f"
+    },
+    {
+      "path": "episode/review/full_worker/worker_08.wav",
+      "size": 1178794,
+      "sha256": "87ad8811d1490b9a3a32b2d97e2223404723dcc3e501e2cf6599800efff57939"
+    },
+    {
+      "path": "episode/review/full_worker/worker_10.wav",
+      "size": 1343392,
+      "sha256": "2eff01a128faa9e3c718d0957a6556fe42e28b89faf904093f2f3bf9653bd5f4"
+    },
+    {
+      "path": "episode/review/full_worker/worker_00.wav",
+      "size": 1412402,
+      "sha256": "5b62f5a00dcd52bcd63c853ffd3c8337c7b0c6015ff9fc0e35b6dc07abf47e36"
+    },
+    {
+      "path": "episode/review/full_worker/worker_06.wav",
+      "size": 1470928,
+      "sha256": "0353aed7f601c1f54d62a2934ee50d99610e64b9566332247e3c1ce4b69d2fd8"
+    },
+    {
+      "path": "episode/review/full_worker/worker_07.wav",
+      "size": 1315768,
+      "sha256": "92fa8f88ab746bbf40a7c816cb558b156b0bb5c54104d2e25727acd4290d06e0"
+    },
+    {
+      "path": "episode/review/full_worker/worker_03.wav",
+      "size": 1351082,
+      "sha256": "3d6c1c29227caaaa3a64f6347b29258b3a2737e3f85e75992c8b4e773b2fbe4a"
+    },
+    {
+      "path": "episode/review/full_worker/manifest.json",
+      "size": 8999,
+      "sha256": "1d306338b02fa476cf34257bcae6a53b6cd91cd67e04cb5678b2afae095a16b3"
+    },
+    {
+      "path": "episode/review/full_worker/worker_05.wav",
+      "size": 1349760,
+      "sha256": "44171fe420e49c9872cd0c7f59c6132cb5b36fa460184347908d593933ab0388"
+    },
+    {
+      "path": "episode/review/full_worker/worker_04.wav",
+      "size": 1342660,
+      "sha256": "5edd8214b69f66c4112d259c9b1cac5f5eba19d9c211179d4825eaa4074d7ec6"
+    },
+    {
+      "path": "episode/review/full_worker/worker_01.wav",
+      "size": 1283160,
+      "sha256": "56c8f0887cd2fd3b3916290c62e87edf8ab30c9e978dd27491b2be5f200b04f1"
+    },
+    {
+      "path": "episode/review/ron_18sec/captions.srt",
+      "size": 520,
+      "sha256": "d2067dc0b1f8edff06e52a874971548ef52e3c89624e6c77b388224eb418e07f"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_06.wav",
+      "size": 1470258,
+      "sha256": "730b06a2df5fc20938cfb39d875dc12a9fe40555ce3baa1dfd6277d822d2f7ed"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_04.wav",
+      "size": 1532298,
+      "sha256": "a2dd203859c3966814782c3a878a02237c39fc6759f34cc4f3e4b9089c061671"
+    },
+    {
+      "path": "episode/review/ron_18sec/Pawne_Build2_ron_18s.mp4",
+      "size": 779799,
+      "sha256": "4f899cdde787d39e921c961c096c8ede8cee4dd8a671b4ecdd3d90bff1cadf26"
+    },
+    {
+      "path": "episode/review/ron_18sec/timeline.json",
+      "size": 7850,
+      "sha256": "b840b81c0c0376fd10bb9a192ab08ecad8368f42540f9615e0eb31c9b4b9fa8e"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_10.wav",
+      "size": 1493846,
+      "sha256": "95624c9b96ddc1e8bd6c2948c6a49024ffbb9adf8baf944d0be3fe430598094d"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_05.wav",
+      "size": 1399314,
+      "sha256": "8a6896dbc7d4cbae1ecd78f99505a539626b788578d8e70b6c064ddbfff14706"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_09.wav",
+      "size": 1534512,
+      "sha256": "9ac50573ae52243603ec339669be10d891cc573b0081d1458a8025e61bf87b7a"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_03.wav",
+      "size": 1564132,
+      "sha256": "0cb29195205b7ccfdc86412a45800c01afc72dc3c4ed041e8dbbec2d0ea23d0e"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_08.wav",
+      "size": 1485898,
+      "sha256": "59d01b5eba6962c916614292a0ac62dadfa806576c97f72dee47da1d987ca70b"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_01.wav",
+      "size": 1522906,
+      "sha256": "16632679cb52ce6e08cb211673828ebe79b3b687b0a17521226b72b0f0921dff"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_07.wav",
+      "size": 1661928,
+      "sha256": "e6d3cc8efdd11204370fc0b8792b739dcc3e9918bb2b5e114d044ae37fe6f564"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_00.wav",
+      "size": 1598446,
+      "sha256": "ff07af15ff0003ef6bf7441ed0eeea431ce8c400497a4570e78e62c85bd1d110"
+    },
+    {
+      "path": "episode/review/ron_18sec/ron_02.wav",
+      "size": 1476450,
+      "sha256": "2f56449f35b11926c3cde6be95cb8143d319f0c2bd96221e22d98d3a82d786bd"
+    },
+    {
+      "path": "episode/review/ron_18sec/manifest.json",
+      "size": 8705,
+      "sha256": "78a0f37ee7a5ea7225d57b4c8054621ded3e58eb7d3f33c93edeab3d24681c47"
+    },
+    {
+      "path": "runtime/integration/smoke.py",
+      "size": 1721,
+      "sha256": "8ef8ea0e51434abad2b86cb511b2083be7e02186c88c2333900bab8846f0acd2"
+    },
+    {
+      "path": "runtime/integration/renderer.py",
+      "size": 1563,
+      "sha256": "ddb3eb4ef924f7d4bd3fd93f288f76f4a129acca5b2ba38a5d3132961ac9aa88"
+    },
+    {
+      "path": "runtime/integration/patch.py",
+      "size": 1273,
+      "sha256": "744bf53588f9747c3a9f8504a7971a57a5e848b2bfeab2d29b1ea5453649939a"
+    },
+    {
+      "path": "runtime/integration/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/integration/host.py",
+      "size": 7146,
+      "sha256": "b39180542507732af75b8b9b607fdd92d559cf69a3f3fcded2852121efe0c52a"
+    },
+    {
+      "path": "runtime/learning/smoke.py",
+      "size": 2047,
+      "sha256": "a7b1ac242bf5ee2e6098086c9a78ab45d357b7ad655f027b0047397766c8de74"
+    },
+    {
+      "path": "runtime/learning/patch.py",
+      "size": 1418,
+      "sha256": "2a4b0d20a5321074e2764d2c92c39e48deb3f0a2b6f883486fe8394e260708a4"
+    },
+    {
+      "path": "runtime/learning/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/learning/host.py",
+      "size": 2290,
+      "sha256": "9362049a5fb28239a298cb2d7edc3120dec707aafe12b1565f6c56256c10717c"
+    },
+    {
+      "path": "runtime/registry/book.py",
+      "size": 1562,
+      "sha256": "957b21987de408c7b38f4d507a9a48c584bec79e33f3b2ddc8477105d7a31d73"
+    },
+    {
+      "path": "runtime/registry/axioms.json",
+      "size": 6296,
+      "sha256": "ffffb2723b543d7f14bfd259e18767226ec6b8b2043d49c77a484aa6dcc3fc75"
+    },
+    {
+      "path": "runtime/registry/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/extension/__init__.py",
+      "size": 67,
+      "sha256": "3b96235d0d179a1f669ae3662c3a72298caa3430f67b152d665cfaf626f9eda4"
+    },
+    {
+      "path": "runtime/extension/cycle.py",
+      "size": 8989,
+      "sha256": "dbc7b675d71677c9f0e07f0507694c450936b0e6726906c6b902836bca233869"
+    },
+    {
+      "path": "runtime/engine/glyph_mismatch.py",
+      "size": 9315,
+      "sha256": "5f492f7300986ec36d30f220c2ef01a9bf0cb058e791f8f46e1ff6adb7886317"
+    },
+    {
+      "path": "runtime/engine/image_readers.py",
+      "size": 7028,
+      "sha256": "86cf7ce28ec83734db45ef9b0e699bfd16259d6e28364b8719bec35dac81b5bc"
+    },
+    {
+      "path": "runtime/engine/sheet_evaluator.py",
+      "size": 4957,
+      "sha256": "659bcaab7909ba7adf542952da806686e550b3fa1dd3576a38328b81cc166d8b"
+    },
+    {
+      "path": "runtime/engine/director_adapter.py",
+      "size": 8242,
+      "sha256": "fb1547d38c0f9ad72f0fb22e776eb09b1ed80804eb2ab69260e7ffcb3a27a59b"
+    },
+    {
+      "path": "runtime/participation/town_bridge.py",
+      "size": 1081,
+      "sha256": "475cdad425d8a62b2dad1359b2559ff1f64c18bff0efe04d3775f840cf0b9ded"
+    },
+    {
+      "path": "runtime/participation/__init__.py",
+      "size": 105,
+      "sha256": "ad09827e971ca4aca2dbec5e1f93278409cc7097a988517f3f6f27e29fe8a8c1"
+    },
+    {
+      "path": "runtime/participation/space.py",
+      "size": 8582,
+      "sha256": "1677a5670b4e8afd78d2f450bfafeedc7bff89e31e4d0e1790d6c19cc0cec956"
+    },
+    {
+      "path": "runtime/participation/console.py",
+      "size": 1261,
+      "sha256": "9ccc71395aaaaaf7f9205999bffbaeeebb4e67b0bcb088a87951ca54b47dc075"
+    },
+    {
+      "path": "runtime/remainder/container.py",
+      "size": 4887,
+      "sha256": "21c3f9fadafd9db152fbc740c378bfc51a32660a429265f11540ab733ba26181"
+    },
+    {
+      "path": "runtime/remainder/__init__.py",
+      "size": 74,
+      "sha256": "93a879e34cf891a48dca2268f1ae9d19ffcb4fef395e54f8dc66061243151e39"
+    },
+    {
+      "path": "runtime/tests/test_learning.py",
+      "size": 2166,
+      "sha256": "ee7ed2e9a9b44e6ed96aed179b41a7fd3ff56f104683162b24a5076da50ddcc0"
+    },
+    {
+      "path": "runtime/tests/test_sheet_pawne.py",
+      "size": 3397,
+      "sha256": "88b837138df8097affeeef3eca7ca5b0777dad240582c22630f69d4d55735d90"
+    },
+    {
+      "path": "runtime/sheet_integration/smoke.py",
+      "size": 2602,
+      "sha256": "64e5960b79efa58de222f44e589b6d0720a68a8ef5ec66f6bd5c622a967e2261"
+    },
+    {
+      "path": "runtime/sheet_integration/demo.py",
+      "size": 2663,
+      "sha256": "ae5fde999eb9db938afb53113660b4be5ab3bfe5bfde3ffd38a1295bd71030cd"
+    },
+    {
+      "path": "runtime/sheet_integration/patch.py",
+      "size": 489,
+      "sha256": "f91d66248a2d2f81d561097fc3806ab83d681bccb39eed0ddd2c682b3b7dd078"
+    },
+    {
+      "path": "runtime/sheet_integration/__init__.py",
+      "size": 33,
+      "sha256": "7806156b856a3f70c512c0cae5f8494b44c84cffd44169cba10a09d95ceb48d4"
+    },
+    {
+      "path": "runtime/sheet_integration/host.py",
+      "size": 2688,
+      "sha256": "d56cf29d9ccbbe8ef698cab8de2668f26ea97347fbb2db175f0dd1d8ccc7173f"
+    },
+    {
+      "path": "runtime/sheet_integration/prepare.py",
+      "size": 516,
+      "sha256": "53f17012b660ba9646ec92b551be4f57aed7255703280099138a595e45ffa39e"
+    },
+    {
+      "path": "runtime/sheet_integration/visualize.py",
+      "size": 1119,
+      "sha256": "9d822861839960af7a82f9f9db84ab369779df57bd7666d091d98476413646a2"
+    },
+    {
+      "path": "runtime/vendor/doodle_director_original.py",
+      "size": 81487,
+      "sha256": "86fcc70f45c5ce586e4a84e4c62fdadf93523da60ad7daf70b0c85823e817bdb"
+    },
+    {
+      "path": "runtime/review/learning_live/live_events.json",
+      "size": 19672,
+      "sha256": "26bb2ef97ec8ecdb43099c25d3195a3b0bfb218716b5344c789b5ccd50f62a65"
+    },
+    {
+      "path": "runtime/review/learning_live/simulator_log.txt",
+      "size": 175,
+      "sha256": "3966ecac39ac88e5cc56756b122b0abdcbfe48c929ab229e5a354954e18b9c17"
+    },
+    {
+      "path": "runtime/review/sheet_live/actual_simulator_log.txt",
+      "size": 175,
+      "sha256": "3966ecac39ac88e5cc56756b122b0abdcbfe48c929ab229e5a354954e18b9c17"
+    },
+    {
+      "path": "runtime/review/sheet_live/actual_simulator_events.json",
+      "size": 34381,
+      "sha256": "015986edfcb3ae90ed89b75bed2df382de8d55e2cfc0120a330bc0ae46de4203"
+    },
+    {
+      "path": "runtime/review/sheet_live/selected_plan.json",
+      "size": 9384,
+      "sha256": "9422da9777b214e78b5b03e0dd0a56221e2cfe048955f6836773b069538c2700"
+    },
+    {
+      "path": "runtime/review/sheet_live/selected_meetings.json",
+      "size": 127,
+      "sha256": "16855761c0709aedea25f2af2219852c4de1f2b61a7bebd9890633e510ce21c8"
+    },
+    {
+      "path": "runtime/review/sheet_live/live_encounter.json",
+      "size": 22989,
+      "sha256": "d6e4f2c0a995e680cefc0445c3523307bf8f177a1b94591667910869d7b9bee0"
+    },
+    {
+      "path": "runtime/review/sheet_live/synthetic_observations.json",
+      "size": 72,
+      "sha256": "f9eb8bfe5a80ba6930c8feda59524ddade260ba2b0ed884dc213ac3b99ce19c2"
+    },
+    {
+      "path": "runtime/upstream/pawnee/main_street.json",
+      "size": 297,
+      "sha256": "472f02a4503b8128b0b20478fa76e393e8c8f0d564d80cccb283a8a2f4f72110"
+    },
+    {
+      "path": "runtime/upstream/film/ep2/town.py",
+      "size": 9781,
+      "sha256": "d2d669110de4ce155d654691eac84d92d4e0f3fd330939f6f48c1a9d53ed86a9"
+    },
+    {
+      "path": "runtime/upstream/film/ep2/sim2.py",
+      "size": 13816,
+      "sha256": "3533bf65cac13ff1ee5c513385f2ad9250a5bbdc7713ce96c6efd2e4aca0ee15"
+    },
+    {
+      "path": "runtime/upstream/film/ep2/grammar.py",
+      "size": 1421,
+      "sha256": "b574e92c8bfd0f92340d238115579aa3948f72ff9dc48866ee4256da793781b0"
+    },
+    {
+      "path": "runtime/upstream/film/ep2/tts.py",
+      "size": 1236,
+      "sha256": "e31f5cc9ed5f2a1eac07e1c05c306f8a957e9fee725f4e315d876e9e9831f3fe"
+    },
+    {
+      "path": "runtime/upstream/film/ep2/grammar_001.bnf",
+      "size": 1348,
+      "sha256": "cb36fb7086817b862820424f90dc053aacbb2a04cc7785de7ef33f4f46c47e45"
+    },
+    {
+      "path": "runtime/upstream/film/ep2/gen_script.py",
+      "size": 10635,
+      "sha256": "2a1bb2f6aa2f78457bb106337d081c5b68398059c02a1ffa06fc0a8d4aebe481"
+    }
+  ],
+  "total_source_files": 152,
+  "source_size_bytes": 244242888
+}

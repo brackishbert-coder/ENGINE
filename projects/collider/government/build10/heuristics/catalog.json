@@ -1,0 +1,146 @@
+[
+  {
+    "number": 1,
+    "text": "Every sheet is a mark on every other sheet, and every mark is a sheet.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 2,
+    "text": "There is exactly one sheet, and it can mark itself. It is distinct from all other sheets that are not representations and are on that sheet. Representations are actually full sheets themselves.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 3,
+    "text": "Every sheet is an observer of itself.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 4,
+    "text": "For every statistic that there could be, there is a sheet that tracks that statistic.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 5,
+    "text": "A player may write their own axioms.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "Simone, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 6,
+    "text": "Any distinction used by the construction must be specified by its marked configuration or by an explicitly declared structural relation.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "Simone, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 7,
+    "text": "An order specification is itself represented by marks.",
+    "source": "axiom-registry-copy",
+    "source_status": "partial",
+    "origin": "Simone, Nov 4, 2026; opening sentence only; original continuation explains admissibility R and nonunique successors",
+    "note": "NOT COMPLETE: original continuation must be recovered"
+  },
+  {
+    "number": 8,
+    "text": "The order specification and its amendments belong to the configurations governed by R.",
+    "source": "axiom-registry-copy",
+    "source_status": "partial",
+    "origin": "Simone, Nov 4, 2026; recovered sentence only; full wording unavailable",
+    "note": "NOT COMPLETE: original continuation must be recovered"
+  },
+  {
+    "number": 9,
+    "text": "A handshake is a marked relationship of reciprocal acknowledgment between distinct player identifiers.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "Simone, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 10,
+    "text": "A compact distinguishes marks attributed to a player from marks generated under that player's recorded delegation.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "Simone, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 11,
+    "text": "When a compact supplies no admissible resolution, the construction must not report the dispute as resolved.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "Simone, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 12,
+    "text": "Every symmetry claim names its transformations and includes the relevant machinery in their action. For a deterministic assignment respecting those transformations, a configuration cannot lose a symmetry in one step; if the assignment is injective, its symmetry group is unchanged. Any claimed exception must identify the changed assumption.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "Simone, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 13,
+    "text": "EVERY PLAYER IS ME. Every player identifier marks the player who wrote this axiom. Any player may write this axiom.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 14,
+    "text": "This axiom was written by no player.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 15,
+    "text": "Axioms can be reordered in any way anybody sees fit. Once the axioms settle into a logical structure, that is the new ordering for the axioms.",
+    "source": "axiom-registry-copy",
+    "source_status": "quoted",
+    "origin": "User, Nov 4, 2026",
+    "note": ""
+  },
+  {
+    "number": 16,
+    "text": "Every participant may define their own interpretation of an input. No interpretation is privileged by the architecture, and no participant is required to adopt another's interpretation.",
+    "source": "axiom-registry-copy",
+    "source_status": "conversation",
+    "origin": "Nov 20, 2026; assistant proposal accepted in conversation",
+    "note": ""
+  },
+  {
+    "number": 17,
+    "text": "Additional axioms may be introduced ad nauseam. No existing axiom may declare the system permanently closed to new axioms.",
+    "source": "axiom-registry-copy",
+    "source_status": "conversation",
+    "origin": "Nov 20, 2026; conversation wording, restored from incorrectly renamed heuristic catalog",
+    "note": ""
+  },
+  {
+    "number": 18,
+    "text": "Every preserved remainder may be copied, transformed, and resubmitted as a proposed extension. No transformation alters the original. Acceptance, rejection, and unresolvedness remain distinguishable, and no extension is guaranteed permanence.",
+    "source": "axiom-registry-copy",
+    "source_status": "conversation",
+    "origin": "Nov 20, 2026; assistant proposal accepted by user Art Bureau of Accuracy",
+    "note": ""
+  }
+]

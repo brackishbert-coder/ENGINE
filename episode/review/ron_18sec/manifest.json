@@ -1,0 +1,125 @@
+{
+  "mode": "ron",
+  "input_sha256": "a8dd19642547d8778c7d9024b410e8348dbfb51d4cb03c1aa847a002a32d6dc7",
+  "input_duration": 1488.0,
+  "time_target": 18,
+  "timeline": [
+    {
+      "start": 2.0,
+      "slot": 61.0,
+      "label": "THE QUESTION",
+      "text": "What is luv? The card did not ask for a municipal definition. It asked a question, and it kept the question mark. My name is Ron Swansong. I came to this town after its grammar had begun to grow. I built a house, and I found doors that did not all open with the same key. Today I am not here to certify an answer. I am here to tell you how the question looks from my doorstep. The cloud can move, the marble can roll, and a square can stand perfectly still. They can all be in the same conversation without becoming the same object.",
+      "voice_file": "ron_00.wav",
+      "voice_duration": 36.2449433106576,
+      "audible_fits": true
+    },
+    {
+      "start": 63.0,
+      "slot": 61.0,
+      "label": "THE FIRST PASSAGE",
+      "text": "The story begins with an opening, followed by a plus sign and the sew clause. It says hey, then lit err all, then the dream moves forward. I can recite that structure. I cannot promise that reciting it tells you what a neighbor meant. What is luv? There are things I can build and things I can only invite into the house. A sentence is not a resident. A key is not a welcome. If I call the opening a door, I have made an interpretation; I have not changed the grammar. That difference keeps the walls upright.",
+      "voice_file": "ron_01.wav",
+      "voice_duration": 34.53201814058957,
+      "audible_fits": true
+    },
+    {
+      "start": 124.0,
+      "slot": 61.0,
+      "label": "THE HOUSE",
+      "text": "I built a house because a town should have places where a visitor may stop. It is not the same as owning everybody who walks through. In Pawn E the doors can be checked; an attempt is written down; a key can be granted. There were doors that remained shut. I do not consider their silence a defect. I consider it a condition of the encounter. If luv were a key, would every lock have to accept it? That is a question, not a policy. A house without a choice at its threshold would be something other than a house.",
+      "voice_file": "ron_02.wav",
+      "voice_duration": 33.47859410430839,
+      "audible_fits": true
+    },
+    {
+      "start": 185.0,
+      "slot": 61.0,
+      "label": "THE GAP",
+      "text": "The first passage and the second passage are separated by a gap. The formal grammar even names the gap. It says newline, newline, newline. That is an exact representation of a particular document. I can count the newlines. I cannot demand that the person inside that space be a newline. When someone asks what is luv, I listen for the difference between their marks and my interpretation. Some days the difference is small. Some days I need a whole room for it. A room can remain empty without anyone issuing a work order to fill it.",
+      "voice_file": "ron_03.wav",
+      "voice_duration": 35.46684807256236,
+      "audible_fits": true
+    },
+    {
+      "start": 246.0,
+      "slot": 61.0,
+      "label": "TWO DREAMS",
+      "text": "The forward dream is written dream, sleep, bed. The backward dream is bed, sleep, dream. Those are distinct strings, and in the story they occupy distinct positions. They can point at one another without erasing the direction. My own response moves that way too. I remember the first day I came to town, and I imagine the last day I might leave it. Neither memory nor imagination is a machine that gets to command the other. If there is affection here, perhaps it is the freedom for each direction to keep its name.",
+      "voice_file": "ron_04.wav",
+      "voice_duration": 34.74498866213152,
+      "audible_fits": true
+    },
+    {
+      "start": 307.0,
+      "slot": 61.0,
+      "label": "THE SECOND PASSAGE",
+      "text": "The second passage returns to a familiar clause, then it repeats, then something opens inside parentheses. The story has a way of carrying its earlier words forward without making them identical to the new occasion. This is why I would not answer the card with a single symbol. What is luv? One answer could fit in a cup, one in a box, and one might have to stay in a pocket while it is running. Those are my comparisons, not new productions in the source grammar. My neighbor is free to refuse them.",
+      "voice_file": "ron_05.wav",
+      "voice_duration": 31.729478458049886,
+      "audible_fits": true
+    },
+    {
+      "start": 368.0,
+      "slot": 61.0,
+      "label": "KEYS AND COPIES",
+      "text": "A copied key is still a copy with a history. A copied drawing can be remixed, and the remix can be brought back to its source for examination. A good house knows the difference between giving someone a copy and taking away the original. I have seen people confuse a public position with a private identity. That is why the three machines standing together make me nervous. A person could request one and receive another. I want the record of the exchange, but I do not want the record to become a substitute for asking.",
+      "voice_file": "ron_06.wav",
+      "voice_duration": 33.338185941043086,
+      "audible_fits": true
+    },
+    {
+      "start": 429.0,
+      "slot": 61.0,
+      "label": "THE THREE MACHINES",
+      "text": "Object, Path, Inside. Those are three names, not three answers. An object can stay itself when a path changes. A path can be interpreted in more than one way. The third machine may step sideways when someone approaches, leaving another in its public place. I cannot tell you whether that means trust or fear inside a machine. In our story it is a character behavior. In our engineering it is a recorded substitution. The town must be able to distinguish those statements. If the effect looks impossible, that does not make the camera a proof of physics.",
+      "voice_file": "ron_07.wav",
+      "voice_duration": 37.684444444444445,
+      "audible_fits": true
+    },
+    {
+      "start": 490.0,
+      "slot": 61.0,
+      "label": "HEURISTIC WEATHER",
+      "text": "The town also has its folklore. Fuck around and find out is a risky sentence, but it makes a good warning about experiments. If you propose a new structure, you might discover that it holds, or fails, or remains unresolved. The good part is not that you always win. The good part is that the evidence returns to the public square without consuming what somebody else made. My house was not built to become a laboratory for every passing official. I like the distinction between an invitation and an inspection.",
+      "voice_file": "ron_08.wav",
+      "voice_duration": 33.69283446712018,
+      "audible_fits": true
+    },
+    {
+      "start": 551.0,
+      "slot": 61.0,
+      "label": "THE WORKER",
+      "text": "There is a new government employee who knows where the other workers ought to be. I have heard the call to get back to work. I understand the need for a schedule; I also understand that not every conversation is a dereliction. A person can work by listening. A person can arrive at a door and choose to leave it closed. I hope our colleague sees that a reminder may be useful without becoming a command over every interpretation. The remaining space is not a violation of the schedule. It may be the part of the town that makes the schedule worth keeping.",
+      "voice_file": "ron_09.wav",
+      "voice_duration": 34.795192743764176,
+      "audible_fits": true
+    },
+    {
+      "start": 612.0,
+      "slot": 50.0,
+      "label": "RON'S ANSWER",
+      "text": "What is luv? From my side of the threshold, it is not a license to consume an object, a path, or a person. It is a question I can carry into a room without insisting the room produce my answer. I can build a house, hold a key, say hello, and keep a place open for someone who might come later. Those acts do not prove a theorem about love. They are my interpretation of the card, in the story I have lived. If you ask me again tomorrow, I might bring a better answer. I would like to keep that possibility.",
+      "voice_file": "ron_10.wav",
+      "voice_duration": 33.873061224489796,
+      "audible_fits": true
+    }
+  ],
+  "source_type": "pre-rendered footage, not a fresh simulation",
+  "original_art_visible_as_source_image": false,
+  "additional_image_inputs": [],
+  "performance_type": "newly synthesized interpretations of authored text",
+  "output": "Pawne_Build2_ron_18s.mp4",
+  "output_probe": {
+    "duration": 18.0,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio"
+      }
+    ]
+  }
+}

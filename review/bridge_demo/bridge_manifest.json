@@ -1,0 +1,83 @@
+{
+  "format": "pawne.production-bridge.v1",
+  "role": "independently synthesized reviewer, not a Pawn-E character",
+  "witness_input_sha256": "26bb2ef97ec8ecdb43099c25d3195a3b0bfb218716b5344c789b5ccd50f62a65",
+  "source_film_sha256": "a8dd19642547d8778c7d9024b410e8348dbfb51d4cb03c1aa847a002a32d6dc7",
+  "provenance": "Build 1 actual rule-exchange events + Build 2 video/audio producer",
+  "cues": [
+    {
+      "source_kind": "witness-based newly authored commentary",
+      "meeting": 0,
+      "source_time": 11.656326530612246,
+      "teller": 2,
+      "listener": 1,
+      "rule": "ending-2",
+      "learning": true,
+      "text": "In General Store, #ONE offered rule ending-2 to #io-. The listener learned it.",
+      "witness_sha256": "f46c11ac76f6dc2ef5291681496199085997f5374b9f9d0d80e5074ca13933a6",
+      "start": 0.0,
+      "duration": 9.0
+    },
+    {
+      "source_kind": "witness-based newly authored commentary",
+      "meeting": 0,
+      "source_time": 16.178208616780047,
+      "teller": 1,
+      "listener": 2,
+      "rule": "opening-inside",
+      "learning": true,
+      "text": "In General Store, #io- offered rule opening-inside to #ONE. The listener learned it.",
+      "witness_sha256": "a664957ebfea9909dcf6544686b21c228b07ffea1a92326bb6dbff0a74b3b6cb",
+      "start": 9.0,
+      "duration": 9.0
+    },
+    {
+      "source_kind": "witness-based newly authored commentary",
+      "meeting": 0,
+      "source_time": 21.24628117913832,
+      "teller": 2,
+      "listener": 1,
+      "rule": "join-clause",
+      "learning": true,
+      "text": "In General Store, #ONE offered rule join-clause to #io-. The listener learned it.",
+      "witness_sha256": "9396ebd1f08d30f080241d72f901deab42cd2ffe07877b990e0d5d62fa9fa54e",
+      "start": 18.0,
+      "duration": 9.0
+    },
+    {
+      "source_kind": "witness-based newly authored commentary",
+      "meeting": 0,
+      "source_time": 23.849546485260774,
+      "teller": 1,
+      "listener": 2,
+      "rule": "ending-3",
+      "learning": true,
+      "text": "In General Store, #io- offered rule ending-3 to #ONE. The listener learned it.",
+      "witness_sha256": "574fc8c093ba65fccd93ab17b214cfd068cc06a5cbd1f0b83d116f4b594bca18",
+      "start": 27.0,
+      "duration": 9.0
+    }
+  ],
+  "narration_is_original_character_dialogue": false,
+  "input_source_art_images": [],
+  "unresolved_meetings": 4,
+  "automatic_world_changes": 0,
+  "image_source_inclusion": false,
+  "duration_seconds": 36,
+  "output_mp4": "learned_events_review.mp4",
+  "output_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video"
+      },
+      {
+        "codec_type": "audio"
+      }
+    ],
+    "format": {
+      "duration": "36.000000"
+    }
+  }
+}

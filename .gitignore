@@ -1,0 +1,27 @@
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and analysis caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local packaging products (the existing build/ tree is preserved research history)
+*.egg-info/
+dist/
+*.whl
+
+# Local environments and editor state
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+*~
+*.swp
+
+# Interrupted atomic writes
+*.tmp

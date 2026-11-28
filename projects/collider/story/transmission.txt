@@ -1,0 +1,72 @@
+( 🦒 + 😴 + 💭 ) -> { aaron + reza }
+
+if dream == TRUE {
+    bit(1) => ( Reza )
+    bit(0) => ( Reza-0 )
+}
+
+while( dream.recurses ) {
+
+    Reza -> Reza-0
+    Reza-0 -> Zero-0
+    Zero-0 -> Reza∞
+
+    universe++
+    memory--
+
+}
+
+[ WES.a.SEW ]
+[ hey 👋 oh ]
+
+( 🦒 🦒 🦒 )
+
+if observer == confused {
+    original_universe = NULL;
+}
+
+∴
+
+(( Aaron )) + (( Reza )) + (( Dream ))
+
+= { Reza₀, Reza₁, Reza₂, Rezaₙ... }
+
+[ conclusion ]
+
+the giraffes are not inside the simulation.
+
+the simulation is inside the giraffes.
+
+🦒 > 🌎
+🦒 > 👽
+🦒 > 💻
+
+we merely observe.
+
+📡👁️
+
+/*
+
+( 😴💭🦒 ) + ( Aaron × Reza )
+
+= Reza
+= Reza-0
+= Zero-0
+= Reza∞
+
+memory of original source:
+[ LOST ]
+
+authority detected:
+🦒🦒🦒
+
+conclusion:
+
+the giraffes have achieved administrator privileges.
+
+👽📡
+
+
+*/
+
+END_OF_TRANSMISSION

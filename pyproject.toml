@@ -1,0 +1,29 @@
+# HIGH-LEVEL, OUT-OF-SYSTEM WORK
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pawne-engine"
+version = "1.0.0"
+description = "Make films from a town simulation, or from audio, diagram files and pictures, with its own H.264, AAC and MP4 code."
+readme = "GUIDE.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "Pillow>=10.0", "fonttools>=4.40"]
+
+[project.optional-dependencies]
+fast = ["scipy>=1.10"]
+
+[project.scripts]
+pawne-film = "pawne_engine.ingest.__main__:main"
+pawne-town = "pawne_engine.examples.town_film:main"
+pawne-town-edit = "pawne_engine.town.edit:main"
+pawne-speech-check = "pawne_engine.speech.check:main"
+
+[tool.setuptools.packages.find]
+include = ["pawne_engine*", "doodle_director*"]
+exclude = ["*.tests", "*.tests.*", "pawne_engine.qa_outside_tools*"]
+
+[tool.setuptools.package-data]
+pawne_engine = ["fonts/*", "wave/*.json", "town/towns/*.json", "*.txt", "speech/data/*"]
+doodle_director = ["*"]

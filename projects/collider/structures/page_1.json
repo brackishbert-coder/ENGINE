@@ -1,0 +1,339 @@
+{
+ "title": "A drawing",
+ "transcribed_by": "the doodle interpreter (pawne_engine.doodle_reader), no language model",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "mark 1",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    115,
+    225,
+    127,
+    231
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n1",
+   "label": "writing 1",
+   "say": "writing, ten marks",
+   "note": "writing, ten marks",
+   "kind": "writing",
+   "box": [
+    183,
+    201,
+    423,
+    248
+   ],
+   "colour": "grey"
+  },
+  {
+   "id": "n2",
+   "label": "mark 2",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    98,
+    243,
+    105,
+    251
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n3",
+   "label": "place 1",
+   "say": "place one, a grey closed shape",
+   "note": "a grey closed shape",
+   "kind": "place",
+   "box": [
+    126,
+    307,
+    190,
+    371
+   ],
+   "colour": "grey"
+  },
+  {
+   "id": "n4",
+   "label": "writing 2",
+   "say": "writing, 23 marks",
+   "note": "writing, 23 marks",
+   "kind": "writing",
+   "box": [
+    134,
+    299,
+    296,
+    363
+   ],
+   "colour": "grey"
+  },
+  {
+   "id": "n5",
+   "label": "place 2",
+   "say": "place two, a grey closed shape with three letters inside",
+   "note": "a grey closed shape with three letters inside",
+   "kind": "place",
+   "box": [
+    234,
+    282,
+    308,
+    358
+   ],
+   "colour": "grey"
+  },
+  {
+   "id": "n6",
+   "label": "mark 3",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    55,
+    398,
+    61,
+    405
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n7",
+   "label": "writing 3",
+   "say": "writing, eight marks",
+   "note": "writing, eight marks",
+   "kind": "writing",
+   "box": [
+    197,
+    361,
+    281,
+    375
+   ],
+   "colour": "grey"
+  },
+  {
+   "id": "n8",
+   "label": "writing 4",
+   "say": "writing, seven marks",
+   "note": "writing, seven marks",
+   "kind": "writing",
+   "box": [
+    273,
+    405,
+    382,
+    433
+   ],
+   "colour": "green"
+  },
+  {
+   "id": "n9",
+   "label": "writing 5",
+   "say": "writing, six marks",
+   "note": "writing, six marks",
+   "kind": "writing",
+   "box": [
+    300,
+    386,
+    375,
+    409
+   ],
+   "colour": "green"
+  },
+  {
+   "id": "n10",
+   "label": "mark 4",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    365,
+    378,
+    389,
+    397
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n11",
+   "label": "mark 5",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    460,
+    388,
+    461,
+    400
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n12",
+   "label": "mark 6",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    75,
+    432,
+    77,
+    441
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n13",
+   "label": "writing 6",
+   "say": "writing, fifteen marks",
+   "note": "writing, fifteen marks",
+   "kind": "writing",
+   "box": [
+    103,
+    401,
+    244,
+    449
+   ],
+   "colour": "grey"
+  },
+  {
+   "id": "n14",
+   "label": "writing 7",
+   "say": "writing, four marks",
+   "note": "writing, four marks",
+   "kind": "writing",
+   "box": [
+    299,
+    435,
+    366,
+    458
+   ],
+   "colour": "green"
+  },
+  {
+   "id": "n15",
+   "label": "mark 7",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    365,
+    423,
+    396,
+    450
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n16",
+   "label": "mark 8",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    472,
+    472,
+    473,
+    480
+   ],
+   "colour": "black"
+  },
+  {
+   "id": "n17",
+   "label": "mark 9",
+   "say": "a single mark",
+   "note": "a single mark",
+   "kind": "writing",
+   "box": [
+    471,
+    486,
+    475,
+    501
+   ],
+   "colour": "black"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n2",
+   "why": "joined by a line"
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "why": "joined by a line"
+  },
+  {
+   "from": "n12",
+   "to": "n6",
+   "why": "joined by a line"
+  },
+  {
+   "from": "n10",
+   "to": "n15",
+   "why": "joined by a line"
+  },
+  {
+   "from": "n11",
+   "to": "n17",
+   "why": "joined by a line"
+  },
+  {
+   "from": "n8",
+   "to": "n14",
+   "why": "joined by a line"
+  },
+  {
+   "from": "n16",
+   "to": "n17",
+   "why": "joined by a line"
+  },
+  {
+   "from": "n1",
+   "to": "n5",
+   "why": "close by"
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "why": "close by"
+  },
+  {
+   "from": "n4",
+   "to": "n7",
+   "why": "close by"
+  },
+  {
+   "from": "n5",
+   "to": "n4",
+   "why": "close by"
+  },
+  {
+   "from": "n9",
+   "to": "n8",
+   "why": "close by"
+  },
+  {
+   "from": "n13",
+   "to": "n3",
+   "why": "close by"
+  }
+ ],
+ "readouts": {
+  "ink_pieces": 137,
+  "paper_regions": 65,
+  "places_kept": 2,
+  "writing_groups": 16,
+  "letters_in_groups": 102,
+  "shared_walls": 0,
+  "single_letters": 32,
+  "line_links": 7,
+  "ink_share": 0.0413,
+  "sheet_found": true,
+  "nodes": 18,
+  "edges": 13
+ }
+}

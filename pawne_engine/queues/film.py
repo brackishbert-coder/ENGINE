@@ -334,6 +334,30 @@ def _said(rec, e, items):
     return ask.strip(), (offer or end).strip()
 
 
+def _token_stack_rows(events, t, limit=3):
+    """Active deposited tokens grouped by building for display.
+
+    Real items are newest-first.  ``None`` is a visual-only ellipsis row when
+    more than ``limit`` items remain at that building.
+    """
+    active = {}
+    for e in events:
+        if e["t"] > t:
+            continue
+        if e["event"] == "token placed":
+            active[e["item"]] = (e["place"], e["t"])
+        elif e["event"] == "token picked up":
+            active.pop(e["item"], None)
+    grouped = {}
+    for item, (place, placed_at) in active.items():
+        grouped.setdefault(place, []).append((placed_at, item))
+    out = {}
+    for place, rows in grouped.items():
+        ordered = [item for _, item in sorted(rows, reverse=True)]
+        out[place] = ordered[:limit] + ([None] if len(ordered) > limit else [])
+    return out
+
+
 def street_frames(tk, rec, pos, art, seed, t0, seconds, fps, T, bodies=False, dialogue=False, creatures=None, viewer=None, band=None):
     """Main Street from the record: positions, refuse, tokens, what each worker carries.
 
@@ -385,17 +409,13 @@ def street_frames(tk, rec, pos, art, seed, t0, seconds, fps, T, bodies=False, di
         for k, e in enumerate(e for e in drops if e["t"] <= t and e["item"] not in gone):  # refuse lying in the street
             if vis(e["x"], e["y"]):
                 x, y = S(e["x"], e["y"]); items.append(tk.Stroke(f"rf{k}", [(x - 4, y - 4), (x + 4, y + 4), (x, y), (x + 4, y - 4), (x - 4, y + 4)], RED, 1.6, seed, step=3.0))
-        here = {}
-        for e in placed:
-            if e["t"] <= t:
-                if e["event"] == "token placed":
-                    here[e["item"]] = e["place"]
-                else:
-                    here.pop(e["item"], None)
-        for k, (it, pl) in enumerate(here.items()):                            # tokens set down
+        for pi, (pl, rows) in enumerate(_token_stack_rows(placed, t).items()):  # tokens set down, written on their building
             p = PL[names.index(pl)]
             if vis(p["x"], p["y"]):
-                x, y = S(p["x"], p["y"] - 50); items.append(tk.Label(f"tk{k}", (x, y - 12 * (k % 3)), _short(rec["items"][it]["text"] or it, 16), GREEN, "hand", 3, "ma"))
+                x, y = S(p["x"], p["y"])
+                for row, it in enumerate(rows):
+                    label = "..." if it is None else _short(rec["items"][it]["text"] or it, 16)
+                    items.append(tk.Label(f"tk{pi}_{row}", (x, y - 15 + 10 * row), label, GREEN, "hand", 3, "ma"))
         st = max([e["stage"] for e in houses if e["t"] <= t] or [0])
         if st and lot is not None and vis(PL[lot]["x"], PL[lot]["y"]):            # the newcomer's house, in its five stages
             x, y = S(PL[lot]["x"], PL[lot]["y"]); hw = 30

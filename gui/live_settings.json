@@ -14,8 +14,9 @@
  "live_fps": 5.0,
  "live_supersample": 1.0,
  "live_at": 0.0,
- "live_panel": 2,
- "viewer": 3,
+ "live_duration": 10099.0,
+ "live_panel": 1,
+ "viewer": 0,
  "live_dimensions": 45.0,
  "live_seek": true
 }

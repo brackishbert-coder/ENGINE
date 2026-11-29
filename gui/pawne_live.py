@@ -215,9 +215,11 @@ class Window(Gtk.ApplicationWindow):
             for key, row in self.rows().items():
                 if d.get(key):
                     row.set(d[key])
-            for key, w in (("live_fps", self.fps), ("live_supersample", self.supersample), ("live_at", self.at),
-                           ("live_duration", self.duration),
-                           ("live_dimensions", self.dimensions)):
+            numeric = (("live_fps", self.fps), ("live_supersample", self.supersample), ("live_at", self.at),
+                       ("live_duration", self.duration), ("live_dimensions", self.dimensions))
+            if path == SETTINGS:
+                numeric += (("fps", self.fps), ("supersample", self.supersample), ("seconds", self.duration))
+            for key, w in numeric:
                 if key in d:
                     w.set_value(d[key])
             for key, w in (("live_panel", self.panel), ("viewer", self.viewer)):
